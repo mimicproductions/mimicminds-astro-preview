@@ -1,0 +1,7 @@
+---
+import newsletter from '../data/blog-newsletter.json';
+import {renderFormFields} from '../utils/form-html';
+const {listing=false}=Astro.props;
+const markup=renderFormFields('<div class="mm-branded-enquiry mm-restored-enquiry" data-form-id="a26d35f2-de30-48e2-9ceb-b278f5a268d8"><form class="mm-restored-form" novalidate aria-label="Newsletter signup"><div class="mm-native-fields"></div><p class="mm-form-notice" role="alert" hidden></p><button class="mm-button mm-button-primary" type="submit" disabled><span>Subscribe</span></button></form><div class="mm-form-success" role="status" tabindex="-1" hidden><p></p></div></div>');
+---
+<section class="mm-editorial-newsletter" aria-labelledby="newsletter-title"><div class="mm-editorial-newsletter-copy">{listing ? <><h3 class="mm-editorial-kicker">Stay Connected</h3><div id="newsletter-title" class="mm-newsletter-listing-title"><h2>Stay in the</h2><h2>Loop</h2></div><p class="mm-newsletter-description">{newsletter.text}</p></> : <><p class="mm-editorial-kicker">MIMIC MINDS JOURNAL</p><h2 id="newsletter-title">Never miss another article</h2><h2 class="mm-newsletter-description">Join for expert insights, workflow guides, and real project results. Stay ahead with early news on features and releases.</h2></>}</div><Fragment set:html={markup}/></section>

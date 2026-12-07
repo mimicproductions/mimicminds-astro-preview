@@ -1,0 +1,965 @@
+{
+  "blog": {
+    "title": "Building the Future, One Story at a Time",
+    "cards": [
+      {
+        "slug": "post/ai-clone",
+        "title": "AI Clone: How to Create an AI Version of Yourself That Talks, Answers and Sounds Like You",
+        "description": "What an AI clone is, how to create an AI version of yourself step by step, text vs voice vs video vs interactive clones, costs, consent rules and best uses.",
+        "image": "https://static.wixstatic.com/media/2471da_9ad73a7bb6bb4eecb6df9306b535a82e~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_9ad73a7bb6bb4eecb6df9306b535a82e~mv2.jpg",
+        "alt": "Cover: confident professional woman standing next to a large screen showing a realistic digital version of herself in a bright modern studio. Text: AI Clone",
+        "date": "2026-12-07T09:59:25.308Z"
+      },
+      {
+        "slug": "post/conversational-ai-avatar",
+        "title": "Conversational AI Avatar: What It Is, How It Works and Where Businesses Use It",
+        "description": "What a conversational AI avatar is, how speech, language models, voice and real-time animation work together, where businesses use them and how to launch one.",
+        "image": "https://static.wixstatic.com/media/2471da_005d34c132f649ec9e27747b5cf9c72a~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_005d34c132f649ec9e27747b5cf9c72a~mv2.jpg",
+        "date": "2026-12-03T07:37:29.361Z",
+        "alt": "Friendly realistic digital human assistant on a large screen in a bright modern lobby, talking with a smiling visitor. Text: Conversational AI Avatar"
+      },
+      {
+        "slug": "post/eu-ai-act-ai-avatars",
+        "title": "EU AI Act and AI Avatars: What Businesses Must Disclose in 2026",
+        "description": "How the EU AI Act transparency rules apply to AI avatars and digital humans: when to tell users they are talking to AI, labelling synthetic content, and what to check.",
+        "image": "https://static.wixstatic.com/media/2471da_92647c7c592f46d387458c541c5f048e~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_92647c7c592f46d387458c541c5f048e~mv2.jpg",
+        "date": "2026-12-01T09:25:47.831Z",
+        "alt": "Friendly digital human assistant on a large screen in a modern European office lobby, with a small AI badge in the corner of the screen. Text: EU AI Act and AI Avatars"
+      },
+      {
+        "slug": "post/ai-lead-qualification-questions",
+        "title": "AI Lead Qualification: 10 Questions Your Website Avatar Should Ask",
+        "description": "Explore 10 AI lead qualification questions for website avatars, with practical conversation paths, sales handoff tips and a checklist for your first pilot.",
+        "image": "https://static.wixstatic.com/media/2471da_c8ec1c5f74554ed2a98c62125ad540a5~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_c8ec1c5f74554ed2a98c62125ad540a5~mv2.jpg",
+        "date": "2026-11-24T06:45:28.512Z",
+        "alt": "AI Lead Qualification: 10 Questions Your Website Avatar Should Ask"
+      },
+      {
+        "slug": "post/how-to-choose-conversational-ai-platform",
+        "title": "How to Choose a Conversational AI Platform for Your Business",
+        "description": "Compare conversational AI platforms by answer quality, integrations, cost and support. Use a practical buyer checklist to find the right fit for your business.",
+        "image": "https://static.wixstatic.com/media/2471da_4c49d666f1fc4aed82d4a5d157e5009f~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_4c49d666f1fc4aed82d4a5d157e5009f~mv2.jpg",
+        "date": "2026-11-19T12:41:35.037Z",
+        "alt": "How to Choose a Conversational AI Platform for Your Business"
+      },
+      {
+        "slug": "post/how-to-launch-ai-avatar-pilot",
+        "title": "How to Launch an AI Avatar Pilot: A Practical Guide for Businesses",
+        "description": "Plan an AI avatar pilot with clear goals, approved knowledge, human handoffs and useful tests. Learn what to prepare before a wider business rollout.",
+        "image": "https://static.wixstatic.com/media/2471da_6b96256026564783b1cd8aa6a276970e~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_6b96256026564783b1cd8aa6a276970e~mv2.jpg",
+        "date": "2026-11-12T14:46:46.449Z",
+        "alt": "How to Launch an AI Avatar Pilot: A Practical Guide for Businesses"
+      },
+      {
+        "slug": "post/build-ai-knowledge-base-customer-facing-avatars",
+        "title": "How to Build an AI Knowledge Base for Customer-Facing Avatars",
+        "description": "Build an AI knowledge base for customer-facing avatars. Learn to organize documents, approve answers, test responses and keep business information current.",
+        "image": "https://static.wixstatic.com/media/2471da_8526492ca6fc497b896dda012c06fbcd~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_8526492ca6fc497b896dda012c06fbcd~mv2.jpg",
+        "date": "2026-11-05T17:31:31.000Z",
+        "alt": "How to Build an AI Knowledge Base for Customer-Facing Avatars"
+      },
+      {
+        "slug": "post/ai-interview-practice",
+        "title": "AI Interview Practice: How to Prepare With AI Avatars",
+        "description": "Learn how to use AI avatars for mock interviews, practice role-specific questions, structure STAR answers, and review feedback before your next interview.",
+        "image": "https://static.wixstatic.com/media/2471da_1a01f06ef57e4521be26d1d5d05215ac~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_1a01f06ef57e4521be26d1d5d05215ac~mv2.jpg",
+        "date": "2026-11-02T17:01:51.546Z",
+        "alt": "AI Interview Practice: How to Prepare With AI Avatars"
+      },
+      {
+        "slug": "post/ai-sales-roleplay-scenarios",
+        "title": "AI Sales Roleplay: 7 Practical Scenarios for Sales Teams",
+        "description": "Explore seven AI sales roleplay scenarios for discovery calls, demos and objections. Learn how to plan avatar-led practice and evaluate your sales team.",
+        "image": "https://static.wixstatic.com/media/2471da_660ceb2f99864cdf9972fe2298c84585~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_660ceb2f99864cdf9972fe2298c84585~mv2.jpg",
+        "date": "2026-10-29T13:09:00.923Z",
+        "alt": "AI Sales Roleplay: 7 Practical Scenarios for Sales Teams"
+      },
+      {
+        "slug": "post/digital-kiosk-vs-ai-kiosk",
+        "title": "Digital Kiosk vs AI Kiosk: Costs, Features & Use Cases",
+        "description": "Digital kiosk or AI kiosk? Compare features, total cost, integrations, accessibility, privacy, use cases and ROI before choosing a system.",
+        "image": "https://static.wixstatic.com/media/2471da_427bf02387564ab5bbbcdf79144459e2~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_427bf02387564ab5bbbcdf79144459e2~mv2.jpg",
+        "date": "2026-10-22T10:00:00Z",
+        "alt": "Digital Kiosk vs AI Kiosk: Costs, Features & Use Cases"
+      },
+      {
+        "slug": "post/ai-lip-sync-for-avatars",
+        "title": "AI Lip Sync for Avatars: How Talking Avatars Match Speech Naturally",
+        "description": "Discover how ai lip sync turns speech into believable mouth movement, why avatars look off, and how to get natural real time lip sync for business video.",
+        "image": "https://static.wixstatic.com/media/2471da_7b6551ed476744b8b9b79c617b6ce55b~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_7b6551ed476744b8b9b79c617b6ce55b~mv2.jpg",
+        "date": "2026-10-16T11:28:43.522Z",
+        "alt": "AI Lip Sync for Avatars: How Talking Avatars Match Speech Naturally"
+      },
+      {
+        "slug": "post/conversational-ai-voice-assistants",
+        "title": "Conversational AI Voice Assistants: How Voice Agents Work",
+        "description": "Learn how conversational AI voice assistants understand speech, respond naturally, connect to business systems and hand complex requests to people.",
+        "image": "https://static.wixstatic.com/media/2471da_4a57d60941554443bb6a30a0e913e931~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_4a57d60941554443bb6a30a0e913e931~mv2.jpg",
+        "date": "2026-10-16T07:39:06.187Z",
+        "alt": "Conversational AI voice assistant handling a natural spoken interaction"
+      }
+    ],
+    "category": "All Posts",
+    "intro": "Discover how Mimic Minds is shaping the future of AI avatars through product innovation, real-world deployments, research, partnerships, global conferences, media features, and industry leadership.",
+    "newsletterText": "Get the latest product updates, company news, and insights on embodied AI delivered to your inbox. No spam — just the stories that matter.",
+    "categoryDescription": ""
+  },
+  "blog/categories/ai": {
+    "title": "Building the Future, One Story at a Time",
+    "cards": [
+      {
+        "slug": "post/ai-clone",
+        "title": "AI Clone: How to Create an AI Version of Yourself That Talks, Answers and Sounds Like You",
+        "description": "What an AI clone is, how to create an AI version of yourself step by step, text vs voice vs video vs interactive clones, costs, consent rules and best uses.",
+        "image": "https://static.wixstatic.com/media/2471da_9ad73a7bb6bb4eecb6df9306b535a82e~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_9ad73a7bb6bb4eecb6df9306b535a82e~mv2.jpg",
+        "alt": "Cover: confident professional woman standing next to a large screen showing a realistic digital version of herself in a bright modern studio. Text: AI Clone",
+        "date": "2026-12-07T09:59:25.308Z"
+      },
+      {
+        "slug": "post/conversational-ai-avatar",
+        "title": "Conversational AI Avatar: What It Is, How It Works and Where Businesses Use It",
+        "description": "What a conversational AI avatar is, how speech, language models, voice and real-time animation work together, where businesses use them and how to launch one.",
+        "image": "https://static.wixstatic.com/media/2471da_005d34c132f649ec9e27747b5cf9c72a~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_005d34c132f649ec9e27747b5cf9c72a~mv2.jpg",
+        "date": "2026-12-03T07:37:29.361Z",
+        "alt": "Friendly realistic digital human assistant on a large screen in a bright modern lobby, talking with a smiling visitor. Text: Conversational AI Avatar"
+      },
+      {
+        "slug": "post/eu-ai-act-ai-avatars",
+        "title": "EU AI Act and AI Avatars: What Businesses Must Disclose in 2026",
+        "description": "How the EU AI Act transparency rules apply to AI avatars and digital humans: when to tell users they are talking to AI, labelling synthetic content, and what to check.",
+        "image": "https://static.wixstatic.com/media/2471da_92647c7c592f46d387458c541c5f048e~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_92647c7c592f46d387458c541c5f048e~mv2.jpg",
+        "date": "2026-12-01T09:25:47.831Z",
+        "alt": "Friendly digital human assistant on a large screen in a modern European office lobby, with a small AI badge in the corner of the screen. Text: EU AI Act and AI Avatars"
+      },
+      {
+        "slug": "post/ai-avatar-api-integration-guide",
+        "title": "AI Avatar API Integration Guide: Setup and Best Practices",
+        "description": "Plan an AI avatar API integration with secure authentication, grounded knowledge, workflow controls, testing, monitoring and reliable human escalation.",
+        "image": "https://static.wixstatic.com/media/2471da_287da40bdd9f4898ba7334adcedb74c0~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_287da40bdd9f4898ba7334adcedb74c0~mv2.png",
+        "date": "2026-08-07T10:09:13.951Z",
+        "alt": "Smiling AI avatar points to API diagram with Gmail, calendar, megaphone and database icons; title."
+      },
+      {
+        "slug": "post/kai-ai-event-host-bold-community-experience",
+        "title": "Kai AI Event Host: A Community Event Experience",
+        "description": "Discover how Mimic Minds powered BOLD Community Experience 2025 with KAI, a conversational AI event host using a full-body 3D avatar to guide attendees.",
+        "image": "https://static.wixstatic.com/media/2471da_f793b825f1f9492f920133e5ae7e3dc0~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_f793b825f1f9492f920133e5ae7e3dc0~mv2.png",
+        "date": "2026-07-24T11:19:30.522Z",
+        "alt": "Kai AI event host cover image"
+      },
+      {
+        "slug": "post/uncanny-valley-explained",
+        "title": "What Is the Uncanny Valley? Causes, Examples and Fixes",
+        "description": "What is the uncanny valley effect? See its causes, real examples and practical ways to make AI avatars feel natural, trustworthy and consistent.",
+        "image": "https://static.wixstatic.com/media/2471da_e72b71c5910d40608f61a12ed857dbce~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_e72b71c5910d40608f61a12ed857dbce~mv2.jpg",
+        "date": "2026-05-22T15:30:09Z",
+        "alt": "What Is the Uncanny Valley? Causes, Examples and Fixes"
+      },
+      {
+        "slug": "post/ai-anchor-for-news-and-media",
+        "title": "AI News Anchors: Uses, Benefits and Media Applications",
+        "description": "Understand how AI news anchors are produced, where they help media teams, and the editorial, disclosure, consent and accuracy controls they require.",
+        "image": "https://static.wixstatic.com/media/2471da_aa3eca8d853e400297f1d6a03749bd65~mv2.webp/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_aa3eca8d853e400297f1d6a03749bd65~mv2.webp",
+        "date": "2026-05-19T10:43:45.585Z",
+        "alt": "AI anchorwoman at a news desk in a high-tech studio with digital screens. Text: \"AI Avatars for News"
+      },
+      {
+        "slug": "post/ai-avatar-keynote-speakers",
+        "title": "AI Avatar Keynote Speakers: Uses, Benefits and Event Planning",
+        "description": "Learn how AI avatar keynote speakers can host, present and interact at virtual, hybrid and physical events with responsible planning.",
+        "image": "https://static.wixstatic.com/media/2471da_605545e4e2cc464f8253ccb0115f7163~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_605545e4e2cc464f8253ccb0115f7163~mv2.png",
+        "date": "2026-05-05T12:17:35Z",
+        "alt": "AI avatar giving a keynote speech with holographic display. Stage is lit with blue tones. Text: \"AI."
+      },
+      {
+        "slug": "post/ai-wellness-coach-benefits-limits",
+        "title": "AI Wellness: Coaching Benefits, Limits and Human Oversight",
+        "description": "Explore AI wellness coaching for habits, sleep and stress, including appropriate boundaries, crisis escalation, privacy and responsible human oversight.",
+        "image": "https://static.wixstatic.com/media/2471da_86e378b7d5d6424a808a8c9941120b8a~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_86e378b7d5d6424a808a8c9941120b8a~mv2.png",
+        "date": "2026-04-21T09:43:11Z",
+        "alt": "AI coach in white outfit doing yoga poses on a blue background. Text: \"AI Wellness Coach: Where It."
+      },
+      {
+        "slug": "post/how-ai-is-making-autonomous-vehicles-safer",
+        "title": "AI in Autonomous Vehicles: How It Works, Uses and Safety",
+        "description": "Learn how AI supports autonomous vehicles through perception, prediction, planning, driver interaction and safety validation.",
+        "image": "https://static.wixstatic.com/media/2471da_166e0e9a3a42469a96c34519a72ff570~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_166e0e9a3a42469a96c34519a72ff570~mv2.png",
+        "date": "2026-04-14T10:38:38.315Z",
+        "alt": "Autonomous car in a rainy city with network graphics. A person in a blue outfit stands beside it.."
+      },
+      {
+        "slug": "post/digital-resurrection",
+        "title": "Digital Resurrection: AI Avatars, Ethics and Legacy",
+        "description": "Understand digital resurrection through AI avatars, including possible uses, technical methods, consent, identity rights, disclosure, grief and legacy preservation.",
+        "image": "https://static.wixstatic.com/media/2471da_6135bf53316a4c50bc6e91df1bccd018~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_6135bf53316a4c50bc6e91df1bccd018~mv2.png",
+        "date": "2026-03-24T11:04:18Z",
+        "alt": "Illustration of a woman's face on a phone screen with monochrome photos of people. Text: What is."
+      },
+      {
+        "slug": "post/ai-in-the-hospitality-industry",
+        "title": "AI in Hospitality: Use Cases, Benefits and Guest Experience",
+        "description": "Explore AI in hospitality for guest messaging, concierge service, forecasting and operations, with practical deployment, privacy and escalation guidance.",
+        "image": "https://static.wixstatic.com/media/2471da_591554b47c1a4726b10bb74e059a7af1~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_591554b47c1a4726b10bb74e059a7af1~mv2.png",
+        "date": "2026-03-17T14:20:41.225Z",
+        "alt": "Robot behind a desk greets a person with a suitcase. Blue background. Text: \"AI in the Hospitality."
+      },
+      {
+        "slug": "post/ai-employees-in-workforce",
+        "title": "AI Employees in the Workforce: Uses, Benefits and Risks",
+        "description": "Learn how AI employees support workplace tasks, where people remain accountable, and how to manage permissions, oversight, security and performance.",
+        "image": "https://static.wixstatic.com/media/2471da_af679c4458634375aa99a2e49abfce05~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_af679c4458634375aa99a2e49abfce05~mv2.png",
+        "date": "2026-03-06T11:09:47Z",
+        "alt": "Human in suit and AI robot sitting at desks working, surrounded by flying papers. Text: AI Employees"
+      },
+      {
+        "slug": "post/what-are-embodied-ai-agents",
+        "title": "What Are Embodied AI Agents? Benefits and How They Work",
+        "description": "Learn what Embodied AI Agents are, how they work, key benefits, challenges, and real world use cases for digital humans, robots, and interactive avatars.",
+        "image": "https://static.wixstatic.com/media/2471da_854c498a04a54ffc82d42aa2a13f3dec~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_854c498a04a54ffc82d42aa2a13f3dec~mv2.png",
+        "date": "2026-02-27T10:10:48Z",
+        "alt": "Embodied AI agents represented by intelligent robots and digital human interfaces"
+      },
+      {
+        "slug": "post/ai-avatars-for-automotive",
+        "title": "AI Avatars in the Automotive Industry: 7 Use Cases",
+        "description": "Explore how AI avatars support automotive sales, dealerships, vehicle onboarding, customer service, training and multilingual driver experiences at scale.",
+        "image": "https://static.wixstatic.com/media/2471da_9e7b138ffa054f61afe2492b1741f28c~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_9e7b138ffa054f61afe2492b1741f28c~mv2.png",
+        "date": "2026-01-23T15:00:00Z",
+        "alt": "Man in blue outfit in futuristic city with holographic maps. Text: \"AI Avatars for Automotive,\"."
+      },
+      {
+        "slug": "post/ai-coach-vs-tutor-vs-mentor",
+        "title": "AI Tutor vs AI Coach vs AI Mentor: Key Differences",
+        "description": "Compare an AI tutor, AI coach and AI mentor, including their goals, methods, best use cases, safety boundaries and practical implementation choices.",
+        "image": "https://static.wixstatic.com/media/2471da_06130adf81ca45a08c8c7c7f57915adf~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_06130adf81ca45a08c8c7c7f57915adf~mv2.jpg",
+        "date": "2026-01-20T12:48:34.675Z",
+        "alt": "AI Tutor vs AI Coach vs AI Mentor: Key Differences"
+      },
+      {
+        "slug": "post/ai-emotional-intelligence",
+        "title": "Emotion AI: How Emotional Intelligence Works and Its Limits",
+        "description": "Understand how emotion AI interprets human signals, where it can help, and the consent, bias, context and safety limits teams must manage.",
+        "image": "https://static.wixstatic.com/media/2471da_40385a00e171460ba7a8f0328b320844~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_40385a00e171460ba7a8f0328b320844~mv2.png",
+        "date": "2025-12-05T09:34:06.217Z",
+        "alt": "Robot and human exchange heart and AI symbol. Blue-green tech-themed background. Text: \"AI and."
+      },
+      {
+        "slug": "post/ai-for-small-businesses",
+        "title": "AI for Small Business: Practical Uses, Costs and Setup",
+        "description": "Learn practical AI for small business use cases, costs, tool-selection criteria, risks and a phased implementation plan for measurable results.",
+        "image": "https://static.wixstatic.com/media/2471da_c04c475d8b0048fab872b78754e3a726~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_c04c475d8b0048fab872b78754e3a726~mv2.png",
+        "date": "2025-12-02T13:36:00Z",
+        "alt": "Small business owner evaluating AI tools for operations, marketing and customer service"
+      },
+      {
+        "slug": "post/ai-influencers-vs-human-influencers",
+        "title": "AI Influencers vs Human Influencers: Key Differences",
+        "description": "Compare AI and human influencers by cost, trust, control, scalability and campaign fit. See where each option works best for brands.",
+        "image": "https://static.wixstatic.com/media/2471da_472c1939bfc34e85a06c2e60085663fe~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_472c1939bfc34e85a06c2e60085663fe~mv2.png",
+        "date": "2025-11-22T04:19:56Z",
+        "alt": "AI influencers and human influencers compared for brand campaigns"
+      },
+      {
+        "slug": "post/ai-in-sports-is-transforming-the-games",
+        "title": "AI in Sports: Use Cases, Benefits and Industry Examples",
+        "description": "Explore AI in sports use cases across performance, broadcasting, fan engagement and operations, with practical steps, benefits, risks and examples.",
+        "image": "https://static.wixstatic.com/media/2471da_2b41c937a59c4c37965ce710d281e152~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_2b41c937a59c4c37965ce710d281e152~mv2.png",
+        "date": "2025-11-14T11:14:29.999Z",
+        "alt": "Two smiling men in red shirts with arms crossed, mirrored against a blue sports-themed background.."
+      }
+    ],
+    "category": "AI",
+    "intro": "Discover how Mimic Minds is shaping the future of AI avatars through product innovation, real-world deployments, research, partnerships, global conferences, media features, and industry leadership.",
+    "newsletterText": "Get the latest product updates, company news, and insights on embodied AI delivered to your inbox. No spam — just the stories that matter.",
+    "categoryDescription": ""
+  },
+  "blog/categories/ai-agents": {
+    "title": "Building the Future, One Story at a Time",
+    "cards": [
+      {
+        "slug": "post/how-to-launch-ai-avatar-pilot",
+        "title": "How to Launch an AI Avatar Pilot: A Practical Guide for Businesses",
+        "description": "Plan an AI avatar pilot with clear goals, approved knowledge, human handoffs and useful tests. Learn what to prepare before a wider business rollout.",
+        "image": "https://static.wixstatic.com/media/2471da_6b96256026564783b1cd8aa6a276970e~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_6b96256026564783b1cd8aa6a276970e~mv2.jpg",
+        "date": "2026-11-12T14:46:46.449Z",
+        "alt": "How to Launch an AI Avatar Pilot: A Practical Guide for Businesses"
+      },
+      {
+        "slug": "post/build-ai-knowledge-base-customer-facing-avatars",
+        "title": "How to Build an AI Knowledge Base for Customer-Facing Avatars",
+        "description": "Build an AI knowledge base for customer-facing avatars. Learn to organize documents, approve answers, test responses and keep business information current.",
+        "image": "https://static.wixstatic.com/media/2471da_8526492ca6fc497b896dda012c06fbcd~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_8526492ca6fc497b896dda012c06fbcd~mv2.jpg",
+        "date": "2026-11-05T17:31:31.000Z",
+        "alt": "How to Build an AI Knowledge Base for Customer-Facing Avatars"
+      },
+      {
+        "slug": "post/what-is-agentic-commerce-how-ai-shopping-assistants-move-from-recommendation-to-purchase",
+        "title": "What Is Agentic Commerce? How AI Shopping Assistants Move from Recommendation to Purchase",
+        "description": "What is agentic commerce? Learn how AI shopping assistants discover products, compare options, confirm purchases, process payments and support customers.",
+        "image": "https://static.wixstatic.com/media/2471da_7b53e1f0525c4a71b845d04cc1d1ebd3~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_7b53e1f0525c4a71b845d04cc1d1ebd3~mv2.jpg",
+        "date": "2026-09-23T10:34:14.084Z",
+        "alt": "What Is Agentic Commerce? How AI Shopping Assistants Move from Recommendation to Purchase"
+      },
+      {
+        "slug": "post/no-code-ai-agent-builder",
+        "title": "No-Code AI Agent Builder: Features, Uses and Limits",
+        "description": "See how a no-code AI agent builder works, what to evaluate, how to configure knowledge and actions, and when custom development is still necessary.",
+        "image": "https://static.wixstatic.com/media/2471da_3d6d5deb175b4d9bba2dea001ea076c9~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_3d6d5deb175b4d9bba2dea001ea076c9~mv2.png",
+        "date": "2026-09-10T11:05:46Z",
+        "alt": "Promo graphic for NO-CODE AI AGENT BUILDER, showing a mic-to-code flow and a branded AI woman in a web app mockup."
+      },
+      {
+        "slug": "post/ai-receptionist-explained",
+        "title": "What Is an AI Receptionist? Benefits, Uses and Costs",
+        "description": "See how an AI receptionist answers calls, books appointments and helps website or kiosk visitors, including benefits, limits and cost factors.",
+        "image": "https://static.wixstatic.com/media/2471da_6a81587448994a98b22f85ff075ae52f~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_6a81587448994a98b22f85ff075ae52f~mv2.jpg",
+        "date": "2026-09-01T13:47:58.032Z",
+        "alt": "AI receptionist for calls, websites, kiosks and customer support"
+      },
+      {
+        "slug": "post/mimic-ai-studio-personas",
+        "title": "AI Character Personas: How to Create Consistent Digital Humans",
+        "description": "Learn how to define AI character personas with a clear role, voice, behavior, knowledge, safety boundaries and production governance.",
+        "image": "https://static.wixstatic.com/media/2471da_9731678ea3e54f52b2c98d5d152b474e~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_9731678ea3e54f52b2c98d5d152b474e~mv2.png",
+        "date": "2026-08-13T08:45:12.503Z",
+        "alt": "MIMIC AI STUDIO PERSONAS banner with seven AI avatars over tech, classroom, car, and stadium scenes."
+      },
+      {
+        "slug": "post/how-to-create-an-ai-avatar",
+        "title": "How to Create an AI Avatar: Process, Tools and Best Practices",
+        "description": "Learn how to create an AI avatar step by step, from purpose and appearance to voice, knowledge, testing, deployment and responsible operation.",
+        "image": "https://static.wixstatic.com/media/2471da_f354040dbab1444eb45d2e9d95f0d96f~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_f354040dbab1444eb45d2e9d95f0d96f~mv2.png",
+        "date": "2026-07-24T09:26:46.142Z",
+        "alt": "UI mockup of AI avatar creation for Nova, with a woman portrait, Customize button, and title How to."
+      },
+      {
+        "slug": "post/visual-ai-agents-explained",
+        "title": "Visual AI Agents: How Perception, Reasoning and Action Work",
+        "description": "Learn how visual AI agents interpret images and video, reason about context and take controlled actions across business and physical environments.",
+        "image": "https://static.wixstatic.com/media/2471da_e36f06d761c54f3bb402376fdee9b566~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_e36f06d761c54f3bb402376fdee9b566~mv2.png",
+        "date": "2026-05-27T11:54:54.837Z",
+        "alt": "Visual AI agent interpreting a scene before selecting a controlled action cover image"
+      },
+      {
+        "slug": "post/how-ai-is-making-autonomous-vehicles-safer",
+        "title": "AI in Autonomous Vehicles: How It Works, Uses and Safety",
+        "description": "Learn how AI supports autonomous vehicles through perception, prediction, planning, driver interaction and safety validation.",
+        "image": "https://static.wixstatic.com/media/2471da_166e0e9a3a42469a96c34519a72ff570~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_166e0e9a3a42469a96c34519a72ff570~mv2.png",
+        "date": "2026-04-14T10:38:38.315Z",
+        "alt": "Autonomous car in a rainy city with network graphics. A person in a blue outfit stands beside it.."
+      },
+      {
+        "slug": "post/ai-avatar-for-sports-commentary",
+        "title": "AI Sports Commentary: Avatars, Automation and Live Production",
+        "description": "Explore how AI sports commentary supports live data, multilingual coverage, highlights and digital presenters while preserving editorial control.",
+        "image": "https://static.wixstatic.com/media/2471da_135830fe94634c879dd9e86a3df2bb93~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_135830fe94634c879dd9e86a3df2bb93~mv2.png",
+        "date": "2026-04-02T10:24:27.171Z",
+        "alt": "AI avatar in a suit smiles in a broadcast booth. A white board with sports diagrams and team logos."
+      },
+      {
+        "slug": "post/ai-in-the-hospitality-industry",
+        "title": "AI in Hospitality: Use Cases, Benefits and Guest Experience",
+        "description": "Explore AI in hospitality for guest messaging, concierge service, forecasting and operations, with practical deployment, privacy and escalation guidance.",
+        "image": "https://static.wixstatic.com/media/2471da_591554b47c1a4726b10bb74e059a7af1~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_591554b47c1a4726b10bb74e059a7af1~mv2.png",
+        "date": "2026-03-17T14:20:41.225Z",
+        "alt": "Robot behind a desk greets a person with a suitcase. Blue background. Text: \"AI in the Hospitality."
+      },
+      {
+        "slug": "post/ai-employees-in-workforce",
+        "title": "AI Employees in the Workforce: Uses, Benefits and Risks",
+        "description": "Learn how AI employees support workplace tasks, where people remain accountable, and how to manage permissions, oversight, security and performance.",
+        "image": "https://static.wixstatic.com/media/2471da_af679c4458634375aa99a2e49abfce05~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_af679c4458634375aa99a2e49abfce05~mv2.png",
+        "date": "2026-03-06T11:09:47Z",
+        "alt": "Human in suit and AI robot sitting at desks working, surrounded by flying papers. Text: AI Employees"
+      },
+      {
+        "slug": "post/what-are-embodied-ai-agents",
+        "title": "What Are Embodied AI Agents? Benefits and How They Work",
+        "description": "Learn what Embodied AI Agents are, how they work, key benefits, challenges, and real world use cases for digital humans, robots, and interactive avatars.",
+        "image": "https://static.wixstatic.com/media/2471da_854c498a04a54ffc82d42aa2a13f3dec~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_854c498a04a54ffc82d42aa2a13f3dec~mv2.png",
+        "date": "2026-02-27T10:10:48Z",
+        "alt": "Embodied AI agents represented by intelligent robots and digital human interfaces"
+      },
+      {
+        "slug": "post/ai-agents-vs-ai-avatars",
+        "title": "AI Agents vs AI Avatars: 7 Key Differences and Use Cases",
+        "description": "Compare AI agents and AI avatars across autonomy, tools, memory, interface and use cases—and learn when a business should use one or combine both.",
+        "image": "https://static.wixstatic.com/media/2471da_55f4da345fab4b208aa8f3db6140a835~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_55f4da345fab4b208aa8f3db6140a835~mv2.jpg",
+        "date": "2026-02-17T14:59:12Z",
+        "alt": "AI Agents vs AI Avatars: 7 Key Differences and Use Cases"
+      },
+      {
+        "slug": "post/ai-coach-vs-tutor-vs-mentor",
+        "title": "AI Tutor vs AI Coach vs AI Mentor: Key Differences",
+        "description": "Compare an AI tutor, AI coach and AI mentor, including their goals, methods, best use cases, safety boundaries and practical implementation choices.",
+        "image": "https://static.wixstatic.com/media/2471da_06130adf81ca45a08c8c7c7f57915adf~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_06130adf81ca45a08c8c7c7f57915adf~mv2.jpg",
+        "date": "2026-01-20T12:48:34.675Z",
+        "alt": "AI Tutor vs AI Coach vs AI Mentor: Key Differences"
+      },
+      {
+        "slug": "post/ai-powered-virtual-agents-vs-human-agents-which-delivers-better-cx",
+        "title": "AI Agents vs Human Agents: Choosing the Right CX Model",
+        "description": "Compare AI agents and human agents across speed, empathy, cost and complexity, then learn how to design a reliable hybrid customer-service model.",
+        "image": "https://static.wixstatic.com/media/2471da_7988e8b5cea848119fbd90b5b13a4b7b~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_7988e8b5cea848119fbd90b5b13a4b7b~mv2.png",
+        "date": "2025-12-23T08:11:42.785Z",
+        "alt": "AI Agents vs Human Agents: Choosing the Right CX Model"
+      },
+      {
+        "slug": "post/what-are-virtual-customer-service-agents",
+        "title": "Virtual Customer Service Agents: How They Work",
+        "description": "Learn how virtual customer service agents answer questions, complete tasks, escalate safely and improve customer experience across channels.",
+        "image": "https://static.wixstatic.com/media/2471da_0ae1a832c2eb46ff8881d2fad79d367e~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_0ae1a832c2eb46ff8881d2fad79d367e~mv2.png",
+        "date": "2025-12-11T14:17:31Z",
+        "alt": "Two people interact with a smiling robot on a smartphone. Blue background with tech icons. Text."
+      }
+    ],
+    "category": "AI Agents",
+    "intro": "Discover how Mimic Minds is shaping the future of AI avatars through product innovation, real-world deployments, research, partnerships, global conferences, media features, and industry leadership.",
+    "newsletterText": "Get the latest product updates, company news, and insights on embodied AI delivered to your inbox. No spam — just the stories that matter.",
+    "categoryDescription": ""
+  },
+  "blog/categories/ai-assistants": {
+    "title": "Building the Future, One Story at a Time",
+    "cards": [
+      {
+        "slug": "post/what-is-agentic-commerce-how-ai-shopping-assistants-move-from-recommendation-to-purchase",
+        "title": "What Is Agentic Commerce? How AI Shopping Assistants Move from Recommendation to Purchase",
+        "description": "What is agentic commerce? Learn how AI shopping assistants discover products, compare options, confirm purchases, process payments and support customers.",
+        "image": "https://static.wixstatic.com/media/2471da_7b53e1f0525c4a71b845d04cc1d1ebd3~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_7b53e1f0525c4a71b845d04cc1d1ebd3~mv2.jpg",
+        "date": "2026-09-23T10:34:14.084Z",
+        "alt": "What Is Agentic Commerce? How AI Shopping Assistants Move from Recommendation to Purchase"
+      },
+      {
+        "slug": "post/ai-healthcare-virtual-assistants",
+        "title": "Healthcare Virtual Assistants: Uses, Benefits and Safety",
+        "description": "Explore healthcare virtual assistant use cases for navigation, scheduling, education and administrative support with appropriate privacy and clinical boundaries.",
+        "image": "https://static.wixstatic.com/media/2471da_01c4d654a5de4689aa2e4724f5679afd~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_01c4d654a5de4689aa2e4724f5679afd~mv2.png",
+        "date": "2026-03-10T09:41:23Z",
+        "alt": "Smiling woman in teal attire on blue background with text \"AI Healthcare Virtual Assistants.\"."
+      },
+      {
+        "slug": "post/customer-service-automation",
+        "title": "Customer Service Automation: Where AI Helps and Humans Stay Essential",
+        "description": "See where customer service automation improves speed and consistency, where people remain essential, and how to design safe escalation and measurement.",
+        "image": "https://static.wixstatic.com/media/2471da_02b2114934a940a38f956b64f755170c~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_02b2114934a940a38f956b64f755170c~mv2.png",
+        "date": "2026-01-13T14:38:23.555Z",
+        "alt": "Robots in headsets work at computers against a blue-green gradient. Text: \"Customer Service."
+      },
+      {
+        "slug": "post/virtual-assistants-explained",
+        "title": "AI Virtual Assistants: How They Work, Uses and Benefits",
+        "description": "Learn how AI virtual assistants understand requests, use business knowledge, complete tasks and escalate safely across service and workplace use cases.",
+        "image": "https://static.wixstatic.com/media/2471da_42e5630a7fcc42fe86c68cb8f08a4df5~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_42e5630a7fcc42fe86c68cb8f08a4df5~mv2.png",
+        "date": "2025-12-30T14:53:50.554Z",
+        "alt": "Woman at laptop with headset, speech bubbles, and icons on blue-green tech background. Text: Virtual"
+      }
+    ],
+    "category": "AI Assistants",
+    "intro": "Discover how Mimic Minds is shaping the future of AI avatars through product innovation, real-world deployments, research, partnerships, global conferences, media features, and industry leadership.",
+    "newsletterText": "Get the latest product updates, company news, and insights on embodied AI delivered to your inbox. No spam — just the stories that matter.",
+    "categoryDescription": ""
+  },
+  "blog/categories/ai-avatars": {
+    "title": "Building the Future, One Story at a Time",
+    "cards": [
+      {
+        "slug": "post/ai-clone",
+        "title": "AI Clone: How to Create an AI Version of Yourself That Talks, Answers and Sounds Like You",
+        "description": "What an AI clone is, how to create an AI version of yourself step by step, text vs voice vs video vs interactive clones, costs, consent rules and best uses.",
+        "image": "https://static.wixstatic.com/media/2471da_9ad73a7bb6bb4eecb6df9306b535a82e~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_9ad73a7bb6bb4eecb6df9306b535a82e~mv2.jpg",
+        "alt": "Cover: confident professional woman standing next to a large screen showing a realistic digital version of herself in a bright modern studio. Text: AI Clone",
+        "date": "2026-12-07T09:59:25.308Z"
+      },
+      {
+        "slug": "post/conversational-ai-avatar",
+        "title": "Conversational AI Avatar: What It Is, How It Works and Where Businesses Use It",
+        "description": "What a conversational AI avatar is, how speech, language models, voice and real-time animation work together, where businesses use them and how to launch one.",
+        "image": "https://static.wixstatic.com/media/2471da_005d34c132f649ec9e27747b5cf9c72a~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_005d34c132f649ec9e27747b5cf9c72a~mv2.jpg",
+        "date": "2026-12-03T07:37:29.361Z",
+        "alt": "Friendly realistic digital human assistant on a large screen in a bright modern lobby, talking with a smiling visitor. Text: Conversational AI Avatar"
+      },
+      {
+        "slug": "post/eu-ai-act-ai-avatars",
+        "title": "EU AI Act and AI Avatars: What Businesses Must Disclose in 2026",
+        "description": "How the EU AI Act transparency rules apply to AI avatars and digital humans: when to tell users they are talking to AI, labelling synthetic content, and what to check.",
+        "image": "https://static.wixstatic.com/media/2471da_92647c7c592f46d387458c541c5f048e~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_92647c7c592f46d387458c541c5f048e~mv2.jpg",
+        "date": "2026-12-01T09:25:47.831Z",
+        "alt": "Friendly digital human assistant on a large screen in a modern European office lobby, with a small AI badge in the corner of the screen. Text: EU AI Act and AI Avatars"
+      },
+      {
+        "slug": "post/how-to-launch-ai-avatar-pilot",
+        "title": "How to Launch an AI Avatar Pilot: A Practical Guide for Businesses",
+        "description": "Plan an AI avatar pilot with clear goals, approved knowledge, human handoffs and useful tests. Learn what to prepare before a wider business rollout.",
+        "image": "https://static.wixstatic.com/media/2471da_6b96256026564783b1cd8aa6a276970e~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_6b96256026564783b1cd8aa6a276970e~mv2.jpg",
+        "date": "2026-11-12T14:46:46.449Z",
+        "alt": "How to Launch an AI Avatar Pilot: A Practical Guide for Businesses"
+      },
+      {
+        "slug": "post/digital-kiosk-vs-ai-kiosk",
+        "title": "Digital Kiosk vs AI Kiosk: Costs, Features & Use Cases",
+        "description": "Digital kiosk or AI kiosk? Compare features, total cost, integrations, accessibility, privacy, use cases and ROI before choosing a system.",
+        "image": "https://static.wixstatic.com/media/2471da_427bf02387564ab5bbbcdf79144459e2~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_427bf02387564ab5bbbcdf79144459e2~mv2.jpg",
+        "date": "2026-10-22T10:00:00Z",
+        "alt": "Digital Kiosk vs AI Kiosk: Costs, Features & Use Cases"
+      },
+      {
+        "slug": "post/ai-lip-sync-for-avatars",
+        "title": "AI Lip Sync for Avatars: How Talking Avatars Match Speech Naturally",
+        "description": "Discover how ai lip sync turns speech into believable mouth movement, why avatars look off, and how to get natural real time lip sync for business video.",
+        "image": "https://static.wixstatic.com/media/2471da_7b6551ed476744b8b9b79c617b6ce55b~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_7b6551ed476744b8b9b79c617b6ce55b~mv2.jpg",
+        "date": "2026-10-16T11:28:43.522Z",
+        "alt": "AI Lip Sync for Avatars: How Talking Avatars Match Speech Naturally"
+      },
+      {
+        "slug": "post/conversational-ai-voice-assistants",
+        "title": "Conversational AI Voice Assistants: How Voice Agents Work",
+        "description": "Learn how conversational AI voice assistants understand speech, respond naturally, connect to business systems and hand complex requests to people.",
+        "image": "https://static.wixstatic.com/media/2471da_4a57d60941554443bb6a30a0e913e931~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_4a57d60941554443bb6a30a0e913e931~mv2.jpg",
+        "date": "2026-10-16T07:39:06.187Z",
+        "alt": "Conversational AI voice assistant handling a natural spoken interaction"
+      },
+      {
+        "slug": "post/ai-spokesperson-vs-human-spokesperson-cost-scale-and-use-cases",
+        "title": "AI Spokesperson vs Human Spokesperson: Costs and Use Cases",
+        "description": "Compare an AI spokesperson with a human spokesperson across trust, cost, scale, localization, production and the situations where each works best.",
+        "image": "https://static.wixstatic.com/media/2471da_6d70736015d2462989019c21a22d6fa1~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_6d70736015d2462989019c21a22d6fa1~mv2.jpg",
+        "date": "2026-09-30T11:15:39.368Z",
+        "alt": "AI Spokesperson vs Human Spokesperson: Costs and Use Cases"
+      },
+      {
+        "slug": "post/ai-dubbing-vs-ai-video-translation",
+        "title": "AI Dubbing vs AI Video Translation: How to Localize Avatar Videos Without Losing Voice or Lip Sync",
+        "description": "Learn how AI dubbing and AI video translator workflows preserve voice, lip sync and context when localizing avatar videos for global audiences at scale.",
+        "image": "https://static.wixstatic.com/media/2471da_987282f9e3b440b6871a74df7268dbb4~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_987282f9e3b440b6871a74df7268dbb4~mv2.jpg",
+        "date": "2026-09-18T11:46:57.594Z",
+        "alt": "AI Dubbing vs AI Video Translation: How to Localize Avatar Videos Without Losing Voice or Lip Sync"
+      },
+      {
+        "slug": "post/ai-receptionist-explained",
+        "title": "What Is an AI Receptionist? Benefits, Uses and Costs",
+        "description": "See how an AI receptionist answers calls, books appointments and helps website or kiosk visitors, including benefits, limits and cost factors.",
+        "image": "https://static.wixstatic.com/media/2471da_6a81587448994a98b22f85ff075ae52f~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_6a81587448994a98b22f85ff075ae52f~mv2.jpg",
+        "date": "2026-09-01T13:47:58.032Z",
+        "alt": "AI receptionist for calls, websites, kiosks and customer support"
+      },
+      {
+        "slug": "post/ai-avatar-vs-deepfake",
+        "title": "AI Avatar vs Deepfake: Differences, Consent and Risk",
+        "description": "Understand the difference between AI avatars and deepfakes, including consent, provenance, legitimate uses, risks and responsible production practices.",
+        "image": "https://static.wixstatic.com/media/2471da_0280e986b2c44f7b8420b5049f10b0f7~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_0280e986b2c44f7b8420b5049f10b0f7~mv2.png",
+        "date": "2026-08-28T09:01:58.779Z",
+        "alt": "AI Avatar vs Deepfake: Differences, Consent and Risk"
+      },
+      {
+        "slug": "post/what-happens-when-an-ai-avatar-doesn-t-know-the-answer",
+        "title": "AI Hallucinations: What Happens When an Avatar Does Not Know?",
+        "description": "Understand why AI hallucinations happen and how grounded knowledge, uncertainty handling, guardrails and human escalation improve AI avatar reliability.",
+        "image": "https://static.wixstatic.com/media/2471da_6f7760e3b34a45de93ae73c9d82dc99b~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_6f7760e3b34a45de93ae73c9d82dc99b~mv2.jpg",
+        "date": "2026-08-20T13:22:04.943Z",
+        "alt": "AI Hallucinations: What Happens When an Avatar Does Not Know?"
+      },
+      {
+        "slug": "post/ai-avatar-api-integration-guide",
+        "title": "AI Avatar API Integration Guide: Setup and Best Practices",
+        "description": "Plan an AI avatar API integration with secure authentication, grounded knowledge, workflow controls, testing, monitoring and reliable human escalation.",
+        "image": "https://static.wixstatic.com/media/2471da_287da40bdd9f4898ba7334adcedb74c0~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_287da40bdd9f4898ba7334adcedb74c0~mv2.png",
+        "date": "2026-08-07T10:09:13.951Z",
+        "alt": "Smiling AI avatar points to API diagram with Gmail, calendar, megaphone and database icons; title."
+      },
+      {
+        "slug": "post/text-to-video-ai-avatar-generator",
+        "title": "Text-to-Video AI Avatar Generator: How It Works",
+        "description": "Learn how text-to-video AI avatar generators turn scripts into presenter videos, including workflow, quality checks, use cases, limitations and deployment.",
+        "image": "https://static.wixstatic.com/media/2471da_53a4959303fc4cd2ad42534adfbdc289~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_53a4959303fc4cd2ad42534adfbdc289~mv2.png",
+        "date": "2026-07-30T08:12:05.559Z",
+        "alt": "Mimic Minds graphic showing text-to-video AI avatar generator, with icons, a video avatar, live."
+      },
+      {
+        "slug": "post/how-to-create-an-ai-avatar",
+        "title": "How to Create an AI Avatar: Process, Tools and Best Practices",
+        "description": "Learn how to create an AI avatar step by step, from purpose and appearance to voice, knowledge, testing, deployment and responsible operation.",
+        "image": "https://static.wixstatic.com/media/2471da_f354040dbab1444eb45d2e9d95f0d96f~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_f354040dbab1444eb45d2e9d95f0d96f~mv2.png",
+        "date": "2026-07-24T09:26:46.142Z",
+        "alt": "UI mockup of AI avatar creation for Nova, with a woman portrait, Customize button, and title How to."
+      },
+      {
+        "slug": "post/ai-avatar-for-saas-onboarding",
+        "title": "AI Avatars for SaaS Onboarding: Benefits and Use Cases",
+        "description": "Discover how an AI avatar for SaaS onboarding creates conversational product tours, accelerates activation, answers questions, and improves SaaS adoption.",
+        "image": "https://static.wixstatic.com/media/2471da_c113e6ccb9d34709bd4e1987140a7cdb~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_c113e6ccb9d34709bd4e1987140a7cdb~mv2.jpg",
+        "date": "2026-07-16T11:38:00Z",
+        "alt": "AI Avatars for SaaS Onboarding: Benefits and Use Cases"
+      },
+      {
+        "slug": "post/ai-avatar-for-real-estate",
+        "title": "AI Avatars for Real Estate: Tours, Videos and Buyer Support",
+        "description": "Explore AI avatars for real estate, including virtual tours, listing videos, multilingual buyer guidance, lead qualification and responsible deployment.",
+        "image": "https://static.wixstatic.com/media/2471da_6712daf8019c4b8ca0ea97bbc6b08fb7~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_6712daf8019c4b8ca0ea97bbc6b08fb7~mv2.png",
+        "date": "2026-07-09T11:28:56.686Z",
+        "alt": "AI avatar woman presents real estate graphic with for sale house and icons for virtual tours."
+      },
+      {
+        "slug": "post/how-much-does-an-ai-avatar-cost",
+        "title": "How Much Does an AI Avatar Cost in 2026? Pricing Guide for Businesses",
+        "description": "Learn what an AI avatar costs in 2026, from pay-as-you-go tools to enterprise custom avatars, with pricing factors, models, and business use cases.",
+        "image": "https://static.wixstatic.com/media/2471da_124c7f854a30459e9ce17e35c791ae17~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_124c7f854a30459e9ce17e35c791ae17~mv2.png",
+        "date": "2026-07-03T13:14:36Z",
+        "alt": "AI avatar pricing guide showing digital characters, mobile technology and business cost planning"
+      },
+      {
+        "slug": "post/can-an-ai-avatar-brand-spokesperson",
+        "title": "AI Brand Spokespersons: Uses, Benefits and Governance",
+        "description": "Explore how AI brand spokespersons present products, campaigns and information consistently across channels while managing trust, rights and disclosure.",
+        "image": "https://static.wixstatic.com/media/2471da_b1975a73ee134b5e996f6b1c0b8dfeb8~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_b1975a73ee134b5e996f6b1c0b8dfeb8~mv2.png",
+        "date": "2026-06-25T12:54:59Z",
+        "alt": "AI avatar brand spokesperson poster with a woman in striped shirt on screens and center, headline."
+      },
+      {
+        "slug": "post/how-multilingual-ai-avatars-are-breaking-language-barriers",
+        "title": "Multilingual AI Avatars: Breaking Language Barriers at Scale",
+        "description": "See how multilingual AI avatars combine translation, localized voices and lip sync to scale customer support, training and sales worldwide.",
+        "image": "https://static.wixstatic.com/media/2471da_28e7c70fb31948cabb625f9756d65896~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_28e7c70fb31948cabb625f9756d65896~mv2.png",
+        "date": "2026-06-19T11:58:08Z",
+        "alt": "Diverse AI avatars in an office gather around a holographic panel with flags and gears; text reads."
+      }
+    ],
+    "category": "AI Avatars",
+    "intro": "Discover how Mimic Minds is shaping the future of AI avatars through product innovation, real-world deployments, research, partnerships, global conferences, media features, and industry leadership.",
+    "newsletterText": "Get the latest product updates, company news, and insights on embodied AI delivered to your inbox. No spam — just the stories that matter.",
+    "categoryDescription": ""
+  },
+  "blog/categories/ai-npc": {
+    "title": "Building the Future, One Story at a Time",
+    "cards": [
+      {
+        "slug": "post/ai-npcs-vs-scripted-npcs",
+        "title": "AI NPCs vs Scripted NPCs: 7 Key Differences for Games",
+        "description": "Compare AI NPCs and scripted NPCs across behavior, dialogue, memory, control, cost, testing and safety—and learn when a hybrid system works best.",
+        "image": "https://static.wixstatic.com/media/2471da_2b43cb67b499438e9a33b198dae6b9b0~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_2b43cb67b499438e9a33b198dae6b9b0~mv2.jpg",
+        "date": "2026-01-16T13:41:18Z",
+        "alt": "AI NPCs vs Scripted NPCs: 7 Key Differences for Games"
+      }
+    ],
+    "category": "AI NPC",
+    "intro": "Discover how Mimic Minds is shaping the future of AI avatars through product innovation, real-world deployments, research, partnerships, global conferences, media features, and industry leadership.",
+    "newsletterText": "Get the latest product updates, company news, and insights on embodied AI delivered to your inbox. No spam — just the stories that matter.",
+    "categoryDescription": "Explore how AI NPCs use conversational intelligence, personality and real-time responses to create more believable characters. These articles cover AI-driven non-player characters for games, virtual worlds, training simulations and interactive experiences, including design choices, practical use cases and responsible deployment."
+  },
+  "blog/categories/announcements": {
+    "title": "Building the Future, One Story at a Time",
+    "cards": [
+      {
+        "slug": "post/mimic-minds-3d-ai-avatars-ifa-kick-off-2026",
+        "title": "Mimic Minds 3D AI Avatars at IFA Kick-Off 2026",
+        "description": "Mimic Minds showcased its conversational 3D AI avatars at the IFA Berlin 2026 Kick-Off, demonstrating how natural, real-time interactions can transform the way people engage with technology. Through the interactive experience Technology with a Face, Mimic Minds highlighted how AI avatars can create more intuitive, engaging, and accessible experiences across consumer electronics, customer support, education, healthcare, enterprise, and live events.",
+        "image": "https://static.wixstatic.com/media/55f68b_a54e2b553b9547a89d5da832c6e7453a~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/55f68b_a54e2b553b9547a89d5da832c6e7453a~mv2.jpg",
+        "date": "2026-07-14T12:11:06Z",
+        "alt": "Mimic Minds 3D AI avatars at IFA Kick-Off 2026 cover image"
+      },
+      {
+        "slug": "post/mimic-minds-joins-the-mediatech-hub-accelerator-in-potsdam",
+        "title": "Mimic Minds Joins the MediaTech Hub Accelerator",
+        "description": "Discover how Mimic Minds Joins the MediaTech Hub Accelerator in Potsdam to revolutionize AI avatars in media, gaming, and interactive experiences.",
+        "image": "https://static.wixstatic.com/media/2471da_5ea32bb662f4419fb0da20cb3d6743d7~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_5ea32bb662f4419fb0da20cb3d6743d7~mv2.png",
+        "date": "2026-04-17T10:48:19.168Z",
+        "alt": "Logos of Mimic Minds and MTH MediaTech Hub Potsdam on a blue-green gradient background. Text reads."
+      }
+    ],
+    "category": "Announcements",
+    "intro": "Discover how Mimic Minds is shaping the future of AI avatars through product innovation, real-world deployments, research, partnerships, global conferences, media features, and industry leadership.",
+    "newsletterText": "Get the latest product updates, company news, and insights on embodied AI delivered to your inbox. No spam — just the stories that matter.",
+    "categoryDescription": "Latest updates, product launches, AI innovations, company news, and important announcements from Mimic Minds about digital humans, AI avatars, and immersive technology experiences."
+  },
+  "blog/categories/conversational-ai": {
+    "title": "Building the Future, One Story at a Time",
+    "cards": [
+      {
+        "slug": "post/conversational-ai-avatar",
+        "title": "Conversational AI Avatar: What It Is, How It Works and Where Businesses Use It",
+        "description": "What a conversational AI avatar is, how speech, language models, voice and real-time animation work together, where businesses use them and how to launch one.",
+        "image": "https://static.wixstatic.com/media/2471da_005d34c132f649ec9e27747b5cf9c72a~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_005d34c132f649ec9e27747b5cf9c72a~mv2.jpg",
+        "date": "2026-12-03T07:37:29.361Z",
+        "alt": "Friendly realistic digital human assistant on a large screen in a bright modern lobby, talking with a smiling visitor. Text: Conversational AI Avatar"
+      },
+      {
+        "slug": "post/eu-ai-act-ai-avatars",
+        "title": "EU AI Act and AI Avatars: What Businesses Must Disclose in 2026",
+        "description": "How the EU AI Act transparency rules apply to AI avatars and digital humans: when to tell users they are talking to AI, labelling synthetic content, and what to check.",
+        "image": "https://static.wixstatic.com/media/2471da_92647c7c592f46d387458c541c5f048e~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_92647c7c592f46d387458c541c5f048e~mv2.jpg",
+        "date": "2026-12-01T09:25:47.831Z",
+        "alt": "Friendly digital human assistant on a large screen in a modern European office lobby, with a small AI badge in the corner of the screen. Text: EU AI Act and AI Avatars"
+      },
+      {
+        "slug": "post/digital-kiosk-vs-ai-kiosk",
+        "title": "Digital Kiosk vs AI Kiosk: Costs, Features & Use Cases",
+        "description": "Digital kiosk or AI kiosk? Compare features, total cost, integrations, accessibility, privacy, use cases and ROI before choosing a system.",
+        "image": "https://static.wixstatic.com/media/2471da_427bf02387564ab5bbbcdf79144459e2~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_427bf02387564ab5bbbcdf79144459e2~mv2.jpg",
+        "date": "2026-10-22T10:00:00Z",
+        "alt": "Digital Kiosk vs AI Kiosk: Costs, Features & Use Cases"
+      },
+      {
+        "slug": "post/conversational-ai-voice-assistants",
+        "title": "Conversational AI Voice Assistants: How Voice Agents Work",
+        "description": "Learn how conversational AI voice assistants understand speech, respond naturally, connect to business systems and hand complex requests to people.",
+        "image": "https://static.wixstatic.com/media/2471da_4a57d60941554443bb6a30a0e913e931~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_4a57d60941554443bb6a30a0e913e931~mv2.jpg",
+        "date": "2026-10-16T07:39:06.187Z",
+        "alt": "Conversational AI voice assistant handling a natural spoken interaction"
+      },
+      {
+        "slug": "post/ai-dubbing-vs-ai-video-translation",
+        "title": "AI Dubbing vs AI Video Translation: How to Localize Avatar Videos Without Losing Voice or Lip Sync",
+        "description": "Learn how AI dubbing and AI video translator workflows preserve voice, lip sync and context when localizing avatar videos for global audiences at scale.",
+        "image": "https://static.wixstatic.com/media/2471da_987282f9e3b440b6871a74df7268dbb4~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_987282f9e3b440b6871a74df7268dbb4~mv2.jpg",
+        "date": "2026-09-18T11:46:57.594Z",
+        "alt": "AI Dubbing vs AI Video Translation: How to Localize Avatar Videos Without Losing Voice or Lip Sync"
+      },
+      {
+        "slug": "post/embodied-ai-vs-conversational-ai",
+        "title": "Embodied AI vs Conversational AI: Key Differences",
+        "description": "Compare embodied AI and conversational AI across perception, action, interfaces, safety and use cases, with a practical framework for choosing.",
+        "image": "https://static.wixstatic.com/media/2471da_caa267aa8c4440f0b12b1c4a010972ea~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_caa267aa8c4440f0b12b1c4a010972ea~mv2.png",
+        "date": "2026-06-09T11:40:17Z",
+        "alt": "Split-screen of robot arm scanning sunglasses and smiling man in office, with text: EMBODIED AI VS."
+      },
+      {
+        "slug": "post/interactive-ai-avatar-kiosks-transforming-trade-show-expo-engagement",
+        "title": "Interactive AI Avatar Kiosks for Trade Shows and Events",
+        "description": "Learn how interactive AI avatar kiosks support trade shows and events through visitor guidance, conversations, lead capture, accessibility and staff handoff.",
+        "image": "https://static.wixstatic.com/media/2471da_74b2ceac7afe44b7b49942671da3b305~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_74b2ceac7afe44b7b49942671da3b305~mv2.png",
+        "date": "2026-04-10T09:30:07Z",
+        "alt": "Three people observe an AI kiosk at a trade show. The screen displays an avatar with red hair. Signs"
+      },
+      {
+        "slug": "post/ai-avatar-fitness-trainer-for-home-workouts",
+        "title": "AI Avatar Fitness Trainer for Home Workouts",
+        "description": "Train smarter at home with an AI avatar fitness trainer that adapts routines, improves form cues, and delivers personalized AI fitness coach workouts daily.",
+        "image": "https://static.wixstatic.com/media/2471da_9228e2598bb941779bcffd749a9c820a~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_9228e2598bb941779bcffd749a9c820a~mv2.png",
+        "date": "2026-04-07T08:07:04.157Z",
+        "alt": "AI avatar in white workout attire gives a peace sign. Text: \"AI Avatar Fitness Trainer for Home."
+      },
+      {
+        "slug": "post/ai-avatar-for-sports-commentary",
+        "title": "AI Sports Commentary: Avatars, Automation and Live Production",
+        "description": "Explore how AI sports commentary supports live data, multilingual coverage, highlights and digital presenters while preserving editorial control.",
+        "image": "https://static.wixstatic.com/media/2471da_135830fe94634c879dd9e86a3df2bb93~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_135830fe94634c879dd9e86a3df2bb93~mv2.png",
+        "date": "2026-04-02T10:24:27.171Z",
+        "alt": "AI avatar in a suit smiles in a broadcast booth. A white board with sports diagrams and team logos."
+      },
+      {
+        "slug": "post/real-time-conversational-avatar-what-makes-them-feel-human",
+        "title": "Real-Time Conversational Avatars: What Makes Them Feel Human",
+        "description": "Discover what makes a real-time conversational avatar feel human, from voice and timing to facial performance, safety design, and real-time pipelines.",
+        "image": "https://static.wixstatic.com/media/2471da_d4cd8b3317b741bb9d8ca110e7491f9c~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_d4cd8b3317b741bb9d8ca110e7491f9c~mv2.png",
+        "date": "2026-03-31T14:52:17.465Z",
+        "alt": "Avatars pose against a blue background. Text: \"Real Time Conversational Avatar.\" The mood is."
+      },
+      {
+        "slug": "post/conversational-ai-in-banking-and-finance",
+        "title": "Conversational AI in Banking: Use Cases, Benefits and Risks",
+        "description": "Learn how conversational AI supports banking service, onboarding, financial education and operations while managing security, compliance and human escalation.",
+        "image": "https://static.wixstatic.com/media/2471da_c072785e56504644b02a0affc36a4979~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_c072785e56504644b02a0affc36a4979~mv2.png",
+        "date": "2026-03-27T10:20:17Z",
+        "alt": "Robot with AI icon interacts with three people on phones, talking about banking. Text."
+      },
+      {
+        "slug": "post/ai-in-the-hospitality-industry",
+        "title": "AI in Hospitality: Use Cases, Benefits and Guest Experience",
+        "description": "Explore AI in hospitality for guest messaging, concierge service, forecasting and operations, with practical deployment, privacy and escalation guidance.",
+        "image": "https://static.wixstatic.com/media/2471da_591554b47c1a4726b10bb74e059a7af1~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_591554b47c1a4726b10bb74e059a7af1~mv2.png",
+        "date": "2026-03-17T14:20:41.225Z",
+        "alt": "Robot behind a desk greets a person with a suitcase. Blue background. Text: \"AI in the Hospitality."
+      },
+      {
+        "slug": "post/customer-service-automation",
+        "title": "Customer Service Automation: Where AI Helps and Humans Stay Essential",
+        "description": "See where customer service automation improves speed and consistency, where people remain essential, and how to design safe escalation and measurement.",
+        "image": "https://static.wixstatic.com/media/2471da_02b2114934a940a38f956b64f755170c~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_02b2114934a940a38f956b64f755170c~mv2.png",
+        "date": "2026-01-13T14:38:23.555Z",
+        "alt": "Robots in headsets work at computers against a blue-green gradient. Text: \"Customer Service."
+      },
+      {
+        "slug": "post/mimic-studio-use-cases-ai-avatars",
+        "title": "Mimic AI Studio Use Cases: What You Can Create",
+        "description": "Explore practical Mimic AI Studio use cases for presenter videos, product demos, training, onboarding, campaigns, event content and interactive guidance.",
+        "image": "https://static.wixstatic.com/media/2471da_9b1e1b500ba842bfa0b5d3974d274cd6~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_9b1e1b500ba842bfa0b5d3974d274cd6~mv2.png",
+        "date": "2025-12-17T12:49:03Z",
+        "alt": "Grid of diverse AI avatars showing various expressions and poses. Text: Mimic Studio Use Cases—AI."
+      },
+      {
+        "slug": "post/what-is-an-ai-agent",
+        "title": "What Is an AI Agent? How It Works, Types and Examples",
+        "description": "Learn what an AI agent is, how it uses models, memory and tools, the main agent types, real examples, benefits, risks and evaluation criteria.",
+        "image": "https://static.wixstatic.com/media/2471da_e17c3d0acb2f49c4a3a77e72773a4631~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_e17c3d0acb2f49c4a3a77e72773a4631~mv2.png",
+        "date": "2025-11-25T13:05:12.838Z",
+        "alt": "AI agent using models, memory and tools to complete a goal"
+      },
+      {
+        "slug": "post/conversational-ai-agent-how-it-works-and-why-businesses-need-it",
+        "title": "Conversational AI Agents: How They Work and Why Businesses Use Them",
+        "description": "Learn how conversational AI agents understand requests, use business knowledge, complete tasks and escalate safely, with practical deployment guidance.",
+        "image": "https://static.wixstatic.com/media/2471da_ac35f9cafa434d10969bd7f3240b98fa~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_ac35f9cafa434d10969bd7f3240b98fa~mv2.png",
+        "date": "2025-11-15T04:58:32Z",
+        "alt": "A robot and a person with a headset converse via phones on a blue background. Text: \"Conversational."
+      },
+      {
+        "slug": "post/ai-for-financial-services",
+        "title": "AI for Financial Services: Use Cases, Risks and Banking Assistants",
+        "description": "Explore AI for financial services, including banking use cases, conversational assistants, benefits, risks, governance and a practical implementation roadmap.",
+        "image": "https://static.wixstatic.com/media/2471da_86046a1be5a346f39f537f6c6d7a8ac0~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_86046a1be5a346f39f537f6c6d7a8ac0~mv2.png",
+        "date": "2025-11-01T10:02:29.292Z",
+        "alt": "Robotic hand holding a payment card in a digital financial services environment"
+      },
+      {
+        "slug": "post/ai-host-avatar-for-events",
+        "title": "AI Event Host Avatars for Virtual, Hybrid and Live Events",
+        "description": "Explore AI event host avatars for virtual, hybrid and live events, including agenda guidance, multilingual support, audience engagement and human handoff.",
+        "image": "https://static.wixstatic.com/media/2471da_ea47650970ad4f1f93c3ff90b144c026~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_ea47650970ad4f1f93c3ff90b144c026~mv2.png",
+        "date": "2025-10-28T09:45:20Z",
+        "alt": "Business people in formal attire converse over coffee. A woman smiles at the camera next to text."
+      },
+      {
+        "slug": "post/virtual-brand-ambassadors",
+        "title": "Virtual Brand Ambassadors: Benefits, Uses and Examples",
+        "description": "Explore how virtual brand ambassadors represent companies across campaigns, social content, events and interactive customer experiences.",
+        "image": "https://static.wixstatic.com/media/2471da_0415db1b93ae481c8f9f34615a491496~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_0415db1b93ae481c8f9f34615a491496~mv2.png",
+        "date": "2025-10-21T10:49:36Z",
+        "alt": "Virtual brand ambassadors represented by diverse digital characters for branded customer experiences"
+      },
+      {
+        "slug": "post/agentic-ai-vs-generative-ai-key-differences-explained",
+        "title": "Generative AI vs Agentic AI: Key Differences",
+        "description": "Compare generative AI and agentic AI by outputs, planning, tool use, autonomy, risks and business use cases, with a clear side-by-side explanation.",
+        "image": "https://static.wixstatic.com/media/2471da_cde55b26a3814774b2971be6f5888f21~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_cde55b26a3814774b2971be6f5888f21~mv2.jpg",
+        "date": "2025-10-01T09:46:32Z",
+        "alt": "Generative AI and agentic AI compared by output, tools and autonomy"
+      }
+    ],
+    "category": "Conversational AI",
+    "intro": "Discover how Mimic Minds is shaping the future of AI avatars through product innovation, real-world deployments, research, partnerships, global conferences, media features, and industry leadership.",
+    "newsletterText": "Get the latest product updates, company news, and insights on embodied AI delivered to your inbox. No spam — just the stories that matter.",
+    "categoryDescription": ""
+  },
+  "blog/categories/digital-humans": {
+    "title": "Building the Future, One Story at a Time",
+    "cards": [
+      {
+        "slug": "post/ai-lip-sync-for-avatars",
+        "title": "AI Lip Sync for Avatars: How Talking Avatars Match Speech Naturally",
+        "description": "Discover how ai lip sync turns speech into believable mouth movement, why avatars look off, and how to get natural real time lip sync for business video.",
+        "image": "https://static.wixstatic.com/media/2471da_7b6551ed476744b8b9b79c617b6ce55b~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_7b6551ed476744b8b9b79c617b6ce55b~mv2.jpg",
+        "date": "2026-10-16T11:28:43.522Z",
+        "alt": "AI Lip Sync for Avatars: How Talking Avatars Match Speech Naturally"
+      },
+      {
+        "slug": "post/ai-spokesperson-vs-human-spokesperson-cost-scale-and-use-cases",
+        "title": "AI Spokesperson vs Human Spokesperson: Costs and Use Cases",
+        "description": "Compare an AI spokesperson with a human spokesperson across trust, cost, scale, localization, production and the situations where each works best.",
+        "image": "https://static.wixstatic.com/media/2471da_6d70736015d2462989019c21a22d6fa1~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_6d70736015d2462989019c21a22d6fa1~mv2.jpg",
+        "date": "2026-09-30T11:15:39.368Z",
+        "alt": "AI Spokesperson vs Human Spokesperson: Costs and Use Cases"
+      },
+      {
+        "slug": "post/how-ai-powered-digital-humans-improve-customer-engagement-in-2025",
+        "title": "Digital Humans for Customer Engagement: Uses and Benefits",
+        "description": "Learn how digital humans combine conversational AI, voice and expressive avatars to support customer engagement across sales, service and onboarding.",
+        "image": "https://static.wixstatic.com/media/2471da_f9656f80f3814ba3b8921a1462bb276e~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_f9656f80f3814ba3b8921a1462bb276e~mv2.png",
+        "date": "2025-09-12T10:54:34.909Z",
+        "alt": "AI-powered digital human displayed above a city crowd for customer engagement"
+      }
+    ],
+    "category": "Digital Humans",
+    "intro": "Discover how Mimic Minds is shaping the future of AI avatars through product innovation, real-world deployments, research, partnerships, global conferences, media features, and industry leadership.",
+    "newsletterText": "Get the latest product updates, company news, and insights on embodied AI delivered to your inbox. No spam — just the stories that matter.",
+    "categoryDescription": "Discover how digital humans combine lifelike appearance, voice, animation and conversational AI to create engaging interactive experiences. These articles examine digital human technology, business applications, customer engagement, training, virtual production and the design principles behind believable, responsible AI-powered characters."
+  },
+  "blog/categories/project": {
+    "title": "Building the Future, One Story at a Time",
+    "cards": [
+      {
+        "slug": "post/noonoori-x-siemens-real-time-motion-capture",
+        "title": "Noonoouri x Siemens: Real-Time Motion Capture Project",
+        "description": "Explore Mimic's 2020 Noonoori x Siemens project, where real-time motion capture brought a digital fashion character to life through live event interaction.",
+        "image": "https://static.wixstatic.com/media/2471da_92ea0903495841a3b5af5ded296bc6b6~mv2.jpg/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_92ea0903495841a3b5af5ded296bc6b6~mv2.jpg",
+        "date": "2026-09-02T08:04:36Z",
+        "alt": "Noonoori x Siemens: Real-Time Motion Capture for a Live Event"
+      },
+      {
+        "slug": "post/itea-mosim-motion-capture-3d-avatar-modeling",
+        "title": "ITEA MOSIM: Motion Capture and 3D Avatar Modeling",
+        "description": "See how Mimic supported ITEA MOSIM with motion capture for industrial simulation, MMU development, 3D avatar modeling, texturing, and Unity integration.",
+        "image": "https://static.wixstatic.com/media/2471da_196756daf20643a3af4a4cf5e21b52e9~mv2.avif/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_196756daf20643a3af4a4cf5e21b52e9~mv2.avif",
+        "date": "2026-08-31T11:26:43.922Z",
+        "alt": "ITEA MOSIM motion capture and 3D avatar modeling cover image"
+      },
+      {
+        "slug": "post/kiki-the-virtual-human-sign-language-interpreter",
+        "title": "Kiki: A Virtual Human Sign Language Interpreter",
+        "description": "Explore the design principles behind a virtual human sign language interpreter, including linguistic accuracy, facial expression, accessibility and human oversight.",
+        "image": "https://static.wixstatic.com/media/2471da_19a7f7f6d0de478192763e85d2a45b42~mv2.avif/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_19a7f7f6d0de478192763e85d2a45b42~mv2.avif",
+        "date": "2026-08-26T07:14:34Z",
+        "alt": "Kiki: A Virtual Human Sign Language Interpreter cover image"
+      },
+      {
+        "slug": "post/kai-ai-event-host-bold-community-experience",
+        "title": "Kai AI Event Host: A Community Event Experience",
+        "description": "Discover how Mimic Minds powered BOLD Community Experience 2025 with KAI, a conversational AI event host using a full-body 3D avatar to guide attendees.",
+        "image": "https://static.wixstatic.com/media/2471da_f793b825f1f9492f920133e5ae7e3dc0~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_f793b825f1f9492f920133e5ae7e3dc0~mv2.png",
+        "date": "2026-07-24T11:19:30.522Z",
+        "alt": "Kai AI event host cover image"
+      },
+      {
+        "slug": "post/d2cin-advancing-inclusive-education-through-conversational-ai",
+        "title": "D2CIN: Inclusive Education with Conversational AI",
+        "description": "Explore how conversational AI can support inclusive education through accessible interfaces, multiple modalities, teacher oversight, privacy and responsible design.",
+        "image": "https://static.wixstatic.com/media/2471da_076ac3f2a0e94cfd9072e640288ff8de~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_076ac3f2a0e94cfd9072e640288ff8de~mv2.png",
+        "date": "2026-07-16T12:20:27Z",
+        "alt": "Workshop presenter points to a screen reading Digital Diversity: Crafting Inclusive AI Narratives."
+      },
+      {
+        "slug": "post/coca-cola-sundblom-santa",
+        "title": "Coca-Cola AI Santa: Rebuilding Sundblom’s Character",
+        "description": "Explore the Coca-Cola AI Santa project and the responsible workflow behind archival character reconstruction, digital production, review and deployment.",
+        "image": "https://static.wixstatic.com/media/2471da_9cc3a125b52646bf86e2a48f8e07396b~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_9cc3a125b52646bf86e2a48f8e07396b~mv2.png",
+        "date": "2026-06-25T11:31:53Z",
+        "alt": "From Archive to AI: Rebuilding Coca-Cola’s Sundblom Santa for Create Real Magic 2024"
+      },
+      {
+        "slug": "post/mimic-minds-at-hannover-messe",
+        "title": "Mimic Minds at Hannover Messe: AI Avatar Highlights",
+        "description": "Mimic Minds joined move technology at HANNOVER MESSE 2026 to bring a conversational AI avatar into the HYDROGENGALAXY hydrogen learning platform.",
+        "image": "https://static.wixstatic.com/media/2471da_d45ada039bb64539a322500f85a863ff~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_d45ada039bb64539a322500f85a863ff~mv2.png",
+        "date": "2026-04-30T10:11:19Z",
+        "alt": "Digital screen shows \"Hydrogen Galaxy\" with a person in a blue suit. TÜV NORD GROUP signage is above"
+      }
+    ],
+    "category": "Project",
+    "intro": "Discover how Mimic Minds is shaping the future of AI avatars through product innovation, real-world deployments, research, partnerships, global conferences, media features, and industry leadership.",
+    "newsletterText": "Get the latest product updates, company news, and insights on embodied AI delivered to your inbox. No spam — just the stories that matter.",
+    "categoryDescription": ""
+  },
+  "blog/categories/virtual-assistant": {
+    "title": "Building the Future, One Story at a Time",
+    "cards": [
+      {
+        "slug": "post/difference-between-an-ai-avatar-and-a-virtual-assistant",
+        "title": "AI Avatar vs Virtual Assistant: Differences and Use Cases",
+        "description": "Compare AI avatars and virtual assistants by interface, capabilities, costs, deployment and use cases to choose the right customer experience.",
+        "image": "https://static.wixstatic.com/media/2471da_35a7488ebfea487780875ee9390108a0~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_35a7488ebfea487780875ee9390108a0~mv2.png",
+        "date": "2026-06-12T11:36:23.777Z",
+        "alt": "Split graphic of smiling man in orange tank top beside AI microphone icon, with title AI Avatar and."
+      },
+      {
+        "slug": "post/virtual-agent-vs-chatbot-vs-ai-avatar",
+        "title": "Virtual Agent vs Chatbot vs AI Avatar for Customer Support",
+        "description": "Compare virtual agents, chatbots, and AI avatars for customer support, including automation depth, integrations, handoffs, trust, and operational fit.",
+        "image": "https://static.wixstatic.com/media/2471da_43125b656f1a40e89ef55481f712b7fe~mv2.png/v1/fit/w_1200,h_800,q_85,enc_avif,quality_auto/2471da_43125b656f1a40e89ef55481f712b7fe~mv2.png",
+        "date": "2026-01-28T09:33:58.594Z",
+        "alt": "Illustration with a virtual agent, chatbot, and AI avatar on a blue-green background, labeled."
+      }
+    ],
+    "category": "Virtual Assistant",
+    "intro": "Discover how Mimic Minds is shaping the future of AI avatars through product innovation, real-world deployments, research, partnerships, global conferences, media features, and industry leadership.",
+    "newsletterText": "Get the latest product updates, company news, and insights on embodied AI delivered to your inbox. No spam — just the stories that matter.",
+    "categoryDescription": ""
+  }
+}

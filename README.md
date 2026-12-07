@@ -47,3 +47,13 @@ The sticky header follows the supplied screenshot: only the centered gradient-bo
 The preview includes static galleries on the blog, project, newsroom and enterprise pages, nine blog listing pages for the 106 captured posts, keyboard-operable pricing tabs, aligned persona action rows, and grouped desktop/mobile navigation. Seven fixed-height content sections were rebuilt with intrinsic grids so text determines their height. About, Contact and newsletter forms use their individual original Wix form IDs. The newsletter consent is required and unchecked by default; Contact retains its subject choices and consent. All form schemas are read live before submission is enabled. Schema snapshots provide initial HTML labels and controls without storing visitor authorization.
 
 QA covers the 202 original routes at mobile and desktop widths, plus pagination, navigation, gallery image visibility, pricing tabs and form validation. This checks the captured content and preview implementation; it is not a claim that every external application integration has been migrated.
+
+## Original-site comparison and journal redesign, 7 December 2026
+
+A fresh, script-free source review covered 203 unique production pages, including the newly published AI Clone article. Native blog and category listings and all 107 individual article pages now use shared editorial components. Original article text, images, tables, internal links, related-post selections and SEO tags are retained. The current production source is the refreshed SEO baseline; the older source baseline is archived outside this repository.
+
+Navigation labels use regular weight, mega-menu redirect glyphs are removed, and pages with FAQs use the homepage numbered accordion treatment. Additional tablet layouts were repaired. The project enquiry card is compact, about 455px tall at desktop width, with balanced copy alignment and a stacked phone layout.
+
+Image checks found malformed nested CDN URLs and two articles whose published records contained `seo-*` placeholders. The original image files were recovered through read-only Media Manager filename searches, with visual checks for duplicate healthcare filenames. No Wix content was changed. Files rejected by Wix's image transformer use their working original URLs. The review's content/media comparison and HTTP asset verification are recorded in the external QA deliverables.
+
+The GitHub Pages build runs the SEO baseline check before uploading the deployment artifact. A missing original route, changed title/canonical/description/structured data/social tags, missing original heading, missing noindex or unexpected executable script fails the deployment.

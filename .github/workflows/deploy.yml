@@ -23,6 +23,11 @@ jobs:
       - run: npm run build
         env:
           PREVIEW_BASE: /mimicminds-astro-preview
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4 lxml
+      - run: npm run check:seo
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

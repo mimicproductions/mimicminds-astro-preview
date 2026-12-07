@@ -49,3 +49,16 @@ for (const list of document.querySelectorAll('[role="tablist"]')) {
  for(const tab of tabs){tab.addEventListener('click',()=>select(tab));tab.addEventListener('keydown',e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();select(tab)}if(['ArrowLeft','ArrowRight','Home','End'].includes(e.key)){e.preventDefault();const i=tabs.indexOf(tab);const next=e.key==='Home'?tabs[0]:e.key==='End'?tabs.at(-1):tabs[(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length];select(next);next.focus();}})}
  if(tabs.length)select(tabs.find(t=>t.getAttribute('aria-selected')==='true')||tabs[0]);
 }
+
+// Keep article image expansion accessible without the Wix viewer runtime.
+for(const opener of document.querySelectorAll('.mm-image-zoom')){
+ opener.addEventListener('click',()=>{
+  const source=opener.closest('.mm-article-image')?.querySelector('img');if(!source)return;
+  const dialog=document.createElement('dialog');dialog.className='mm-image-dialog';dialog.setAttribute('aria-label','Image preview');
+  const close=document.createElement('button');close.type='button';close.textContent='Close';close.setAttribute('aria-label','Close image preview');
+  const image=document.createElement('img');image.src=source.currentSrc||source.src;image.alt=source.alt;
+  dialog.append(close,image);document.body.append(dialog);const previousOverflow=document.body.style.overflow;document.body.style.overflow='hidden';
+  close.onclick=()=>dialog.close();dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close()});
+  dialog.addEventListener('close',()=>{document.body.style.overflow=previousOverflow;dialog.remove();opener.focus()},{once:true});dialog.showModal();
+ });
+}

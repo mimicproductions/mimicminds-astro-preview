@@ -1,80 +1,99 @@
 [
   {
+    "slug": "post/ai-clone",
+    "title": "AI Clone: How to Create an AI Version of Yourself That Talks, Answers and Sounds Like You",
+    "description": "What an AI clone is, how to create an AI version of yourself step by step, text vs voice vs video vs interactive clones, costs, consent rules and best uses.",
+    "image": "https://static.wixstatic.com/media/2471da_9ad73a7bb6bb4eecb6df9306b535a82e~mv2.jpg/v1/fill/w_465,h_250,fp_0.50_0.50,q_85,enc_avif,quality_auto/2471da_9ad73a7bb6bb4eecb6df9306b535a82e~mv2.webp",
+    "alt": "Cover: confident professional woman standing next to a large screen showing a realistic digital version of herself in a bright modern studio. Text: AI Clone",
+    "date": "2026-12-07T09:59:25.308Z"
+  },
+  {
     "slug": "post/conversational-ai-avatar",
     "title": "Conversational AI Avatar: What It Is, How It Works and Where Businesses Use It",
     "description": "What a conversational AI avatar is, how speech, language models, voice and real-time animation work together, where businesses use them and how to launch one.",
-    "image": "https://static.wixstatic.com/media/2471da_005d34c132f649ec9e27747b5cf9c72a~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_005d34c132f649ec9e27747b5cf9c72a~mv2.jpg",
-    "date": "2026-12-03T07:37:29.361Z"
+    "image": "https://static.wixstatic.com/media/2471da_005d34c132f649ec9e27747b5cf9c72a~mv2.jpg/v1/fill/w_466,h_250,fp_0.50_0.50,q_85,enc_avif,quality_auto/2471da_005d34c132f649ec9e27747b5cf9c72a~mv2.webp",
+    "date": "2026-12-03T07:37:29.361Z",
+    "alt": "Friendly realistic digital human assistant on a large screen in a bright modern lobby, talking with a smiling visitor. Text: Conversational AI Avatar"
   },
   {
     "slug": "post/eu-ai-act-ai-avatars",
     "title": "EU AI Act and AI Avatars: What Businesses Must Disclose in 2026",
     "description": "How the EU AI Act transparency rules apply to AI avatars and digital humans: when to tell users they are talking to AI, labelling synthetic content, and what to check.",
-    "image": "https://static.wixstatic.com/media/2471da_92647c7c592f46d387458c541c5f048e~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_92647c7c592f46d387458c541c5f048e~mv2.jpg",
-    "date": "2026-12-01T09:25:47.831Z"
+    "image": "https://static.wixstatic.com/media/2471da_92647c7c592f46d387458c541c5f048e~mv2.jpg/v1/fill/w_465,h_250,fp_0.50_0.50,q_85,enc_avif,quality_auto/2471da_92647c7c592f46d387458c541c5f048e~mv2.webp",
+    "date": "2026-12-01T09:25:47.831Z",
+    "alt": "Friendly digital human assistant on a large screen in a modern European office lobby, with a small AI badge in the corner of the screen. Text: EU AI Act and AI Avatars"
   },
   {
     "slug": "post/ai-lead-qualification-questions",
     "title": "AI Lead Qualification: 10 Questions Your Website Avatar Should Ask",
     "description": "Explore 10 AI lead qualification questions for website avatars, with practical conversation paths, sales handoff tips and a checklist for your first pilot.",
-    "image": "https://static.wixstatic.com/media/1a8f1f_7a1bca833bb4463daf82e8eacac1c874~mv2.jpeg/v1/fill/w_1200,h_627,al_c/1a8f1f_7a1bca833bb4463daf82e8eacac1c874~mv2.jpeg",
-    "date": "2026-11-24T06:45:28.512Z"
+    "image": "https://static.wixstatic.com/media/2471da_c8ec1c5f74554ed2a98c62125ad540a5~mv2.jpg/v1/fill/w_465,h_250,fp_0.50_0.50,q_85,enc_avif,quality_auto/2471da_c8ec1c5f74554ed2a98c62125ad540a5~mv2.webp",
+    "date": "2026-11-24T06:45:28.512Z",
+    "alt": "AI Lead Qualification: 10 Questions Your Website Avatar Should Ask"
   },
   {
     "slug": "post/how-to-choose-conversational-ai-platform",
     "title": "How to Choose a Conversational AI Platform for Your Business",
-    "description": "How to choose a conversational AI platform that fits your tech stack: answer quality, integrations, voice, security, cost and support.",
-    "image": "https://static.wixstatic.com/media/2471da_4c49d666f1fc4aed82d4a5d157e5009f~mv2.jpg/v1/fill/w_1600,h_860,al_c/2471da_4c49d666f1fc4aed82d4a5d157e5009f~mv2.jpg",
-    "date": "2026-11-19T12:41:35.037Z"
+    "description": "Compare conversational AI platforms by answer quality, integrations, cost and support. Use a practical buyer checklist to find the right fit for your business.",
+    "image": "https://static.wixstatic.com/media/2471da_4c49d666f1fc4aed82d4a5d157e5009f~mv2.jpg/v1/fill/w_466,h_250,fp_0.50_0.50,q_85,enc_avif,quality_auto/2471da_4c49d666f1fc4aed82d4a5d157e5009f~mv2.webp",
+    "date": "2026-11-19T12:41:35.037Z",
+    "alt": "How to Choose a Conversational AI Platform for Your Business"
   },
   {
     "slug": "post/how-to-launch-ai-avatar-pilot",
     "title": "How to Launch an AI Avatar Pilot: A Practical Guide for Businesses",
     "description": "Plan an AI avatar pilot with clear goals, approved knowledge, human handoffs and useful tests. Learn what to prepare before a wider business rollout.",
-    "image": "https://static.wixstatic.com/media/2471da_6b96256026564783b1cd8aa6a276970e~mv2.jpg/v1/fill/w_1600,h_860,al_c/2471da_6b96256026564783b1cd8aa6a276970e~mv2.jpg",
-    "date": "2026-11-12T14:46:46.449Z"
+    "image": "https://static.wixstatic.com/media/2471da_6b96256026564783b1cd8aa6a276970e~mv2.jpg/v1/fill/w_465,h_250,fp_0.50_0.50,q_85,enc_avif,quality_auto/2471da_6b96256026564783b1cd8aa6a276970e~mv2.webp",
+    "date": "2026-11-12T14:46:46.449Z",
+    "alt": "How to Launch an AI Avatar Pilot: A Practical Guide for Businesses"
   },
   {
     "slug": "post/build-ai-knowledge-base-customer-facing-avatars",
     "title": "How to Build an AI Knowledge Base for Customer-Facing Avatars",
     "description": "Build an AI knowledge base for customer-facing avatars. Learn to organize documents, approve answers, test responses and keep business information current.",
-    "image": "https://static.wixstatic.com/media/2471da_8526492ca6fc497b896dda012c06fbcd~mv2.jpg/v1/fill/w_1600,h_860,al_c/2471da_8526492ca6fc497b896dda012c06fbcd~mv2.jpg",
-    "date": "2026-11-05T17:31:31.000Z"
+    "image": "https://static.wixstatic.com/media/2471da_8526492ca6fc497b896dda012c06fbcd~mv2.jpg/v1/fill/w_465,h_250,fp_0.50_0.50,q_85,enc_avif,quality_auto/2471da_8526492ca6fc497b896dda012c06fbcd~mv2.webp",
+    "date": "2026-11-05T17:31:31.000Z",
+    "alt": "How to Build an AI Knowledge Base for Customer-Facing Avatars"
   },
   {
     "slug": "post/ai-interview-practice",
     "title": "AI Interview Practice: How to Prepare With AI Avatars",
-    "description": "Practice with an AI avatar interviewer: role-specific questions, STAR answers, instant feedback and tips to prepare for your next interview.",
-    "image": "https://static.wixstatic.com/media/2471da_1a01f06ef57e4521be26d1d5d05215ac~mv2.jpg/v1/fill/w_1600,h_860,al_c/2471da_1a01f06ef57e4521be26d1d5d05215ac~mv2.jpg",
-    "date": "2026-11-02T17:01:51.546Z"
+    "description": "Learn how to use AI avatars for mock interviews, practice role-specific questions, structure STAR answers, and review feedback before your next interview.",
+    "image": "https://static.wixstatic.com/media/2471da_1a01f06ef57e4521be26d1d5d05215ac~mv2.jpg/v1/fill/w_466,h_250,fp_0.50_0.50,q_85,enc_avif,quality_auto/2471da_1a01f06ef57e4521be26d1d5d05215ac~mv2.webp",
+    "date": "2026-11-02T17:01:51.546Z",
+    "alt": "AI Interview Practice: How to Prepare With AI Avatars"
   },
   {
     "slug": "post/ai-sales-roleplay-scenarios",
     "title": "AI Sales Roleplay: 7 Practical Scenarios for Sales Teams",
-    "description": "What sales scenarios can AI simulate? 7 AI sales roleplay scenarios for discovery, demos and objections, with custom setups and rep scoring.",
-    "image": "https://static.wixstatic.com/media/1a8f1f_1a97f3e8ef644f429eded45a0b3eaaaa~mv2.jpg/v1/fill/w_1600,h_1067,al_c/1a8f1f_1a97f3e8ef644f429eded45a0b3eaaaa~mv2.jpg",
-    "date": "2026-10-29T13:09:00.923Z"
+    "description": "Explore seven AI sales roleplay scenarios for discovery calls, demos and objections. Learn how to plan avatar-led practice and evaluate your sales team.",
+    "image": "https://static.wixstatic.com/media/2471da_660ceb2f99864cdf9972fe2298c84585~mv2.jpg/v1/fill/w_465,h_250,fp_0.50_0.50,q_85,enc_avif,quality_auto/2471da_660ceb2f99864cdf9972fe2298c84585~mv2.webp",
+    "date": "2026-10-29T13:09:00.923Z",
+    "alt": "AI Sales Roleplay: 7 Practical Scenarios for Sales Teams"
   },
   {
     "slug": "post/digital-kiosk-vs-ai-kiosk",
     "title": "Digital Kiosk vs AI Kiosk: Costs, Features & Use Cases",
-    "description": "What is an AI kiosk? Compare AI assistant kiosks with standard digital kiosks: conversation, avatars, languages, updates and deployment needs.",
-    "image": "https://static.wixstatic.com/media/2471da_427bf02387564ab5bbbcdf79144459e2~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_427bf02387564ab5bbbcdf79144459e2~mv2.jpg",
-    "date": "2026-10-22T10:00:00Z"
+    "description": "Digital kiosk or AI kiosk? Compare features, total cost, integrations, accessibility, privacy, use cases and ROI before choosing a system.",
+    "image": "https://static.wixstatic.com/media/2471da_427bf02387564ab5bbbcdf79144459e2~mv2.jpg/v1/fill/w_465,h_250,fp_0.50_0.50,q_85,enc_avif,quality_auto/2471da_427bf02387564ab5bbbcdf79144459e2~mv2.webp",
+    "date": "2026-10-22T10:00:00Z",
+    "alt": "Digital Kiosk vs AI Kiosk: Costs, Features & Use Cases"
   },
   {
     "slug": "post/ai-lip-sync-for-avatars",
     "title": "AI Lip Sync for Avatars: How Talking Avatars Match Speech Naturally",
-    "description": "Learn how to match an avatar's voice and lip movements. Compare video and real-time workflows, diagnose timing faults and test speech before publishing.",
-    "image": "https://static.wixstatic.com/media/2471da_7b6551ed476744b8b9b79c617b6ce55b~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_7b6551ed476744b8b9b79c617b6ce55b~mv2.jpg",
-    "date": "2026-10-16T11:28:43.522Z"
+    "description": "Discover how ai lip sync turns speech into believable mouth movement, why avatars look off, and how to get natural real time lip sync for business video.",
+    "image": "https://static.wixstatic.com/media/2471da_7b6551ed476744b8b9b79c617b6ce55b~mv2.jpg/v1/fill/w_466,h_250,fp_0.50_0.50,q_85,enc_avif,quality_auto/2471da_7b6551ed476744b8b9b79c617b6ce55b~mv2.webp",
+    "date": "2026-10-16T11:28:43.522Z",
+    "alt": "AI Lip Sync for Avatars: How Talking Avatars Match Speech Naturally"
   },
   {
     "slug": "post/conversational-ai-voice-assistants",
-    "title": "Conversational AI Voice Assistants: How Natural Voice Agents Work",
-    "description": "How conversational AI works in voice assistants: speech recognition, language models and text to speech, plus business uses, latency and privacy.",
-    "image": "https://static.wixstatic.com/media/1a8f1f_62c47c29cfa747519b697a0792bbbd44~mv2.jpeg/v1/fill/w_2000,h_1333,al_c,q_90,usm_0.66_1.00_0.01/1a8f1f_62c47c29cfa747519b697a0792bbbd44~mv2.jpeg",
-    "date": "2026-10-16T07:39:06.187Z"
+    "title": "Conversational AI Voice Assistants: How Voice Agents Work",
+    "description": "Learn how conversational AI voice assistants understand speech, respond naturally, connect to business systems and hand complex requests to people.",
+    "image": "https://static.wixstatic.com/media/2471da_4a57d60941554443bb6a30a0e913e931~mv2.jpg/v1/fill/w_465,h_250,fp_0.50_0.50,q_85,enc_avif,quality_auto/2471da_4a57d60941554443bb6a30a0e913e931~mv2.webp",
+    "date": "2026-10-16T07:39:06.187Z",
+    "alt": "Conversational AI voice assistant handling a natural spoken interaction"
   },
   {
     "slug": "post/ai-spokesperson-vs-human-spokesperson-cost-scale-and-use-cases",
@@ -113,8 +132,8 @@
   },
   {
     "slug": "post/ai-receptionist-explained",
-    "title": "What Is an AI Receptionist? Features, Benefits and Use Cases",
-    "description": "What is an AI receptionist? See how AI virtual receptionists answer calls, book appointments and greet visitors for small businesses, with costs.",
+    "title": "What Is an AI Receptionist? Benefits, Uses and Costs",
+    "description": "See how an AI receptionist answers calls, books appointments and helps website or kiosk visitors, including benefits, limits and cost factors.",
     "image": "https://static.wixstatic.com/media/2471da_6a81587448994a98b22f85ff075ae52f~mv2.jpg/v1/fill/w_1600,h_860,al_c/2471da_6a81587448994a98b22f85ff075ae52f~mv2.jpg",
     "date": "2026-09-01T13:47:58.032Z"
   },
@@ -260,8 +279,8 @@
   },
   {
     "slug": "post/ai-sales-avatar",
-    "title": "AI Sales Avatars: Use Cases, Benefits and Implementation",
-    "description": "How an AI sales avatar qualifies leads, answers buyer questions and runs product demos 24/7, plus sales roleplay training and pilot steps.",
+    "title": "AI Sales Avatars: Use Cases, Benefits and Setup",
+    "description": "Learn how AI sales avatars qualify leads, explain products, answer questions and support human handoffs across websites, kiosks and digital journeys.",
     "image": "https://static.wixstatic.com/media/2471da_f29ab938eac54fe8b2c7de06dd5ee31e~mv2.png/v1/fill/w_1088,h_584,al_c/2471da_f29ab938eac54fe8b2c7de06dd5ee31e~mv2.png",
     "date": "2026-06-02T09:37:15.312Z"
   },
@@ -442,8 +461,8 @@
   },
   {
     "slug": "post/best-ai-avatar-services-for-multilingual-marketing-campaigns",
-    "title": "Multilingual Marketing with AI Avatars: Strategy and Scale",
-    "description": "How to choose a multilingual AI avatar service for global ad campaigns: languages, accents, voice quality, brand consistency and a pilot brief.",
+    "title": "Best AI Avatar Services for Multilingual Marketing",
+    "description": "Compare what to look for in AI avatar services for multilingual marketing, including localization, brand control, voice quality and campaign scale.",
     "image": "https://static.wixstatic.com/media/2471da_99261b0b44454b4caab4b4c6ee346892~mv2.png/v1/fill/w_1196,h_642,al_c/2471da_99261b0b44454b4caab4b4c6ee346892~mv2.png",
     "date": "2026-02-24T15:03:35.705Z"
   },
@@ -590,14 +609,14 @@
   {
     "slug": "post/what-is-an-ai-agent",
     "title": "What Is an AI Agent? How It Works, Types and Examples",
-    "description": "What is an AI agent? Simple definition, how AI agents plan, use tools and memory, the main types, real examples, and how they differ from chatbots.",
+    "description": "Learn what an AI agent is, how it uses models, memory and tools, the main agent types, real examples, benefits, risks and evaluation criteria.",
     "image": "https://static.wixstatic.com/media/2471da_fb91836e87944eaebdd03914696f08dc~mv2.jpg/v1/fill/w_1196,h_642,al_c/2471da_fb91836e87944eaebdd03914696f08dc~mv2.jpg",
     "date": "2025-11-25T13:05:12.838Z"
   },
   {
     "slug": "post/ai-influencers-vs-human-influencers",
-    "title": "AI Influencers vs Human Influencers: Costs, Trust and Campaign Results",
-    "description": "AI influencer vs real influencer: compare cost, audience trust, rights and campaign fit, and learn when human influencers still win.",
+    "title": "AI Influencers vs Human Influencers: Key Differences",
+    "description": "Compare AI and human influencers by cost, trust, control, scalability and campaign fit. See where each option works best for brands.",
     "image": "https://static.wixstatic.com/media/2471da_d5490c0fd55a4f3c961cabce3d720c63~mv2.jpg/v1/fill/w_1088,h_584,al_c/2471da_d5490c0fd55a4f3c961cabce3d720c63~mv2.jpg",
     "date": "2025-11-22T04:19:56Z"
   },
@@ -632,7 +651,7 @@
   {
     "slug": "post/multilingual-ai-avatars",
     "title": "Multilingual AI Avatars: How They Work and How to Create One",
-    "description": "What a multilingual AI avatar can do: speak and switch languages, localize ads, training and support, and keep lip sync and voice natural.",
+    "description": "Learn how multilingual AI avatars use voice, translation and lip sync for global marketing, training and support, with practical setup guidance.",
     "image": "https://static.wixstatic.com/media/2471da_435ab73e322d4a57ad555ecc19a6d88b~mv2.jpg/v1/fill/w_1600,h_860,al_c/2471da_435ab73e322d4a57ad555ecc19a6d88b~mv2.jpg",
     "date": "2025-11-04T10:54:34Z"
   },
@@ -652,8 +671,8 @@
   },
   {
     "slug": "post/ai-in-the-entertainment-industry",
-    "title": "AI in Entertainment: Uses, Benefits and Industry Trends",
-    "description": "How AI in entertainment is changing film, TV, games and live events: production, localization, personalization, virtual hosts and rights risks.",
+    "title": "AI in Media and Entertainment: Uses and Examples",
+    "description": "See how AI is used in media and entertainment for virtual characters, production, localization, personalization and interactive audience experiences.",
     "image": "https://static.wixstatic.com/media/2471da_ffa614ca408a45bb88d3c0cee22e5a43~mv2.jpg/v1/fill/w_1600,h_860,al_c/2471da_ffa614ca408a45bb88d3c0cee22e5a43~mv2.jpg",
     "date": "2025-10-24T15:38:28Z"
   },
@@ -661,7 +680,7 @@
     "slug": "post/virtual-brand-ambassadors",
     "title": "Virtual Brand Ambassadors: Benefits, Uses and Examples",
     "description": "What a virtual brand ambassador does for customer service and campaigns, scripted vs conversational avatars, future trends and pilot steps.",
-    "image": "https://static.wixstatic.com/media/2471da_d708f687522b4ab49a9e180a6157cf46~mv2.jpg/v1/fill/w_1305,h_700,al_c/2471da_d708f687522b4ab49a9e180a6157cf46~mv2.jpg",
+    "image": "https://static.wixstatic.com/media/2471da_d708f687522b4ab49a9e180a6157cf46~mv2.jpg",
     "date": "2025-10-21T10:49:36Z"
   },
   {
@@ -673,8 +692,8 @@
   },
   {
     "slug": "post/ai-npcs-in-gaming",
-    "title": "AI NPCs in Gaming: How Intelligent Characters Change Gameplay",
-    "description": "How AI NPCs work in games: generative dialogue, memory and behavior, RPG examples, tools studios use, and design limits for NPC AI.",
+    "title": "AI NPCs in Games: How NPC AI Works",
+    "description": "Learn how AI NPCs use dialogue, memory, goals and game-state controls to create responsive characters, quests and player experiences.",
     "image": "https://static.wixstatic.com/media/2471da_d0aa9bc18851459e90a1278a69c7bdc3~mv2.jpg/v1/fill/w_1305,h_700,al_c/2471da_d0aa9bc18851459e90a1278a69c7bdc3~mv2.jpg",
     "date": "2025-10-14T08:19:11.200Z"
   },
@@ -687,8 +706,8 @@
   },
   {
     "slug": "post/agentic-ai-vs-generative-ai-key-differences-explained",
-    "title": "Agentic AI vs Generative AI: Differences and Use Cases",
-    "description": "Agentic AI vs generative AI: generative AI creates content from prompts, agentic AI plans and acts toward goals. Compare how they work and uses.",
+    "title": "Generative AI vs Agentic AI: Key Differences",
+    "description": "Compare generative AI and agentic AI by outputs, planning, tool use, autonomy, risks and business use cases, with a clear side-by-side explanation.",
     "image": "https://static.wixstatic.com/media/2471da_cde55b26a3814774b2971be6f5888f21~mv2.jpg/v1/fill/w_1600,h_860,al_c/2471da_cde55b26a3814774b2971be6f5888f21~mv2.jpg",
     "date": "2025-10-01T09:46:32Z"
   },
@@ -702,7 +721,7 @@
   {
     "slug": "post/the-future-of-digital-interaction-conversational-ai-avatars",
     "title": "Conversational AI Avatars: Uses, Benefits and How They Work",
-    "description": "How conversational AI avatars change digital interaction: chatbot vs avatar, website and kiosk deployment, integrations and a business pilot brief.",
+    "description": "Learn how conversational AI avatars combine language models, voice and real-time animation for support, sales, training and interactive experiences.",
     "image": "https://static.wixstatic.com/media/2471da_102eec214e1c4bb09cac189b2f88b228~mv2.png/v1/fill/w_1305,h_701,al_c/2471da_102eec214e1c4bb09cac189b2f88b228~mv2.png",
     "date": "2025-09-25T11:20:21Z"
   },

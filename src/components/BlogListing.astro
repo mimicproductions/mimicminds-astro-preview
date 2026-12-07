@@ -1,0 +1,13 @@
+---
+import SiteHeader from './SiteHeader.astro';
+import SiteFooter from './SiteFooter.astro';
+import Newsletter from './Newsletter.astro';
+import BlogCard from './BlogCard.astro';
+import listings from '../data/blog-listings.json';
+import cards from '../data/blog-cards.json';
+const {slug='blog',pagination=1}=Astro.props;
+const listing=listings[slug]||listings.blog;const posts=pagination>1?cards.slice((pagination-1)*12,pagination*12):listing.cards;
+const base=import.meta.env.BASE_URL.replace(/\/$/,'');const total=Math.ceil(cards.length/12);
+const categories=Object.entries(listings).filter(([path])=>path.startsWith('blog/categories/'));
+---
+<div class="mm-home-site mm-editorial-site"><a class="mm-skip-link" href="#main-content">Skip to content</a><SiteHeader/><main id="main-content" class="mm-journal"><header class="mm-journal-hero mm-editorial-container"><div><p class="mm-editorial-kicker">THE MIMIC MINDS JOURNAL</p><h1>{listing.title}</h1></div><div class="mm-journal-intro"><p>{listing.intro}</p><a href="#journal-stories">Explore the journal <span aria-hidden="true">↓</span></a></div></header><div class="mm-journal-body mm-editorial-container"><nav class="mm-journal-categories" aria-label="Article categories"><a href={`${base}/blog`} aria-current={slug==='blog'?'page':undefined}>All Posts</a>{categories.map(([path,data])=><a href={`${base}/${path}`} aria-current={slug===path?'page':undefined}>{data.category}</a>)}</nav><section id="journal-stories" aria-labelledby="journal-section-title"><div class="mm-journal-section-title"><h2 id="journal-section-title">{listing.category}</h2>{pagination>1&&<p>Page {pagination} of {total}</p>}</div>{listing.categoryDescription&&<p class="mm-journal-category-description">{listing.categoryDescription}</p>}{posts[0]&&<BlogCard post={posts[0]} featured/>}<div class="mm-journal-grid">{posts.slice(1).map(post=><BlogCard post={post}/>)}</div></section>{slug==='blog'&&<nav aria-label="Blog pages" class="mm-blog-pages">{Array.from({length:total},(_,i)=><a href={`${base}/blog${i?`/page/${i+1}`:''}`} aria-current={pagination===i+1?'page':undefined} aria-label={`Page ${i+1}`}>{i+1}</a>)}</nav>}<Newsletter listing/></div></main><SiteFooter/></div>
