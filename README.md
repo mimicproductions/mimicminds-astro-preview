@@ -57,3 +57,7 @@ Navigation labels use regular weight, mega-menu redirect glyphs are removed, and
 Image checks found malformed nested CDN URLs and two articles whose published records contained `seo-*` placeholders. The original image files were recovered through read-only Media Manager filename searches, with visual checks for duplicate healthcare filenames. No Wix content was changed. Files rejected by Wix's image transformer use their working original URLs. The review's content/media comparison and HTTP asset verification are recorded in the external QA deliverables.
 
 The GitHub Pages build runs the SEO baseline check before uploading the deployment artifact. A missing original route, changed title/canonical/description/structured data/social tags, missing original heading, missing noindex or unexpected executable script fails the deployment.
+
+## Typography follow-up
+
+A computed-style audit now includes every visible text node, including untagged Wix widget text. Remaining IBM Plex Sans, Eurostile and Madefor font rules are overridden by the shared Arial family. Editorial headings and body spacing use the homepage type roles. The remaining 14 legacy accordion templates now use the shared FAQ component. The editorial stylesheet uses a content-hashed query version to refresh existing browser caches.

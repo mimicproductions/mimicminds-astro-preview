@@ -1,5 +1,6 @@
 ---
 import cards from '../../../data/blog-cards.json';
+import {editorialVersion} from '../../../utils/editorial-version';
 import routes from '../../../data/routes.json';
 import {readFileSync} from 'node:fs';
 import BlogListing from '../../../components/BlogListing.astro';
@@ -12,4 +13,4 @@ const source = JSON.parse(readFileSync('src/data/pages/' + blogRoute.file, 'utf8
 const head = source.head.replace(/<link\b[^>]*href="[^"]*\/assets\/style-[^"]*"[^>]*>/g, '').replaceAll('@@BASE@@', base).replaceAll('https://www.mimicminds.com/blog', 'https://www.mimicminds.com/blog/page/' + current);
 
 ---
-<!doctype html><html lang="en"><head><Fragment set:html={head}/><link rel="stylesheet" href={`${base}/assets/polish.css`}/><link rel="stylesheet" href={`${base}/assets/typography.css`}/><link rel="stylesheet" href={`${base}/assets/editorial.css`}/></head><body class="responsive"><BlogListing pagination={current}/><script is:inline src={`${base}/assets/preview.js`}></script><script>import '../../../scripts/enquiry-form';</script></body></html>
+<!doctype html><html lang="en"><head><Fragment set:html={head}/><link rel="stylesheet" href={`${base}/assets/polish.css`}/><link rel="stylesheet" href={`${base}/assets/typography.css`}/><link rel="stylesheet" href={`${base}/assets/editorial.css?v=${editorialVersion}`}/></head><body class="responsive"><BlogListing pagination={current}/><script is:inline src={`${base}/assets/preview.js`}></script><script>import '../../../scripts/enquiry-form';</script></body></html>
