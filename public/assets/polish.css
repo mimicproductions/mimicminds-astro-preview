@@ -90,3 +90,8 @@ html,body{margin:0;padding:0}
 html{scroll-padding-top:116px}
 @media(max-width:640px){.mm-logo-marquee-group{gap:32px;padding-right:32px}.mm-logo-marquee-group img{width:120px;height:44px;flex-basis:120px}.mm-enquiry .mm-copy{padding-top:0}.mm-enquiry-form iframe{height:640px;border-radius:14px}.mm-sticky-header .mm-header-wrap{padding-top:14px!important}html{scroll-padding-top:96px}}
 @media(prefers-reduced-motion:reduce){.mm-logo-marquee{overflow-x:auto;mask-image:none;-webkit-mask-image:none}.mm-logo-marquee-track{animation:none}.mm-logo-marquee-group[aria-hidden="true"]{display:none}}
+/* Screenshot reference: the floating pill alone carries the frosted surface. */
+.mm-site-header.mm-sticky-header,.mm-legacy-header.mm-sticky-header{background:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;box-shadow:none!important;pointer-events:none}
+.mm-sticky-header .mm-header-pill{pointer-events:auto;border-width:2px;background:linear-gradient(110deg,rgba(217,247,240,.82),rgba(255,255,255,.90) 37%,rgba(255,255,255,.93)) padding-box,linear-gradient(110deg,#12bda7,#4f8eff,#8960ff) border-box;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.mm-sticky-header.mm-header-scrolled .mm-header-pill{box-shadow:0 5px 22px #071a3008}
+.mm-desktop-nav>a:first-child{color:#12bda7!important}

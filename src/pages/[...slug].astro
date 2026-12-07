@@ -13,5 +13,5 @@ const rewrite = (html: string) => html.replaceAll('@@HEADER@@', header).replaceA
 const head = page.slug ? page.head : page.head.replace(/<link\b[^>]*href="[^"]*\/assets\/style-[^"]*"[^>]*>/g, '');
 ---
 <!DOCTYPE html>
-<html lang="en"><head><Fragment set:html={rewrite(head)} /><link rel="stylesheet" href={`${base}/assets/preview.css`} /><link rel="stylesheet" href={`${base}/assets/polish.css`} /></head>
+<html lang="en"><head><Fragment set:html={rewrite(head)} /><link rel="stylesheet" href={`${base}/assets/preview.css`} /><link rel="stylesheet" href={`${base}/assets/polish.css`} /><link rel="stylesheet" href={`${base}/assets/typography.css`} /></head>
 <body class="responsive">{page.slug ? <Fragment set:html={rewrite(page.body)} /> : <HomePage />}<script is:inline src={`${base}/assets/preview.js`}></script></body></html>

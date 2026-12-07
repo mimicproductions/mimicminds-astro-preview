@@ -31,3 +31,9 @@ The reference design was inspected using a fresh isolated Playwright context wit
 ## Responsive polish
 
 `public/assets/polish.css` controls the homepage grid, section rhythm, type scale, card and media ratios, shared header/footer, focus styles and mobile text corrections. The original teal-to-purple gradients, navy text, white/pale backgrounds, section order, metadata and page URLs are retained. FAQs use native accessible details controls. Shared navigation includes desktop dropdowns, keyboard dismissal and a mobile dialog with scroll locking.
+
+## Shared typography
+
+`public/assets/typography.css` is the authoritative scale for all routes: Arial throughout; body 16px, buttons/navigation 14px, small labels 12px, captions/footer 14px and card titles 20px. Page headings use 56/44/32px and section headings 36/32/28px across desktop/tablet/mobile. Legacy editor elements carry `data-mm-type` visual roles so prose stored in h4/h5 tags and pricing numbers stored in paragraphs still receive the correct size. Existing heading tags, text and metadata are preserved. Pricing cards stack on narrow screens to fit readable text.
+
+The sticky header follows the supplied screenshot: only the centered gradient-border pill is frosted, with transparent space around it and no full-width white bar. The pill stays fixed at a small top offset on every route.
