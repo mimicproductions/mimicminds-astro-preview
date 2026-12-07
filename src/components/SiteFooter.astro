@@ -1,0 +1,5 @@
+---
+import template from '../data/footer.html?raw';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<footer class="mm-site-footer"><Fragment set:html={template.replaceAll('@@BASE@@', base)} /></footer>

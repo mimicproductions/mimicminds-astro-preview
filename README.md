@@ -1,6 +1,6 @@
 # Mimic Minds Astro design preview
 
-A static Astro recreation of the current Mimic Minds website, captured on 7 December 2026. All 202 sitemap-listed URLs are built as real HTML pages. The current Wix design rules, page content, original metadata and structured data are retained. Wix runtime and analytics scripts are excluded from this separate preview. Native JavaScript handles background videos, FAQ controls and mobile navigation.
+An Astro design preview of Mimic Minds, captured and polished on 7 December 2026. The homepage and shared navigation/footer use native responsive components, while inner pages retain their existing content and design rules. All 202 sitemap-listed URLs are built as real HTML pages. The current Wix design rules, page content, original metadata and structured data are retained. Wix runtime and analytics scripts are excluded from this separate preview. Native JavaScript handles background videos, FAQ controls and mobile navigation.
 
 ## Run
 
@@ -20,10 +20,14 @@ Every page has `noindex, nofollow`. Canonical links, Open Graph URLs and structu
 
 ## Scope and production migration
 
-This is a review build, not a production cutover. Layout rules and semantic HTML are retained from the current published site as migration data, rendered through Astro's static route. It is not a clean-room component rewrite or a Wix CMS integration. Media and fonts continue to use the existing asset CDNs. Native previews replace Wix's dynamic runtime; some app-driven features such as search, pagination, filters, sign-in, live chat and third-party forms need separate production integration and acceptance testing. Studio sign-in links keep their original destination. The homepage enquiry form is opened deliberately through its original external link instead of an automatic embedded request.
+This is a review build, not a production cutover. Layout rules and semantic HTML are retained from the current published site as migration data, rendered through Astro's static route. The homepage is implemented in `src/components/HomePage.astro` with preserved content in `src/data/home.json`. Header and footer templates are shared by all routes. Inner pages retain the captured Wix markup; this is not a Wix CMS integration. Media and fonts continue to use the existing asset CDNs. Native previews replace Wix's dynamic runtime; some app-driven features such as search, pagination, filters, sign-in, live chat and third-party forms need separate production integration and acceptance testing. Studio sign-in links keep their original destination. The homepage enquiry form is opened deliberately through its original external link instead of an automatic embedded request.
 
 Before any production migration: refresh all CMS/blog data and this baseline, verify every live URL including redirects and query routes, test forms and app integrations, preserve the production analytics and consent setup, use the same domain and canonical URL policy, confirm actual 404/redirect behavior, regenerate the production sitemap, and remove preview noindex only in the production deployment. Do not deploy this preview configuration to the live domain. Rankings cannot be guaranteed unchanged by a platform migration.
 
 ## Analytics-safe review
 
 The reference design was inspected using a fresh isolated Playwright context with service workers blocked and request interception installed before navigation. Non-GET requests, fetch/XHR, pings, unknown hosts and detected tracker URLs were blocked. Network evidence is stored alongside the deliverables. Hosting/CDN logs and server-side analytics can still record source requests.
+
+## Responsive polish
+
+`public/assets/polish.css` controls the homepage grid, section rhythm, type scale, card and media ratios, shared header/footer, focus styles and mobile text corrections. The original teal-to-purple gradients, navy text, white/pale backgrounds, section order, metadata and page URLs are retained. FAQs use native accessible details controls. Shared navigation includes desktop dropdowns, keyboard dismissal and a mobile dialog with scroll locking.
