@@ -1,0 +1,16 @@
+---
+import cards from '../../../data/blog-cards.json';
+import routes from '../../../data/routes.json';
+import {readFileSync} from 'node:fs';
+import SiteHeader from '../../../components/SiteHeader.astro';
+import SiteFooter from '../../../components/SiteFooter.astro';
+export const getStaticPaths = () => Array.from({length: 8}, (_, i) => ({params: {page: String(i + 2)}}));
+const current = Number(Astro.params.page);
+const total = Math.ceil(cards.length / 12);
+const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL.slice(0, -1) : import.meta.env.BASE_URL;
+const blogRoute = routes.find(route => route.slug === 'blog');
+const source = JSON.parse(readFileSync('src/data/pages/' + blogRoute.file, 'utf8'));
+const head = source.head.replaceAll('@@BASE@@', base).replaceAll('https://www.mimicminds.com/blog', 'https://www.mimicminds.com/blog/page/' + current);
+
+---
+<!doctype html><html lang="en"><head><Fragment set:html={head}/><link rel="stylesheet" href={`${base}/assets/polish.css`}/><link rel="stylesheet" href={`${base}/assets/typography.css`}/></head><body class="responsive"><div class="mm-home-site"><SiteHeader/><main class="mm-home mm-blog-pagination"><div class="mm-container"><h1>Building the Future, One Story at a Time</h1><h2>All Posts</h2><div class="mm-static-gallery">{cards.slice((current-1)*12,current*12).map(post=><article class="mm-gallery-card"><a href={`${base}/${post.slug}`}><img src={post.image} alt={post.title} loading="lazy"/><div class="mm-gallery-caption"><h2>{post.title}</h2><p>{post.description}</p></div></a></article>)}</div><nav aria-label="Blog pages" class="mm-blog-pages">{Array.from({length:total},(_,i)=><a href={`${base}/blog${i?`/page/${i+1}`:''}`} aria-current={current===i+1?'page':undefined}>{i+1}</a>)}</nav></div></main><SiteFooter/></div><script is:inline src={`${base}/assets/preview.js`}></script></body></html>

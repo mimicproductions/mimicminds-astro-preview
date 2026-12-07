@@ -1,4 +1,4 @@
-// Native page interactions. The original enquiry form loads separately inside its iframe.
+// Native page interactions for the Astro preview.
 const currentScript=document.currentScript;
 const base=new URL(currentScript.src).pathname.replace(/\/assets\/preview\.js$/,'');
 for(const video of document.querySelectorAll('video')){video.muted=true;video.play().catch(()=>{});}
@@ -10,7 +10,18 @@ for(const button of document.querySelectorAll('[data-hook="accordion-item-header
  if(open){fade.style.cssText='opacity:1;visibility:visible;height:auto;max-height:none';fold.style.cssText='height:auto;max-height:none;overflow:visible';}else{fade.setAttribute('style',fade.dataset.originalStyle);fold.setAttribute('style',fold.dataset.originalStyle);}
  });
 }
-const menu=document.createElement('dialog');menu.id='astro-mobile-menu';menu.setAttribute('aria-label','Main menu');menu.innerHTML='<button type="button" aria-label="Close navigation">Close</button><nav>'+[['Mimic AI Studio','mimic-ai-studio'],['Personas','personas'],['Enterprise','enterprise'],['Mimicverse','mimicverse'],['About','about'],['Blog','blog'],['Get started','contact-us']].map(([label,path])=>`<a href="${base}/${path}">${label}</a>`).join('')+'</nav>';document.body.append(menu);
+const menu=document.createElement('dialog');menu.id='astro-mobile-menu';menu.setAttribute('aria-label','Main menu');menu.innerHTML='<button type="button" aria-label="Close navigation">Close</button><nav></nav>';
+const mobileNav=menu.querySelector('nav');
+for(const item of document.querySelector('.mm-desktop-nav').children){
+ if(item.tagName==='A'){mobileNav.append(item.cloneNode(true));}
+ else if(item.tagName==='DETAILS'){
+  const group=document.createElement('details');group.className='mm-mobile-nav-group';
+  const summary=document.createElement('summary');summary.textContent=item.querySelector('summary').textContent;
+  const links=document.createElement('div');links.className='mm-mobile-subnav';
+  for(const link of item.querySelectorAll('.mm-mega-feature-link,.mm-mega-column a')){const a=link.cloneNode(true);for(const arrow of a.querySelectorAll('.mm-mega-arrow'))arrow.remove();links.append(a);}
+  group.append(summary,links);mobileNav.append(group);
+ }
+};document.body.append(menu);
 let opener;menu.querySelector('button').onclick=()=>{menu.close();if(opener){opener.setAttribute('aria-expanded','false');opener.focus();}};
 for(const b of document.querySelectorAll('button[aria-label="Menu"]'))b.addEventListener('click',()=>{opener=b;b.setAttribute('aria-expanded','true');menu.showModal();});
 menu.addEventListener('close',()=>{document.documentElement.style.overflow='';if(opener)opener.setAttribute('aria-expanded','false');});
@@ -29,4 +40,12 @@ if(stickyHeader){
  const syncHeaderSpace=()=>{const height=stickyHeader.getBoundingClientRect().height;spacer.style.setProperty('height',height+'px','important');spacer.style.setProperty('min-height',height+'px','important');};
  syncHeaderSpace();new ResizeObserver(syncHeaderSpace).observe(stickyHeader);
  const reflectScroll=()=>stickyHeader.classList.toggle('mm-header-scrolled',window.scrollY>8);reflectScroll();window.addEventListener('scroll',reflectScroll,{passive:true});
+}
+
+// Captured Wix pricing tabs need native pointer and keyboard behavior.
+for (const list of document.querySelectorAll('[role="tablist"]')) {
+ const tabs=[...list.querySelectorAll('[role="tab"]')];
+ const select=(tab)=>{for(const t of tabs){const active=t===tab;t.setAttribute('aria-selected',String(active));t.tabIndex=active?0:-1;t.classList.toggle('mm-active-tab',active);const panel=document.querySelector(`[role="tabpanel"][aria-labelledby="${t.id}"]`);if(panel){panel.hidden=!active;panel.classList.toggle('mm-active-panel',active);}}};
+ for(const tab of tabs){tab.addEventListener('click',()=>select(tab));tab.addEventListener('keydown',e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();select(tab)}if(['ArrowLeft','ArrowRight','Home','End'].includes(e.key)){e.preventDefault();const i=tabs.indexOf(tab);const next=e.key==='Home'?tabs[0]:e.key==='End'?tabs.at(-1):tabs[(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length];select(next);next.focus();}})}
+ if(tabs.length)select(tabs.find(t=>t.getAttribute('aria-selected')==='true')||tabs[0]);
 }

@@ -1,5 +1,6 @@
 ---
 import routes from '../data/routes.json';
+import {renderFormFields} from '../utils/form-html';
 import HomePage from '../components/HomePage.astro';
 import header from '../data/header.html?raw';
 import footer from '../data/footer.html?raw';
@@ -14,4 +15,4 @@ const head = page.slug ? page.head : page.head.replace(/<link\b[^>]*href="[^"]*\
 ---
 <!DOCTYPE html>
 <html lang="en"><head><Fragment set:html={rewrite(head)} /><link rel="stylesheet" href={`${base}/assets/preview.css`} /><link rel="stylesheet" href={`${base}/assets/polish.css`} /><link rel="stylesheet" href={`${base}/assets/typography.css`} /></head>
-<body class="responsive">{page.slug ? <Fragment set:html={rewrite(page.body)} /> : <HomePage />}<script is:inline src={`${base}/assets/preview.js`}></script></body></html>
+<body class="responsive">{page.slug ? <Fragment set:html={rewrite(renderFormFields(page.body))} /> : <HomePage />}<script is:inline src={`${base}/assets/preview.js`}></script><script>import '../scripts/enquiry-form';</script></body></html>
