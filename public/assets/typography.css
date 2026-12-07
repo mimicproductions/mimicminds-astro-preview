@@ -77,3 +77,7 @@ body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage.css-editing-scope .
  body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage.css-editing-scope :is(#comp-mrbz3q133,#comp-mrbz3qac){height:auto!important;min-height:0!important;}
  .mm-price-card{padding:28px 24px}
 }
+/* Enquiry fields follow the same body / label / caption roles as the page. */
+body.responsive .mm-home-site .mm-home .mm-form-kicker{font-size:var(--mm-font-eyebrow)!important;line-height:1.5!important;font-weight:600!important;letter-spacing:.07em!important}
+body.responsive .mm-home-site .mm-home :is(.mm-field-error,.mm-form-notice){font-size:var(--mm-font-caption)!important;line-height:1.5!important}
+body.responsive .mm-home-site .mm-home .mm-form-success p{font-size:var(--mm-font-card-title)!important;line-height:1.5!important;font-weight:600!important}

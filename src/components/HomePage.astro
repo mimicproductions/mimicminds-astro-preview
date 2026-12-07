@@ -2,6 +2,7 @@
 import home from '../data/home.json';
 import SiteHeader from './SiteHeader.astro';
 import SiteFooter from './SiteFooter.astro';
+import EnquiryForm from './EnquiryForm.astro';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const url = (path: string) => `${base}/${path}`;
 ---
@@ -31,7 +32,7 @@ const url = (path: string) => `${base}/${path}`;
     <section class="mm-section" aria-labelledby="mm-story-title"><div class="mm-container mm-split mm-story"><div class="mm-media mm-story-media"><img src={home.story.image.src} alt={home.story.image.alt} width="720" height="820" loading="lazy" decoding="async"/></div><div class="mm-copy"><p class="mm-eyebrow">OUR STORY</p><h2 id="mm-story-title">{home.story.title}</h2>{home.story.paragraphs.slice(0,3).map(text => <p>{text}</p>)}<p class="mm-review-note">{home.story.paragraphs[4]}</p><div class="mm-stats">{home.story.stats.map(stat => <div><h2>{stat.number}</h2><p>{stat.label}</p></div>)}</div></div></div></section>
     <section class="mm-section mm-faq-section" aria-labelledby="mm-faq-title"><div class="mm-container mm-faq-container"><h2 id="mm-faq-title">Frequently asked questions</h2><div class="mm-faq-list">{home.faqs.map((faq,index) => <details class="mm-faq"><summary><span class="mm-faq-number" aria-hidden="true">{String(index+1).padStart(2,'0')}</span><h3>{faq.question}</h3><span class="mm-faq-chevron" aria-hidden="true"></span></summary><div class="mm-faq-answer"><p>{faq.answer}</p></div></details>)}</div></div></section>
     <section class="mm-section mm-cta" aria-labelledby="mm-cta-title"><div class="mm-container mm-center"><p class="mm-eyebrow">GET STARTED</p><h2 id="mm-cta-title">{home.cta.title}</h2><p>{home.cta.text}</p><div class="mm-actions"><a class="mm-button mm-button-primary" href={url('mimic-ai-studio')}>Start Creating</a><a class="mm-button mm-button-outline" href={url('contact-us')}>Talk to sales</a></div></div></section>
-    <section class="mm-section mm-band mm-enquiry" aria-labelledby="mm-home-enquiry-title"><div class="mm-container mm-split"><div class="mm-copy"><h2 id="mm-home-enquiry-title">Tell us about your avatar project</h2><p>Share what you want to build, who it is for and where people will use it. Our team can help you define the next step.</p><p>You can also reach us through the <a href={url('contact-us')}>contact page</a>.</p></div><div class="mm-enquiry-form"><iframe src="https://info911052.wixforms.com/f/7535621604185736512" title="Mimic Minds project enquiry form" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" width="100%" height="600"></iframe><p class="mm-form-fallback"><a href="https://info911052.wixforms.com/f/7535621604185736512" target="_blank" rel="noopener">Open the enquiry form separately</a> if it does not appear here.</p></div></div></section>
+    <section class="mm-section mm-band mm-enquiry" aria-labelledby="mm-home-enquiry-title"><div class="mm-container mm-split"><div class="mm-copy"><h2 id="mm-home-enquiry-title">Tell us about your avatar project</h2><p>Share what you want to build, who it is for and where people will use it. Our team can help you define the next step.</p><p>You can also reach us through the <a href={url('contact-us')}>contact page</a>.</p></div><EnquiryForm /></div></section>
   </main>
   <SiteFooter />
 </div>

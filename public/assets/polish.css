@@ -95,3 +95,25 @@ html{scroll-padding-top:116px}
 .mm-sticky-header .mm-header-pill{pointer-events:auto;border-width:2px;background:linear-gradient(110deg,rgba(217,247,240,.82),rgba(255,255,255,.90) 37%,rgba(255,255,255,.93)) padding-box,linear-gradient(110deg,#12bda7,#4f8eff,#8960ff) border-box;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
 .mm-sticky-header.mm-header-scrolled .mm-header-pill{box-shadow:0 5px 22px #071a3008}
 .mm-desktop-nav>a:first-child{color:#12bda7!important}
+/* Native enquiry surface: the same palette, radius, type scale and button as the site. */
+.mm-native-form-card{padding:32px;border:1px solid transparent;border-radius:22px;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,#12bda760,#7b5cff55) border-box;box-shadow:0 12px 40px #071a3006;position:relative;overflow:hidden}
+.mm-native-form-card:before{content:'';position:absolute;top:0;left:32px;right:32px;height:2px;background:linear-gradient(90deg,#12bda7,#668bff,#8960ff)}
+.mm-home .mm-form-kicker{font-size:12px!important;line-height:1.5!important;font-weight:600!important;letter-spacing:.07em!important;color:#128e91;margin:0 0 26px}
+.mm-native-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px}
+.mm-enquiry-field{grid-column:1/-1;min-width:0}.mm-enquiry-field--half{grid-column:auto}
+.mm-enquiry-field label{display:block;font-family:var(--mm-font-family);font-size:14px;line-height:1.5;font-weight:500;color:var(--mm-ink);margin-bottom:9px}
+.mm-required{color:#0c9d8e}
+.mm-enquiry-field input,.mm-enquiry-field textarea{display:block;width:100%;min-width:0;box-sizing:border-box;min-height:52px;border:1px solid #d9e2ea;border-radius:10px;padding:14px 16px;background:#f9fbfd;font-family:var(--mm-font-family);font-size:16px;line-height:1.5;font-weight:400;letter-spacing:normal;color:var(--mm-ink);outline:none;transition:border-color .18s,box-shadow .18s,background .18s;box-shadow:none}
+.mm-enquiry-field textarea{min-height:152px;resize:vertical}.mm-enquiry-field input::placeholder,.mm-enquiry-field textarea::placeholder{color:#87929f;opacity:1}
+.mm-enquiry-field input:hover,.mm-enquiry-field textarea:hover{border-color:#aebfcd;background:#fff}
+.mm-enquiry-field input:focus,.mm-enquiry-field textarea:focus{border-color:#12bda7;background:#fff;box-shadow:0 0 0 3px #12bda714}
+.mm-enquiry-field [aria-invalid="true"]{border-color:#bd4551;background:#fffbfc}
+.mm-home .mm-field-error,.mm-home .mm-form-notice{font-family:var(--mm-font-family);font-size:13px!important;line-height:1.5!important;color:#a3303e;margin:8px 0 0}
+.mm-home .mm-form-notice{padding:12px 14px;background:#fff5f6;border:1px solid #f0d6da;border-radius:10px;margin-top:20px}
+.mm-enquiry-submit{width:100%;min-height:52px;margin-top:26px;justify-content:space-between;padding:14px 20px;cursor:pointer}.mm-enquiry-submit svg{flex-shrink:0;transition:transform .18s}.mm-enquiry-submit:hover svg{transform:translateX(3px)}.mm-enquiry-submit:disabled{opacity:.6;cursor:wait}.mm-enquiry-submit:focus-visible{outline:3px solid #6588ee;outline-offset:4px}
+.mm-form-success{min-height:390px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:24px;outline:none}.mm-form-success[hidden],.mm-native-fields[hidden],.mm-field-error[hidden],.mm-form-notice[hidden],#mm-enquiry-native[hidden]{display:none!important}
+.mm-success-symbol{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#e6f8f2;color:#0c9c85;font:26px Arial,sans-serif}.mm-home .mm-form-success p{font-size:22px!important;line-height:1.5!important;font-weight:600!important;color:var(--mm-ink)}
+.mm-branded-enquiry .mm-form-fallback{margin-top:16px;text-align:center}
+@media(max-width:640px){.mm-native-form-card{padding:26px 22px;border-radius:18px}.mm-native-form-card:before{left:22px;right:22px}.mm-native-fields{gap:20px 16px}.mm-enquiry-field input,.mm-enquiry-field textarea{padding:13px 14px;min-height:50px}.mm-enquiry-submit{min-height:50px;margin-top:24px}.mm-form-success{min-height:360px}}
+@media(max-width:480px){.mm-enquiry-field--half{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){.mm-enquiry-field input,.mm-enquiry-field textarea,.mm-enquiry-submit svg{transition:none}}

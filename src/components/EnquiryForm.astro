@@ -1,0 +1,28 @@
+---
+import schema from '../data/enquiry-schema.json';
+import { toForm } from '../wix/forms/forms-core';
+const form = toForm(schema.form, value => typeof value === 'string' ? value : '');
+const secureForm = 'https://info911052.wixforms.com/f/7535621604185736512';
+---
+<div class="mm-enquiry-form mm-branded-enquiry" data-form-id={form.id}>
+  <div class="mm-native-form-card">
+    <p class="mm-form-kicker">PROJECT ENQUIRY</p>
+    <form id="mm-enquiry-native" novalidate aria-label="Mimic Minds project enquiry form">
+      <div class="mm-native-fields">
+        {form.fields.filter(field => !field.hidden).map((field,index) => <div class:list={['mm-enquiry-field', {'mm-enquiry-field--half':index<2 && field.control==='text'}]} data-field={field.target}>
+          <label for={`enquiry-${field.target}`}>{field.label}{field.required && <span class="mm-required" aria-hidden="true"> *</span>}</label>
+          {field.control==='textarea' ? <textarea id={`enquiry-${field.target}`} name={field.target} placeholder={field.placeholder} required={field.required} readonly={field.readOnly} rows="5" aria-describedby={`err-${field.target}`}></textarea> : <input id={`enquiry-${field.target}`} name={field.target} type={field.control==='email'?'email':field.control==='number'?'number':field.control==='phone'?'tel':field.control==='url'?'url':'text'} placeholder={field.placeholder} required={field.required} readonly={field.readOnly} aria-describedby={`err-${field.target}`} />}
+          <p class="mm-field-error" id={`err-${field.target}`} aria-live="polite" hidden></p>
+        </div>)}
+      </div>
+      <p class="mm-form-notice" role="alert" hidden></p>
+      <button class="mm-button mm-button-primary mm-enquiry-submit" type="submit" disabled><span>{form.submitText || 'Send Message'}</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </form>
+    <noscript><p class="mm-form-fallback">Use the secure form below to send your enquiry.</p></noscript>
+    <div class="mm-form-success" role="status" tabindex="-1" hidden><span class="mm-success-symbol" aria-hidden="true">✓</span><p></p></div>
+  </div>
+  <p class="mm-form-fallback"><a href={secureForm} target="_blank" rel="noopener">Open the secure form separately</a><span aria-hidden="true"> ↗</span></p>
+</div>
+<script>
+  import '../scripts/enquiry-form';
+</script>
