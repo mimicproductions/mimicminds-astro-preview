@@ -1,0 +1,9 @@
+
+#mm-home-enquiry{box-sizing:border-box;pointer-events:auto;min-width:0;width:100%;padding:72px clamp(20px,6vw,96px);background:#f5f8fa;color:#132d3a;scroll-margin-top:100px}
+#mm-home-enquiry .mm-enquiry-inner{width:min(100%,1100px);margin:auto;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:start}
+#mm-home-enquiry h2{font-family:inherit;font-size:clamp(28px,3vw,44px);font-weight:600;line-height:1.15;margin:0 0 24px}
+#mm-home-enquiry p{font-family:inherit;font-size:17px;line-height:1.65;margin:0 0 20px}
+#mm-home-enquiry a{color:inherit;text-underline-offset:4px}
+#mm-home-enquiry iframe{pointer-events:auto;display:block;border:0;border-radius:8px;width:100%;height:640px;background:white}
+#mm-home-enquiry .mm-enquiry-fallback{font-size:14px;margin:16px 0 0}
+@media(max-width:700px){#mm-home-enquiry{padding:48px 20px}#mm-home-enquiry .mm-enquiry-inner{grid-template-columns:minmax(0,1fr);gap:20px}#mm-home-enquiry iframe{height:720px}#mm-home-enquiry p{font-size:16px}}

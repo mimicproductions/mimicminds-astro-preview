@@ -1,0 +1,810 @@
+[
+  {
+    "slug": "",
+    "file": "e3b0c44298fc1c14.json"
+  },
+  {
+    "slug": "about",
+    "file": "a4262e1c9bcbc172.json"
+  },
+  {
+    "slug": "avatar-services/ai-avatar-api",
+    "file": "691c9c3007f942ae.json"
+  },
+  {
+    "slug": "avatar-services/white-label-ai-avatars",
+    "file": "6f6eebc0f79cc19a.json"
+  },
+  {
+    "slug": "blog",
+    "file": "def53e95f1fc7a2a.json"
+  },
+  {
+    "slug": "blog/categories/ai",
+    "file": "202f8c03878b6a86.json"
+  },
+  {
+    "slug": "blog/categories/ai-agents",
+    "file": "9e22dd5af03eaff1.json"
+  },
+  {
+    "slug": "blog/categories/ai-assistants",
+    "file": "6b04b139932f2ed3.json"
+  },
+  {
+    "slug": "blog/categories/ai-avatars",
+    "file": "c92bdd8f158d88b0.json"
+  },
+  {
+    "slug": "blog/categories/ai-npc",
+    "file": "374d69b3f5e70de0.json"
+  },
+  {
+    "slug": "blog/categories/announcements",
+    "file": "12abc3a233b85940.json"
+  },
+  {
+    "slug": "blog/categories/conversational-ai",
+    "file": "83dd6dac76dfba6b.json"
+  },
+  {
+    "slug": "blog/categories/digital-humans",
+    "file": "04122b0f931e71e8.json"
+  },
+  {
+    "slug": "blog/categories/project",
+    "file": "0908f62a84750f16.json"
+  },
+  {
+    "slug": "blog/categories/virtual-assistant",
+    "file": "fe6b91fd032d18cc.json"
+  },
+  {
+    "slug": "career",
+    "file": "89b7505ad79ad489.json"
+  },
+  {
+    "slug": "contact-us",
+    "file": "b46c3766f5b728b4.json"
+  },
+  {
+    "slug": "enterprise",
+    "file": "9b97ac5e767e5393.json"
+  },
+  {
+    "slug": "faqs",
+    "file": "ca09c15aeac1a7b5.json"
+  },
+  {
+    "slug": "imprint",
+    "file": "e7444343ba0a70a2.json"
+  },
+  {
+    "slug": "industries",
+    "file": "fb07495b94b417f5.json"
+  },
+  {
+    "slug": "industries/ai-avatar-for-business",
+    "file": "4fd10204d0a81698.json"
+  },
+  {
+    "slug": "industries/ai-avatar-for-cartoon",
+    "file": "b7d1a520febc7dc3.json"
+  },
+  {
+    "slug": "industries/ai-avatar-for-creatures",
+    "file": "73f443b9222177ba.json"
+  },
+  {
+    "slug": "industries/ai-avatar-for-education",
+    "file": "4ced66ca43c7e0b5.json"
+  },
+  {
+    "slug": "industries/ai-avatar-for-fashion",
+    "file": "55e67eee4bb2dc0e.json"
+  },
+  {
+    "slug": "industries/ai-avatar-for-gaming",
+    "file": "6e5b49dcc17ac694.json"
+  },
+  {
+    "slug": "industries/ai-avatar-for-healthcare",
+    "file": "c683709d6bbce963.json"
+  },
+  {
+    "slug": "industries/ai-avatar-for-influencer",
+    "file": "2149cbb359612b1a.json"
+  },
+  {
+    "slug": "industries/ai-avatar-for-mobility",
+    "file": "de9a7fa4c8efdf25.json"
+  },
+  {
+    "slug": "industries/ai-avatar-for-retail",
+    "file": "7560d39c39195131.json"
+  },
+  {
+    "slug": "industries/ai-avatar-for-robotic",
+    "file": "76c6dfc04bb051f2.json"
+  },
+  {
+    "slug": "industries/ai-avatar-for-sports",
+    "file": "84c6f03d0393185f.json"
+  },
+  {
+    "slug": "industries/ai-avatar-for-wellness",
+    "file": "6f3b6bd2678ebbb8.json"
+  },
+  {
+    "slug": "mimic-ai-studio",
+    "file": "8c9d83e682aaf744.json"
+  },
+  {
+    "slug": "mimicverse",
+    "file": "d19ddc800a7c4653.json"
+  },
+  {
+    "slug": "newsroom",
+    "file": "85188b2d20410791.json"
+  },
+  {
+    "slug": "personas",
+    "file": "52b3ff555cad7f50.json"
+  },
+  {
+    "slug": "post/3d-ai-avatar-vs-2d-talking-avatars",
+    "file": "4b756e52bce75695.json"
+  },
+  {
+    "slug": "post/3d-avatars-in-the-metaverse",
+    "file": "9dfb294be48e743f.json"
+  },
+  {
+    "slug": "post/agentic-ai-vs-generative-ai-key-differences-explained",
+    "file": "475a4533d74fc687.json"
+  },
+  {
+    "slug": "post/ai-agents-vs-ai-avatars",
+    "file": "ec31b9428c7e3e39.json"
+  },
+  {
+    "slug": "post/ai-anchor-for-news-and-media",
+    "file": "5998e1583d138e3d.json"
+  },
+  {
+    "slug": "post/ai-avatar-api-integration-guide",
+    "file": "7dac3910369691a0.json"
+  },
+  {
+    "slug": "post/ai-avatar-fitness-trainer-for-home-workouts",
+    "file": "4e085c0f01c9085d.json"
+  },
+  {
+    "slug": "post/ai-avatar-for-real-estate",
+    "file": "bdb354ae332851da.json"
+  },
+  {
+    "slug": "post/ai-avatar-for-saas-onboarding",
+    "file": "9537863f6af2872b.json"
+  },
+  {
+    "slug": "post/ai-avatar-for-sports-commentary",
+    "file": "d1c710eaf4c3819b.json"
+  },
+  {
+    "slug": "post/ai-avatar-keynote-speakers",
+    "file": "da2cabb8014d420b.json"
+  },
+  {
+    "slug": "post/ai-avatar-vs-deepfake",
+    "file": "23d226c51faba232.json"
+  },
+  {
+    "slug": "post/ai-avatars-for-automotive",
+    "file": "7839f2bde1f87950.json"
+  },
+  {
+    "slug": "post/ai-avatars-for-corporate-onboarding",
+    "file": "9eebe31f535e9516.json"
+  },
+  {
+    "slug": "post/ai-avatars-for-education",
+    "file": "4b83a78bf002dc0d.json"
+  },
+  {
+    "slug": "post/ai-avatars-in-customer-support",
+    "file": "d91b1afd5ed8f1f7.json"
+  },
+  {
+    "slug": "post/ai-avatars-in-museums-cultural-heritage",
+    "file": "addee2436c8fb07f.json"
+  },
+  {
+    "slug": "post/ai-avatars-replace-customer-support-teams",
+    "file": "0c87fb10b68c4a2e.json"
+  },
+  {
+    "slug": "post/ai-avatars-vs-traditional-chatbots",
+    "file": "f2c1e0b06c88a046.json"
+  },
+  {
+    "slug": "post/ai-coach-vs-tutor-vs-mentor",
+    "file": "4b4683a669f0d4c5.json"
+  },
+  {
+    "slug": "post/ai-concierge-avatars",
+    "file": "944708a841708fe8.json"
+  },
+  {
+    "slug": "post/ai-dubbing-vs-ai-video-translation",
+    "file": "84ff5fa869a73344.json"
+  },
+  {
+    "slug": "post/ai-emotional-intelligence",
+    "file": "699914b5e2c6ada2.json"
+  },
+  {
+    "slug": "post/ai-employees-in-workforce",
+    "file": "6d9bf8062fc744af.json"
+  },
+  {
+    "slug": "post/ai-for-financial-services",
+    "file": "7a220b40ee4962fd.json"
+  },
+  {
+    "slug": "post/ai-for-small-businesses",
+    "file": "22b52c3e3bd83cca.json"
+  },
+  {
+    "slug": "post/ai-healthcare-virtual-assistants",
+    "file": "ff6b9d8900c40b02.json"
+  },
+  {
+    "slug": "post/ai-holographic-avatars-for-trade-shows-exhibitions",
+    "file": "559d03db47cf0c81.json"
+  },
+  {
+    "slug": "post/ai-host-avatar-for-events",
+    "file": "716bb575d5e11803.json"
+  },
+  {
+    "slug": "post/ai-in-fashion-shaping-fashion-industry",
+    "file": "6ec14eb28e71a109.json"
+  },
+  {
+    "slug": "post/ai-in-hr",
+    "file": "d23006d4e76fcdf1.json"
+  },
+  {
+    "slug": "post/ai-in-sports-is-transforming-the-games",
+    "file": "d8a66450386f0767.json"
+  },
+  {
+    "slug": "post/ai-in-the-entertainment-industry",
+    "file": "40bcddb2e7ca84cd.json"
+  },
+  {
+    "slug": "post/ai-in-the-hospitality-industry",
+    "file": "a44384e1fec5b3ca.json"
+  },
+  {
+    "slug": "post/ai-influencers-vs-human-influencers",
+    "file": "109c079f4b5e6db6.json"
+  },
+  {
+    "slug": "post/ai-interview-practice",
+    "file": "34feee167951c7ad.json"
+  },
+  {
+    "slug": "post/ai-interviewer-avatar-for-candidate-screening",
+    "file": "8572b76a53df0239.json"
+  },
+  {
+    "slug": "post/ai-lead-qualification-questions",
+    "file": "299ae26b668f5f0a.json"
+  },
+  {
+    "slug": "post/ai-lip-sync-for-avatars",
+    "file": "c1795b07eda9037f.json"
+  },
+  {
+    "slug": "post/ai-npcs-in-gaming",
+    "file": "2401744c499c08db.json"
+  },
+  {
+    "slug": "post/ai-npcs-vs-scripted-npcs",
+    "file": "b6791221a298fd01.json"
+  },
+  {
+    "slug": "post/ai-powered-virtual-agents-vs-human-agents-which-delivers-better-cx",
+    "file": "8da4607acc20a310.json"
+  },
+  {
+    "slug": "post/ai-receptionist-explained",
+    "file": "0f0f4590d144d666.json"
+  },
+  {
+    "slug": "post/ai-sales-avatar",
+    "file": "7031564c3433f6b6.json"
+  },
+  {
+    "slug": "post/ai-sales-roleplay-scenarios",
+    "file": "48308cef59ea8ef3.json"
+  },
+  {
+    "slug": "post/ai-spokesperson-vs-human-spokesperson-cost-scale-and-use-cases",
+    "file": "ecb2301454c56a9d.json"
+  },
+  {
+    "slug": "post/ai-wellness-coach-benefits-limits",
+    "file": "dadbcb04123d5068.json"
+  },
+  {
+    "slug": "post/best-ai-avatar-services-for-multilingual-marketing-campaigns",
+    "file": "d5c9591c9051bb6a.json"
+  },
+  {
+    "slug": "post/build-ai-knowledge-base-customer-facing-avatars",
+    "file": "1150dfcc5bed5795.json"
+  },
+  {
+    "slug": "post/can-an-ai-avatar-brand-spokesperson",
+    "file": "079ce0fdd267d923.json"
+  },
+  {
+    "slug": "post/coca-cola-sundblom-santa",
+    "file": "f2e79b965fb3a7c5.json"
+  },
+  {
+    "slug": "post/conversational-ai-agent-how-it-works-and-why-businesses-need-it",
+    "file": "0c177c5c9fed9954.json"
+  },
+  {
+    "slug": "post/conversational-ai-avatar",
+    "file": "ee689b511109291d.json"
+  },
+  {
+    "slug": "post/conversational-ai-in-banking-and-finance",
+    "file": "367dcdd6e1cf52c0.json"
+  },
+  {
+    "slug": "post/conversational-ai-voice-assistants",
+    "file": "88621e1f04a8f3e0.json"
+  },
+  {
+    "slug": "post/conversational-ai-vs-chatbot",
+    "file": "dfd1929ac127efac.json"
+  },
+  {
+    "slug": "post/customer-service-automation",
+    "file": "31e1591f3d630eed.json"
+  },
+  {
+    "slug": "post/d2cin-advancing-inclusive-education-through-conversational-ai",
+    "file": "4d9f3f340d0accc6.json"
+  },
+  {
+    "slug": "post/difference-between-an-ai-avatar-and-a-virtual-assistant",
+    "file": "f5957d1743f436b8.json"
+  },
+  {
+    "slug": "post/digital-kiosk-vs-ai-kiosk",
+    "file": "b2a2d980a7dc6edb.json"
+  },
+  {
+    "slug": "post/digital-resurrection",
+    "file": "1108a9c332b40cb9.json"
+  },
+  {
+    "slug": "post/embeddable-avatar-widget-for-websites",
+    "file": "f1fc7578710904d3.json"
+  },
+  {
+    "slug": "post/embodied-ai-vs-conversational-ai",
+    "file": "878f201f4cfe0f3c.json"
+  },
+  {
+    "slug": "post/eu-ai-act-ai-avatars",
+    "file": "65dfa10462d28013.json"
+  },
+  {
+    "slug": "post/how-ai-is-making-autonomous-vehicles-safer",
+    "file": "97f6ed3d617e034a.json"
+  },
+  {
+    "slug": "post/how-ai-powered-digital-humans-improve-customer-engagement-in-2025",
+    "file": "95c115b845bdaf6d.json"
+  },
+  {
+    "slug": "post/how-much-does-an-ai-avatar-cost",
+    "file": "9f76507fe89d1ad9.json"
+  },
+  {
+    "slug": "post/how-multilingual-ai-avatars-are-breaking-language-barriers",
+    "file": "2c68aecb9a17bf29.json"
+  },
+  {
+    "slug": "post/how-to-choose-conversational-ai-platform",
+    "file": "ce525c867568cd40.json"
+  },
+  {
+    "slug": "post/how-to-create-an-ai-avatar",
+    "file": "1da1932ed0bd12b8.json"
+  },
+  {
+    "slug": "post/how-to-launch-ai-avatar-pilot",
+    "file": "ffdc2f019e2f8d7c.json"
+  },
+  {
+    "slug": "post/how-to-use-mimic-studio",
+    "file": "849040d7ecfc3aa7.json"
+  },
+  {
+    "slug": "post/interactive-ai-avatar-kiosks-transforming-trade-show-expo-engagement",
+    "file": "574dc6b32aba9ed0.json"
+  },
+  {
+    "slug": "post/itea-mosim-motion-capture-3d-avatar-modeling",
+    "file": "7644e745e4e28889.json"
+  },
+  {
+    "slug": "post/kai-ai-event-host-bold-community-experience",
+    "file": "04f28f97a21db10a.json"
+  },
+  {
+    "slug": "post/kiki-the-virtual-human-sign-language-interpreter",
+    "file": "4d5d147868ccb38b.json"
+  },
+  {
+    "slug": "post/mimic-ai-studio-personas",
+    "file": "6bf7027898587d9a.json"
+  },
+  {
+    "slug": "post/mimic-minds-3d-ai-avatars-ifa-kick-off-2026",
+    "file": "04af7d6af98d3577.json"
+  },
+  {
+    "slug": "post/mimic-minds-at-hannover-messe",
+    "file": "56af9a3e5b5a8071.json"
+  },
+  {
+    "slug": "post/mimic-minds-joins-the-mediatech-hub-accelerator-in-potsdam",
+    "file": "0dc6e243dd46d8a6.json"
+  },
+  {
+    "slug": "post/mimic-studio-use-cases-ai-avatars",
+    "file": "42e9eff2314ac91f.json"
+  },
+  {
+    "slug": "post/multilingual-ai-avatars",
+    "file": "7be837d9c1d34628.json"
+  },
+  {
+    "slug": "post/no-code-ai-agent-builder",
+    "file": "b1f8658e9decd216.json"
+  },
+  {
+    "slug": "post/noonoori-x-siemens-real-time-motion-capture",
+    "file": "5049399737daa68c.json"
+  },
+  {
+    "slug": "post/real-time-ai-avatar-vs-pre-recorded",
+    "file": "f91e7116914c913e.json"
+  },
+  {
+    "slug": "post/real-time-conversational-avatar-what-makes-them-feel-human",
+    "file": "12ab4726b8e6b6c5.json"
+  },
+  {
+    "slug": "post/shopping-with-ai-avatar-the-future-of-shopping-is-here",
+    "file": "5c324b6e845b4896.json"
+  },
+  {
+    "slug": "post/text-to-video-ai-avatar-generator",
+    "file": "5b1d465478281c74.json"
+  },
+  {
+    "slug": "post/the-future-of-digital-interaction-conversational-ai-avatars",
+    "file": "eb502f4e5a868786.json"
+  },
+  {
+    "slug": "post/the-rise-of-ai-avatars",
+    "file": "a813d29f677134a0.json"
+  },
+  {
+    "slug": "post/top-5-industries-using-conversational-ai-avatars",
+    "file": "54e38678741e814e.json"
+  },
+  {
+    "slug": "post/training-simulations-with-ai-avatars",
+    "file": "230d384fd81c8e17.json"
+  },
+  {
+    "slug": "post/uncanny-valley-explained",
+    "file": "34bff90b33876078.json"
+  },
+  {
+    "slug": "post/virtual-agent-vs-chatbot-vs-ai-avatar",
+    "file": "c41d61c59656b1d0.json"
+  },
+  {
+    "slug": "post/virtual-assistants-explained",
+    "file": "3d666faee29b03bf.json"
+  },
+  {
+    "slug": "post/virtual-brand-ambassadors",
+    "file": "6034a7987006d2bf.json"
+  },
+  {
+    "slug": "post/virtual-reality-avatars",
+    "file": "627a41548fbe9931.json"
+  },
+  {
+    "slug": "post/visual-ai-agents-explained",
+    "file": "e750b005a9383129.json"
+  },
+  {
+    "slug": "post/ways-to-use-ai-avatars-for-personal-branding",
+    "file": "c7f3cce00db7d021.json"
+  },
+  {
+    "slug": "post/what-are-embodied-ai-agents",
+    "file": "436a31a7cc20a723.json"
+  },
+  {
+    "slug": "post/what-are-virtual-customer-service-agents",
+    "file": "5c14a0b87790b487.json"
+  },
+  {
+    "slug": "post/what-happens-when-an-ai-avatar-doesn-t-know-the-answer",
+    "file": "283b65fda4b51be1.json"
+  },
+  {
+    "slug": "post/what-is-agentic-ai-and-how-will-it-change-work",
+    "file": "9b8df7d6be63750a.json"
+  },
+  {
+    "slug": "post/what-is-agentic-commerce-how-ai-shopping-assistants-move-from-recommendation-to-purchase",
+    "file": "8750f476286011db.json"
+  },
+  {
+    "slug": "post/what-is-an-ai-agent",
+    "file": "9412a411d794b05b.json"
+  },
+  {
+    "slug": "post/why-ai-avatars-are-the-future-of-influencer-marketing",
+    "file": "1d3bb594d9c52468.json"
+  },
+  {
+    "slug": "pricing",
+    "file": "1e2ea6d9b72e685b.json"
+  },
+  {
+    "slug": "privacy-policy",
+    "file": "d92443f92af063b1.json"
+  },
+  {
+    "slug": "projects",
+    "file": "2577c0f557b2e4b5.json"
+  },
+  {
+    "slug": "services",
+    "file": "ef1c4b45f2ed7632.json"
+  },
+  {
+    "slug": "services/ai-avatar-creator",
+    "file": "bfe1334c2fda15d2.json"
+  },
+  {
+    "slug": "services/ai-avatar-kiosk",
+    "file": "bdbc177507f9b4f7.json"
+  },
+  {
+    "slug": "services/ai-avatar-widget-for-websites",
+    "file": "bdc9cfb3f1374615.json"
+  },
+  {
+    "slug": "services/ai-concierge-avatar",
+    "file": "a965c93c1347054b.json"
+  },
+  {
+    "slug": "services/ai-explainer-video-maker",
+    "file": "6e484b7102d25581.json"
+  },
+  {
+    "slug": "services/ai-influencer-generator",
+    "file": "824a2fdcc70aecff.json"
+  },
+  {
+    "slug": "services/ai-marketing-video-maker",
+    "file": "c0bc7a0c6b6d9b91.json"
+  },
+  {
+    "slug": "services/ai-spokesperson",
+    "file": "e3af2f2bd70f5b82.json"
+  },
+  {
+    "slug": "services/ai-training-video-generator",
+    "file": "0667769d6fc95dc9.json"
+  },
+  {
+    "slug": "services/ai-video-generator",
+    "file": "ec57173b2891e11c.json"
+  },
+  {
+    "slug": "services/ai-video-presentation-maker",
+    "file": "4a6ff32921c2ab59.json"
+  },
+  {
+    "slug": "services/conversational-ai-avatars",
+    "file": "477e7d19521b9743.json"
+  },
+  {
+    "slug": "services/digital-human-creator",
+    "file": "a077da2f2b0128f3.json"
+  },
+  {
+    "slug": "services/personal-ai-avatar",
+    "file": "cc520f1502bb8e75.json"
+  },
+  {
+    "slug": "services/podcast-clip-maker",
+    "file": "131dfa12170a2280.json"
+  },
+  {
+    "slug": "services/talking-avatar-creator",
+    "file": "60328674d9522a69.json"
+  },
+  {
+    "slug": "services/text-to-video",
+    "file": "02200d5670699867.json"
+  },
+  {
+    "slug": "solutions/ai-automotive-showroom-avatar",
+    "file": "12803c58393c22c9.json"
+  },
+  {
+    "slug": "solutions/ai-avatar-for-real-estate",
+    "file": "49a07726172a3829.json"
+  },
+  {
+    "slug": "solutions/ai-customer-onboarding-avatar",
+    "file": "4ecfe0a31050da17.json"
+  },
+  {
+    "slug": "solutions/ai-customer-service-avatar",
+    "file": "93417a031095ec79.json"
+  },
+  {
+    "slug": "solutions/ai-customer-service-training-avatar",
+    "file": "0c4a01fbd1201afb.json"
+  },
+  {
+    "slug": "solutions/ai-employee-onboarding-avatar",
+    "file": "737bbe6f6593564b.json"
+  },
+  {
+    "slug": "solutions/ai-hotel-concierge-avatar",
+    "file": "9aa01ece54e8c5e2.json"
+  },
+  {
+    "slug": "solutions/ai-hr-assistant",
+    "file": "84b7d05830945e6c.json"
+  },
+  {
+    "slug": "solutions/ai-insurance-support-avatar",
+    "file": "6585ac56c46206c0.json"
+  },
+  {
+    "slug": "solutions/ai-interview-practice-avatar",
+    "file": "dfcec1f3b7d43797.json"
+  },
+  {
+    "slug": "solutions/ai-it-helpdesk-avatar",
+    "file": "8b7d2c54f963be40.json"
+  },
+  {
+    "slug": "solutions/ai-language-tutor-avatar",
+    "file": "762e94800d32afc4.json"
+  },
+  {
+    "slug": "solutions/ai-museum-guide-avatar",
+    "file": "1a7d01d49d33897f.json"
+  },
+  {
+    "slug": "solutions/ai-patient-education-avatar",
+    "file": "92bcbf76da5fdc48.json"
+  },
+  {
+    "slug": "solutions/ai-product-demo-avatar",
+    "file": "7c94d6c0b91e6180.json"
+  },
+  {
+    "slug": "solutions/ai-receptionist-avatar",
+    "file": "24e900e0ec859901.json"
+  },
+  {
+    "slug": "solutions/ai-sales-avatar",
+    "file": "8f1466841e4e1056.json"
+  },
+  {
+    "slug": "solutions/ai-sales-roleplay",
+    "file": "d895586c3ade5233.json"
+  },
+  {
+    "slug": "solutions/ai-trade-show-avatar",
+    "file": "bcf504859ede810a.json"
+  },
+  {
+    "slug": "solutions/ai-university-admissions-avatar",
+    "file": "d454ed1679cd8b5b.json"
+  },
+  {
+    "slug": "solutions/ai-wayfinding-avatar",
+    "file": "e2ad44713d54966f.json"
+  },
+  {
+    "slug": "use-cases",
+    "file": "2290d7d70dea88c4.json"
+  },
+  {
+    "slug": "use-cases/ai-avatar-for-fan-engagement",
+    "file": "70ab54c4c29b199a.json"
+  },
+  {
+    "slug": "use-cases/ai-avatar-for-streaming-platforms",
+    "file": "b1a6d94ae56d510f.json"
+  },
+  {
+    "slug": "use-cases/ai-avatar-widget-for-streaming-apps",
+    "file": "afbe97e42eda961a.json"
+  },
+  {
+    "slug": "use-cases/ai-avatars-for-advertising",
+    "file": "f184b943204e7d1e.json"
+  },
+  {
+    "slug": "use-cases/ai-avatars-for-gaming",
+    "file": "7158371a124474ed.json"
+  },
+  {
+    "slug": "use-cases/ai-avatars-for-influencer-marketing",
+    "file": "4e68da5ce5dc6481.json"
+  },
+  {
+    "slug": "use-cases/ai-avatars-for-music-videos",
+    "file": "85019160f11bd136.json"
+  },
+  {
+    "slug": "use-cases/ai-avatars-for-ott-advertising",
+    "file": "f04f53566a50d336.json"
+  },
+  {
+    "slug": "use-cases/ai-character-companion-for-streaming",
+    "file": "422abf713af2f29d.json"
+  },
+  {
+    "slug": "use-cases/ai-photo-avatar",
+    "file": "ac2fd4ad45b2516b.json"
+  },
+  {
+    "slug": "use-cases/ai-sales-avatar-for-media-buyers",
+    "file": "06399c786db07ac2.json"
+  },
+  {
+    "slug": "use-cases/ai-video-generator-for-streaming-promos",
+    "file": "b0b6eb7506457129.json"
+  },
+  {
+    "slug": "use-cases/ai-virtual-host-for-live-streaming",
+    "file": "b26573747ca13167.json"
+  },
+  {
+    "slug": "use-cases/digital-talent-for-streaming-promotions",
+    "file": "7988b21bceff753c.json"
+  },
+  {
+    "slug": "use-cases/shoppable-ai-avatar-for-streaming",
+    "file": "f8ba8a45fa72bede.json"
+  }
+]

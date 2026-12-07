@@ -1,0 +1,10 @@
+div.comp-mmyqgnqi:not(.fullscreen-comp-wrapper) {
+        height: 100%;
+        width: 100%;
+        position: relative;
+      }
+      div.comp-mmyqgnqi:not(.fullscreen-comp-wrapper) #gallery-wrapper-comp-mmyqgnqi {
+        position: absolute;
+        top: 0;
+        left: 0;
+      }

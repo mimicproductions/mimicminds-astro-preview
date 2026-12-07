@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Preview pages carry noindex. Allow crawling so search engines can read that directive.

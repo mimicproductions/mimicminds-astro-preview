@@ -1,0 +1,16 @@
+{
+  "pages": 202,
+  "passed": 202,
+  "failed": [],
+  "checks": [
+    "route",
+    "title",
+    "description",
+    "canonical",
+    "structured data",
+    "social metadata",
+    "original headings",
+    "preview noindex",
+    "executable scripts"
+  ]
+}

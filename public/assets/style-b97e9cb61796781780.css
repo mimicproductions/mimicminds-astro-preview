@@ -1,0 +1,361 @@
+/* Users Custom CSS code */
+ #SITE_CONTAINER #main_MF#main_MF .css-editing-scope .wixui-gradient-text .wixui-rich-text__text {
+  background: linear-gradient(90deg, #13C2A3 0%, #4F6AFF 50%, #7B5CFF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope .wixui-gradient-header-stroke {
+position: relative !important;
+border-radius: 60px !important;
+}
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope .wixui-gradient-header-stroke::after {
+content: "" !important;
+position: absolute !important;
+inset: 0 !important;
+padding: 2px !important;
+border-radius: inherit !important;
+background: linear-gradient(135deg, #13C2A3, #4F6AFF, #7B5CFF) !important;
+
+-webkit-mask-image: linear-gradient(#000, #000), linear-gradient(#000, #000) !important;
+-webkit-mask-clip: content-box, border-box !important;
+-webkit-mask-composite: xor !important;
+
+mask-image: linear-gradient(#000, #000), linear-gradient(#000, #000) !important;
+mask-clip: content-box, border-box !important;
+mask-composite: exclude !important;
+
+pointer-events: none !important;
+z-index: 10 !important;
+}
+
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope .wixui-gradient-header-stroke2::after {
+content: "" !important;
+position: absolute !important;
+inset: 0 !important;
+padding: 2px !important;
+border-radius: 60px !important;
+background: linear-gradient(135deg, #13C2A3, #4F6AFF, #7B5CFF) !important;
+
+-webkit-mask-image: linear-gradient(#000, #000), linear-gradient(#000, #000) !important;
+-webkit-mask-clip: content-box, border-box !important;
+-webkit-mask-composite: xor !important;
+
+mask-image: linear-gradient(#000, #000), linear-gradient(#000, #000) !important;
+mask-clip: content-box, border-box !important;
+mask-composite: exclude !important;
+
+pointer-events: none !important;
+z-index: 0 !important;
+}
+
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope .wixui-gradient-button-stroke {
+position: relative !important;
+border-radius: 12px !important;
+border: 2px solid transparent !important;
+background-image: linear-gradient(white, white), linear-gradient(135deg, #13C2A3, #4F6AFF, #7B5CFF) !important;
+background-origin: border-box !important;
+background-clip: padding-box, border-box !important;
+}
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope .wixui-gradient-button-stroke {
+position: relative !important;
+border-radius: 12px !important;
+border: 2px solid transparent !important;
+background-image: linear-gradient(white, white), linear-gradient(135deg, #13C2A3, #4F6AFF, #7B5CFF) !important;
+background-origin: border-box !important;
+background-clip: padding-box, border-box !important;
+}
+
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope .wixui-gradient-button-stroke:hover {
+background-image: linear-gradient(#13C2A3, #13C2A3), linear-gradient(135deg, #13C2A3, #4F6AFF, #7B5CFF) !important;
+}
+
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope .wixui-gradient-button-stroke:hover span,
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope .wixui-gradient-button-stroke:hover p,
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope .wixui-gradient-button-stroke:hover div,
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope .wixui-gradient-button-stroke:hover a {
+color: white !important;
+}
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope .wixui-gradient-h1-text .wixui-rich-text__text span[style*="color:#13C2A3"],
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope .wixui-gradient-h1-text .wixui-rich-text__text span[style*="color: #13C2A3"],
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope .wixui-gradient-h1-text .wixui-rich-text__text span[style*="color:rgb(19, 194, 163)"] {
+  background: linear-gradient(90deg, #13C2A3 0%, #6B8FE0 50%, #7B5CFF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: inline;
+}
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope .wixui-gradient-box {
+background: linear-gradient(
+  90deg,
+  #13C2A3 0%,
+  #4F6AFF 50%,
+  #7B5CFF 100%
+);
+}
+
+
+/* Streaming widget page: responsive readability, scoped to its content only. */
+@media (max-width: 1440px) {
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) .wixui-rich-text { min-width: 0 !important; height: auto !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) p, #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) p span { font-size: 16px !important; line-height: 1.5 !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) h1, #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) h1 span { font-size: 36px !important; line-height: 1.15 !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) h2, #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) h2 span { font-size: 28px !important; line-height: 1.2 !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) h3, #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) h3 span { font-size: 18px !important; line-height: 1.3 !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) h4, #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) h4 span { font-size: 14px !important; line-height: 1.4 !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) > section { height: auto !important; min-height: 0 !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) .wixui-repeater { height: auto !important; min-height: 0 !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) .wixui-repeater > [role="list"] {
+    display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 16px !important; height: auto !important; align-items: stretch !important;
+  }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) .wixui-repeater [role="listitem"] {
+    width: 100% !important; height: auto !important; min-height: 0 !important;
+    margin: 0 !important; grid-template-rows: auto !important;
+  }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) .wixui-repeater .wixui-box:not([aria-hidden="true"]) {
+    height: auto !important; min-height: 0 !important;
+  }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) .wixui-repeater :is([class$="-container"]) { grid-template-rows: auto !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) :is(#comp-mskd31t42) .wixui-image {
+    width: 100% !important; height: auto !important; aspect-ratio: 1.54;
+  }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) :is(#comp-mskd31t42) :is(.comp-mskd31tj1-container) { grid-template-rows: auto auto !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) :is(#comp-mskd31qx3, #comp-mskd31r01, #comp-mskd31v14, #comp-mu2bp1gz, #comp-mu2bp1h9) {
+    height: auto !important; min-height: 48px !important; min-width: 160px !important; max-width: 100% !important;
+    grid-template-rows: auto !important;
+  }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) .wixui-button {
+    min-height: 48px !important; height: auto !important; box-sizing: border-box !important;
+    padding: 12px 16px !important; white-space: normal !important;
+  }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) .wixui-button span { font-size: 16px !important; line-height: 1.3 !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) :is(#comp-mskd31qv4, #comp-mu2bp1gw) {
+    height: auto !important; width: 100% !important; flex-wrap: wrap !important; gap: 12px !important;
+  }
+}
+@media (max-width: 1000px) {
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) .wixui-repeater > [role="list"] { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+}
+@media (max-width: 750px) {
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) h1, #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) h1 span { font-size: 30px !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) h2, #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) h2 span { font-size: 24px !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) .wixui-repeater > [role="list"] { grid-template-columns: minmax(0, 1fr) !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) :is(#comp-mskd31qv4, #comp-mu2bp1gw) { flex-direction: column !important; align-items: stretch !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) :is(#comp-mskd31qx3, #comp-mskd31r01, #comp-mskd31v14, #comp-mu2bp1gz, #comp-mu2bp1h9) {
+    width: 100% !important; margin: 0 !important;
+  }
+}
+
+@media (max-width: 1440px) {
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) :is(.comp-mskd31to, .comp-mskd31zw3, .comp-mskd321q5, .comp-msr6xvij2, .comp-mskd327z1) { margin-top: 16px !important; margin-bottom: 16px !important; align-self: start !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) .wixui-rich-text:has(h4), #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) :is(#comp-mskd31qn3, #comp-msr6j47q, #comp-mu2bp1fz) { width: max-content !important; max-width: 100% !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) :is(#comp-mskd31qn3, #comp-msr6j47q, #comp-mu2bp1fz) p, #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) :is(#comp-mskd31qn3, #comp-msr6j47q, #comp-mu2bp1fz) p span { font-size: 14px !important; line-height: 1.4 !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) :is(#comp-mskd31qx3, #comp-mskd31r01, #comp-mskd31v14, #comp-mu2bp1gz, #comp-mu2bp1h9) { height: 48px !important; aspect-ratio: auto !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) :is(#comp-mu2bp1gw) { justify-content: center !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) :is(#comp-mskd31t42) .wixui-image { align-self: start !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) :is(#comp-mskd31qa, #comp-mskd31sp) .wixui-image { height: auto !important; aspect-ratio: 1 !important; align-self: center !important; }
+}
+@media (min-width: 751px) and (max-width: 1440px) {
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) :is(#comp-mskd31qx3, #comp-mskd31r01, #comp-mu2bp1gz, #comp-mu2bp1h9) { width: 208px !important; min-width: 208px !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) :is(#comp-mskd31v14) .wixui-button span { font-size: 14px !important; }
+}
+@media (min-width: 751px) and (max-width: 1200px) {
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) :is(#comp-mskd31tz) .wixui-repeater > [role="list"] { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+}
+
+@media (max-width: 1440px) {
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) :is(#comp-mu2bp1fw) { height: auto !important; gap: 12px !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSox5dp) :is(#comp-mu2bp1fw) > .wixui-rich-text { margin-top: 0 !important; margin-bottom: 0 !important; }
+}
+
+/* AI Video Generator: readable text and responsive cards; page content only. */
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfaspd) .wixui-rich-text :is(p.font_8, p.font_9, h5), #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfaspd) .wixui-rich-text :is(p.font_8, p.font_9, h5) span { font-size: 16px !important; line-height: 1.6 !important; overflow-wrap: break-word; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfaspd) .wixui-button { min-height: 44px !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfaspd) .wixui-button span { font-size: 16px !important; }
+@media (min-width: 751px) and (max-width: 1100px) {
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfaspd) :is(#comp-mst1dx73, #comp-mst1dxjc) .wixui-repeater > [role="list"] { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+}
+
+/* Live streaming virtual host: page-only readability and responsive controls. */
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfo501) .wixui-rich-text :is(p.font_8, p.font_9, h5), #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfo501) .wixui-rich-text :is(p.font_8, p.font_9, h5) span, #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfo501) :is(#comp-mu2uf6ym) p { font-size: 16px !important; line-height: 1.6 !important; overflow-wrap: break-word; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfo501) .wixui-rich-text :is(h3, h6), #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfo501) .wixui-rich-text :is(h3, h6) span { font-size: 18px !important; line-height: 1.35 !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfo501) .wixui-button { min-height: 44px !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfo501) .wixui-button span { font-size: 16px !important; }
+@media (max-width: 750px) {
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfo501) .wixui-rich-text h2,
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfo501) .wixui-rich-text h2 span { font-size: 24px !important; line-height: 1.25 !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfo501) :is(#comp-mskgwv9w2, #comp-mu2uf6yr) { flex-direction: column !important; gap: 12px !important; height: auto !important; width: 100% !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfo501) :is(#comp-mskgwv9y1, #comp-mskgwva1, #comp-mu2uf6yt, #comp-mu2uf6za) { width: 100% !important; min-width: 0 !important; min-height: 44px !important; margin: 0 !important; }
+}
+
+
+/* Fan engagement: scoped typography; layout is managed by native Wix breakpoints. */
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfpnjy) .wixui-rich-text :is(p.font_8, p.font_9, h5), #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfpnjy) .wixui-rich-text :is(p.font_8, p.font_9, h5) span { font-size: 16px !important; line-height: 1.6 !important; overflow-wrap: break-word; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfpnjy) .wixui-rich-text :is(h3, h6), #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfpnjy) .wixui-rich-text :is(h3, h6) span { font-size: 18px !important; line-height: 1.35 !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfpnjy) .wixui-rich-text h4,
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfpnjy) .wixui-rich-text h4 span { font-size: 14px !important; line-height: 1.4 !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfpnjy) .wixui-button span { font-size: 16px !important; line-height: 1.3 !important; }
+@media (max-width: 750px) {
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfpnjy) .wixui-rich-text h1, #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfpnjy) .wixui-rich-text h1 span { font-size: 30px !important; line-height: 1.15 !important; }
+  #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfpnjy) .wixui-rich-text h2, #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSfpnjy) .wixui-rich-text h2 span { font-size: 24px !important; line-height: 1.25 !important; }
+}
+
+
+/* Media buyers: page typography only; responsive layout uses Studio controls. */
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSw6o4k) .wixui-rich-text { overflow-wrap: break-word; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSw6o4k) .wixui-rich-text :is(p.font_8,p.font_9,h5),#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSw6o4k) .wixui-rich-text :is(p.font_8,p.font_9,h5) span { font-size:16px !important; line-height:1.6 !important; color:#24364b !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSw6o4k) .wixui-rich-text :is(h3,h6),#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSw6o4k) .wixui-rich-text :is(h3,h6) span { font-size:18px !important; line-height:1.35 !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSw6o4k) .wixui-rich-text h4,
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSw6o4k) .wixui-rich-text h4 span { font-size:13px !important; line-height:1.4 !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSw6o4k) :is(#comp-mslta73h4) h1 { font-size:clamp(32px,4.1vw,58px) !important; line-height:1.12 !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSw6o4k) .wixui-rich-text h2,
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSw6o4k) .wixui-rich-text h2 span,
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSw6o4k) :is(#comp-mslta77n4) :is(h1,h2) { font-size:clamp(24px,2.5vw,34px) !important; line-height:1.25 !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSw6o4k) :is(#comp-mslta73f1,#comp-mslta75l) p { font-size:13px !important; line-height:1.4 !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSw6o4k) .wixui-button span { font-size:16px !important; line-height:1.35 !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSw6o4k) [data-hook="accordion-item-header"] h3 { font-size:18px !important; line-height:1.4 !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSw6o4k) [data-hook="accordion-item-content"] :is(p,span) { font-size:16px !important; line-height:1.6 !important; }
+@media (max-width:750px) {
+ #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSw6o4k) :is(#comp-mslta73h4) h1 { font-size:32px !important; line-height:1.15 !important; }
+ #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSw6o4k) .wixui-rich-text h2,
+ #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSw6o4k) .wixui-rich-text h2 span,
+ #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSw6o4k) :is(#comp-mslta77n4) :is(h1,h2) { font-size:25px !important; line-height:1.25 !important; }
+ #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSw6o4k) [data-hook="accordion-item-header"] h3 { font-size:16px !important; }
+ #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSw6o4k) [data-hook="faq-root"] { --item-top-bottom-padding:16px !important; --item-left-right-padding:16px !important; }
+}
+
+/* Use Cases card typography; native Studio controls manage the layout. */
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSpmgt9) :is(#comp-mrt828zv,#comp-mrxmwudd) h3 { font-size:20px !important; line-height:1.3 !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSpmgt9) :is(#comp-mrt828zv,#comp-mrxmwudd) p { font-size:16px !important; line-height:1.5 !important; }
+
+
+/* CMS SEO pages: spacing, image selection and responsive card alignment. */
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) > section:not(:first-child) { height:auto !important; min-height:0 !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) > section:not(:first-child) > [data-testid="responsive-container-content"] { display:flex !important; flex-direction:column !important; gap:32px !important; padding:56px 0 !important; height:auto !important; min-height:0 !important; width:100% !important; box-sizing:border-box !important; max-width:80% !important; margin:0 auto !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(.comp-mvpa8tlw,.comp-mvpa8tm6,.comp-mvpa8tmc,.comp-mvpa8tn5,.comp-mvpa8tna,.comp-mvpa8tnr,.comp-mvpa8toi,.comp-mvpa8tot,.comp-mvpa8tpl2,.comp-mvpa8tqq1,.comp-mvpa8trc,.comp-mvpa8ts4,.comp-mvpa8ts6,.comp-mvpa8tsx,.comp-mvpa8tu1,.comp-mvpa8tu91,.comp-mvpa8tui,.comp-mvpa8tuk3,.comp-mvpa8tv7,.comp-mvpa8tva2,.comp-mvpa8tvn,.comp-mvpa8tvx,.comp-mvpa8tw6,.comp-mvpa8twi,.comp-mvpa8twt,.comp-mvpa8twx,.comp-mvpa8ty7,.comp-mvpa8tyi,.comp-mvpa8tyv,.comp-mvpa8tzi3,.comp-mvpa8tzm,.comp-mvpa8u14,.comp-mvpa8u3y,.comp-mvpa8u473,.comp-mvpgscdj,.comp-mvpgscdx,.comp-mvpgsce2,.comp-mvpgsces,.comp-mvpgscev,.comp-mvpgscfc,.comp-mvpgscfu,.comp-mvpgscgn,.comp-mvpgschi,.comp-mvpgscj2,.comp-mvpgscjn,.comp-mvpgsck4,.comp-mvpgsck71,.comp-mvpgscl1,.comp-mvpgscny,.comp-mvpgscoa,.comp-mvpgscon,.comp-mvpgscot,.comp-mvpgscpj,.comp-mvpgscpn,.comp-mvpgscq5,.comp-mvpgscqo,.comp-mvpgscr0,.comp-mvpgscri,.comp-mvpgscs2,.comp-mvpgscs7,.comp-mvpgscu5,.comp-mvpgscum,.comp-mvpgscus,.comp-mvpgscvq,.comp-mvpgscvw,.comp-mvpgscya,.comp-mvpgsd2k,.comp-mvpgsd36) { display:flex !important; flex-direction:column !important; gap:18px !important; width:100% !important; height:auto !important; min-height:0 !important; min-width:0 !important; margin:0 !important; padding:0 !important; align-self:stretch !important; grid-area:auto !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(.comp-mvpa8tlw,.comp-mvpa8tm6,.comp-mvpa8tmc,.comp-mvpa8tn5,.comp-mvpa8tna,.comp-mvpa8tnr,.comp-mvpa8toi,.comp-mvpa8tot,.comp-mvpa8tpl2,.comp-mvpa8tqq1,.comp-mvpa8trc,.comp-mvpa8ts4,.comp-mvpa8ts6,.comp-mvpa8tsx,.comp-mvpa8tu1,.comp-mvpa8tu91,.comp-mvpa8tui,.comp-mvpa8tuk3,.comp-mvpa8tv7,.comp-mvpa8tva2,.comp-mvpa8tvn,.comp-mvpa8tvx,.comp-mvpa8tw6,.comp-mvpa8twi,.comp-mvpa8twt,.comp-mvpa8twx,.comp-mvpa8ty7,.comp-mvpa8tyi,.comp-mvpa8tyv,.comp-mvpa8tzi3,.comp-mvpa8tzm,.comp-mvpa8u14,.comp-mvpa8u3y,.comp-mvpa8u473,.comp-mvpgscdj,.comp-mvpgscdx,.comp-mvpgsce2,.comp-mvpgsces,.comp-mvpgscev,.comp-mvpgscfc,.comp-mvpgscfu,.comp-mvpgscgn,.comp-mvpgschi,.comp-mvpgscj2,.comp-mvpgscjn,.comp-mvpgsck4,.comp-mvpgsck71,.comp-mvpgscl1,.comp-mvpgscny,.comp-mvpgscoa,.comp-mvpgscon,.comp-mvpgscot,.comp-mvpgscpj,.comp-mvpgscpn,.comp-mvpgscq5,.comp-mvpgscqo,.comp-mvpgscr0,.comp-mvpgscri,.comp-mvpgscs2,.comp-mvpgscs7,.comp-mvpgscu5,.comp-mvpgscum,.comp-mvpgscus,.comp-mvpgscvq,.comp-mvpgscvw,.comp-mvpgscya,.comp-mvpgsd2k,.comp-mvpgsd36) > [data-testid="responsive-container-content"] { display:flex !important; flex-direction:column !important; gap:18px !important; padding:0 !important; height:auto !important; min-height:0 !important; width:100% !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) > section:not(:first-child) .wixui-rich-text { height:auto !important; min-height:0 !important; min-width:0 !important; width:100% !important; max-width:100% !important; margin:0 !important; align-self:stretch !important; grid-area:auto !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(p,p span) { font-size:17px !important; line-height:1.65 !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) h1 { font-size:clamp(32px,4vw,52px) !important; line-height:1.14 !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) h2 { font-size:clamp(26px,3vw,38px) !important; line-height:1.25 !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(h3,h6) { font-size:21px !important; line-height:1.35 !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) h4 { font-size:14px !important; line-height:1.4 !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) .wixui-repeater { width:100% !important; height:auto !important; min-height:0 !important; margin:0 !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) .wixui-repeater > [role="list"] { display:grid !important; grid-template-columns:repeat(2,minmax(0,1fr)) !important; gap:24px !important; align-items:stretch !important; height:auto !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) .wixui-repeater [role="listitem"] { display:flex !important; flex-direction:column !important; width:100% !important; height:auto !important; min-height:0 !important; margin:0 !important; padding:0 0 24px !important; box-sizing:border-box !important; align-self:stretch !important; border:1px solid #c6e5e1 !important; border-radius:20px !important; background:#fff !important; box-shadow:none !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) .wixui-repeater .wixui-rich-text, #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) .wixui-repeater .wixui-rich-text > * { text-align:left !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8u14,#comp-mvpgscya,#comp-mvpa8u1u,#comp-mvpa8u3c,#comp-mvpgsczo,#comp-mvpgsd1t) { display:none !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8u10,#comp-mvpgscy5) { order:1 !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8u0x,#comp-mvpgscy1) { order:2 !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8tze,#comp-mvpgscvi) > [data-testid="responsive-container-content"] { gap:24px !important; max-width:80% !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8tlk,#comp-mvpgscdb) > [data-testid="responsive-container-content"] { max-width:80% !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) > section:not(:first-child) [id]:has(> [data-testid="linkElement"]) { aspect-ratio:auto !important; height:52px !important; min-height:52px !important; max-width:340px !important; width:100% !important; margin:0 !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) .wixui-button__label { font-size:16px !important; line-height:1.35 !important; white-space:normal !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8two,#comp-mvpgscrs) .wixui-repeater [role="listitem"]:last-child { grid-column:1/-1 !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8u3r,#comp-mvpgsd2c) { padding:56px 40px !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8u3y,#comp-mvpgsd2k) { max-width:1000px !important; margin:0 auto !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8u473,#comp-mvpgsd36) { flex-direction:row !important; flex-wrap:wrap !important; gap:12px !important; justify-content:center !important; }
+@media(max-width:750px) {
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) > section:not(:first-child) > [data-testid="responsive-container-content"] { padding:40px 24px !important; gap:24px !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8u3r,#comp-mvpgsd2c) { padding:40px 24px !important; }
+}
+
+/* Restore the established image-led structure; header/footer remain untouched. */
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) .wixui-repeater .wixui-image { display:block !important; width:100% !important; height:auto !important; min-height:0 !important; aspect-ratio:16/10 !important; margin:0 !important; grid-area:auto !important; border-radius:18px 18px 0 0 !important; overflow:hidden !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) .wixui-repeater .wixui-image img { width:100% !important; height:100% !important; object-fit:cover !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) .wixui-repeater .wixui-rich-text { width:calc(100% - 40px) !important; margin:0 20px !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8tsq,#comp-mvpgsckt,#comp-mvpa8tv2,#comp-mvpgscpe) .wixui-repeater > [role="list"] { grid-template-columns:repeat(3,minmax(0,1fr)) !important; gap:20px !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8tpd,#comp-mvpgscha) .wixui-repeater > [role="list"] { grid-template-columns:repeat(4,minmax(0,1fr)) !important; gap:20px !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8tpd,#comp-mvpgscha) .wixui-repeater .wixui-image { width:48px !important; height:48px !important; aspect-ratio:1 !important; margin:24px 20px 0 !important; border-radius:0 !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8two,#comp-mvpgscrs) .wixui-repeater [role="listitem"] { padding:24px 0 !important; background:transparent !important; border-color:#0cbbaa !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8tlk,#comp-mvpgscdb) > [data-testid="responsive-container-content"] { display:grid !important; grid-template-columns:1fr 1fr !important; gap:40px !important; align-items:center !important; max-width:80% !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8tlw,#comp-mvpgscdj) .wixui-image { width:100% !important; height:auto !important; aspect-ratio:4/3 !important; border-radius:20px !important; overflow:hidden !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8tlw,#comp-mvpgscdj) .wixui-image img { width:100% !important; height:100% !important; object-fit:cover !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8tze,#comp-mvpgscvi) > [data-testid="responsive-container-content"]::after { content:""; display:block; width:100%; height:320px; border-radius:20px; background:url("https://static.wixstatic.com/media/c05a1d_84d3a67f5a72408b97d66144275ef019~mv2.png") center 35%/cover no-repeat; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(h5,h5 span) { font-size:17px !important; line-height:1.65 !important; }
+@media(max-width:1000px) { #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8tpd,#comp-mvpgscha) .wixui-repeater > [role="list"] { grid-template-columns:repeat(2,minmax(0,1fr)) !important; } }
+@media(max-width:750px) {
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) > section:not(:first-child) > [data-testid="responsive-container-content"] { max-width:90% !important; padding:40px 0 !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) .wixui-repeater > [role="list"], #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8tsq,#comp-mvpgsckt,#comp-mvpa8tv2,#comp-mvpgscpe,#comp-mvpa8tpd,#comp-mvpgscha) .wixui-repeater > [role="list"] { grid-template-columns:minmax(0,1fr) !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8tlk,#comp-mvpgscdb) > [data-testid="responsive-container-content"] { grid-template-columns:minmax(0,1fr) !important; gap:24px !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8u3y,#comp-mvpgsd2k) { max-width:100% !important; }
+}
+
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) > section:not(:first-child) .wixui-repeater .wixui-rich-text { width:calc(100% - 40px) !important; margin-left:20px !important; margin-right:20px !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8tze,#comp-mvpgscvi) > [data-testid="responsive-container-content"] { display:grid !important; grid-template-columns:1fr 1fr !important; gap:40px !important; align-items:center !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8tze,#comp-mvpgscvi) .wixui-rich-text > * { text-align:left !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8tze,#comp-mvpgscvi) > [data-testid="responsive-container-content"]::after { height:auto; min-height:360px; aspect-ratio:4/3; }
+@media(max-width:750px) { #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8tze,#comp-mvpgscvi) > [data-testid="responsive-container-content"] { grid-template-columns:minmax(0,1fr) !important; } #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8tze,#comp-mvpgscvi) > [data-testid="responsive-container-content"]::after { min-height:0; } }
+
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv, #PAGE_SECTIONSqj05b) :is(#comp-mvpa8tze,#comp-mvpgscvi,#comp-mvpa8tlk,#comp-mvpgscdb) > [data-testid="responsive-container-content"] { grid-template-rows:auto !important; grid-template-areas:none !important; }
+
+/* One visible border per card; all card content remains fully readable. */
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv,#PAGE_SECTIONSqj05b) .wixui-repeater [role="listitem"] .wixui-inner-box { border:0 !important; box-shadow:none !important; background:transparent !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv,#PAGE_SECTIONSqj05b) .wixui-repeater [role="listitem"] .wixui-box { border:0 !important; box-shadow:none !important; background:transparent !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv,#PAGE_SECTIONSqj05b) .wixui-repeater [role="listitem"] { border:1px solid #0cbbaa !important; border-radius:20px !important; box-shadow:none !important; overflow:hidden !important; background:#f6f7fb !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv,#PAGE_SECTIONSqj05b) .wixui-repeater [role="listitem"] > .wixui-box { flex:1 1 auto !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv,#PAGE_SECTIONSqj05b) :is(#comp-mvpa8tv2,#comp-mvpgscpe) .wixui-repeater h6 { min-height:3.9em !important; }
+@media(max-width:750px){#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv,#PAGE_SECTIONSqj05b) :is(#comp-mvpa8tv2,#comp-mvpgscpe) .wixui-repeater h6 { min-height:0 !important; }}
+
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv,#PAGE_SECTIONSqj05b) :is(#comp-mvpa8tv2,#comp-mvpgscpe) .wixui-repeater .wixui-rich-text:has(>p) { min-height:84px !important; }
+@media(max-width:750px){#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv,#PAGE_SECTIONSqj05b) :is(#comp-mvpa8tv2,#comp-mvpgscpe) .wixui-repeater .wixui-rich-text:has(>p) { min-height:0 !important; }}
+
+/* Unique supporting images per CMS page. */
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSqj05b):has(img[src*="1a8f1f_107c1b394d9f4969b1e62067e940b8f2"]) :is(#comp-mvpgscvi) > [data-testid="responsive-container-content"]::after { background-image:url("https://static.wixstatic.com/media/1a8f1f_8636c51dc745407880f48abbd2b52ac8~mv2.png"); }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv):has(img[src*="1a8f1f_68b39b56fd4a43f7803b518612002430"]) :is(#comp-mvpa8tze) > [data-testid="responsive-container-content"]::after { background-image:url("https://static.wixstatic.com/media/1a8f1f_b625f91e2bdf4e22a4e14edcab1bd8e5~mv2.png"); }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv):has(img[src*="1a8f1f_7a3cd53e1a3c4ceea4e54d1570ed0887"]) :is(#comp-mvpa8tze) > [data-testid="responsive-container-content"]::after { background-image:url("https://static.wixstatic.com/media/1a8f1f_6a7c225b70db49b5a26f6f5c4185bfd3~mv2.png"); }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv):has(img[src*="1a8f1f_8b183e9ba5dc4fe59e5ef9b7b910025d"]) :is(#comp-mvpa8tze) > [data-testid="responsive-container-content"]::after { background-image:url("https://static.wixstatic.com/media/1a8f1f_97dcf448d9824d2d8d81ed79d224c458~mv2.png"); }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv):has(img[src*="1a8f1f_971ce64c1e9544c5b7566127515c17b9"]) :is(#comp-mvpa8tze) > [data-testid="responsive-container-content"]::after { background-image:url("https://static.wixstatic.com/media/1a8f1f_405d6ade1c95453d8beb3db7b7614d35~mv2.png"); }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv):has(img[src*="1a8f1f_4bbad00b677b4fe8a28b938f5366263d"]) :is(#comp-mvpa8tze) > [data-testid="responsive-container-content"]::after { background-image:url("https://static.wixstatic.com/media/1a8f1f_f06b75310c984d6f8b397be238abe83f~mv2.png"); }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv):has(img[src*="1a8f1f_8bf920a197384cdc859f71bacfa88b80"]) :is(#comp-mvpa8tze) > [data-testid="responsive-container-content"]::after { background-image:url("https://static.wixstatic.com/media/1a8f1f_1098edc7c454403fac7c2c72685bf5a6~mv2.png"); }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv):has(img[src*="1a8f1f_5c00dfb348b54a4c997f44e86f4cf6c4"]) :is(#comp-mvpa8tze) > [data-testid="responsive-container-content"]::after { background-image:url("https://static.wixstatic.com/media/1a8f1f_f15e7fc66c14493fa3af3f152a1e9013~mv2.png"); }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv):has(img[src*="1a8f1f_5fe2bc3ec27f48d38d06853fec4e83a0"]) :is(#comp-mvpa8tze) > [data-testid="responsive-container-content"]::after { background-image:url("https://static.wixstatic.com/media/1a8f1f_f27ea9ed7c5847fcac7fad34938dc1fb~mv2.png"); }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv):has(img[src*="1a8f1f_7ac5bb58f3c04e61bd670a05bbf13771"]) :is(#comp-mvpa8tze) > [data-testid="responsive-container-content"]::after { background-image:url("https://static.wixstatic.com/media/1a8f1f_cd0c55d26e8641c4b0144cc4efd35c32~mv2.png"); }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv):has(img[src*="1a8f1f_7df1a04bc3a2422884599ac9b5414b03"]) :is(#comp-mvpa8tze) > [data-testid="responsive-container-content"]::after { background-image:url("https://static.wixstatic.com/media/1a8f1f_0f5568fbc50540279bdbc2e17490a7f8~mv2.png"); }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv):has(img[src*="1a8f1f_aedb4892ed884666990a4fa8f1fab399"]) :is(#comp-mvpa8tze) > [data-testid="responsive-container-content"]::after { background-image:url("https://static.wixstatic.com/media/1a8f1f_61bc40fd8bd54590ae68f68c68fa6cea~mv2.png"); }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv):has(img[src*="1a8f1f_90de7fb892d8487fad2b9a356d1753cb"]) :is(#comp-mvpa8tze) > [data-testid="responsive-container-content"]::after { background-image:url("https://static.wixstatic.com/media/1a8f1f_769c02c6bbf042b59699cc8ff7d52e9c~mv2.png"); }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv):has(img[src*="1a8f1f_c7ca84837b6544918a4196bee91f89d3"]) :is(#comp-mvpa8tze) > [data-testid="responsive-container-content"]::after { background-image:url("https://static.wixstatic.com/media/1a8f1f_af0791c52fe6451cabffbca10b1f21c6~mv2.png"); }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv):has(img[src*="1a8f1f_090a9bd1a59e4d50a60256f84d0eb24e"]) :is(#comp-mvpa8tze) > [data-testid="responsive-container-content"]::after { background-image:url("https://static.wixstatic.com/media/1a8f1f_d9b44de00bfa4bc9b6d2343b47824bad~mv2.png"); }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv):has(img[src*="1a8f1f_755b5a4a4c1d49f1a99f6de1d5b5dc76"]) :is(#comp-mvpa8tze) > [data-testid="responsive-container-content"]::after { background-image:url("https://static.wixstatic.com/media/1a8f1f_d22a134cb3214fd6a171f4e97929888b~mv2.png"); }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv):has(img[src*="1a8f1f_b18af2be88c54c68a0e6269d7d34e1b1"]) :is(#comp-mvpa8tze) > [data-testid="responsive-container-content"]::after { background-image:url("https://static.wixstatic.com/media/1a8f1f_9b58e20c1540479a8c315029462dd33b~mv2.png"); }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv):has(img[src*="1a8f1f_4727cd864c174bccaacd1be1975d35df"]) :is(#comp-mvpa8tze) > [data-testid="responsive-container-content"]::after { background-image:url("https://static.wixstatic.com/media/1a8f1f_4d7237b7f25d463d8521a29cd45bb494~mv2.png"); }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv):has(img[src*="1a8f1f_5a1dfeb8e99d463a8251dd329548b162"]) :is(#comp-mvpa8tze) > [data-testid="responsive-container-content"]::after { background-image:url("https://static.wixstatic.com/media/1a8f1f_c9c8f6e551fc4392b873e29b5f1adabb~mv2.png"); }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSqj05b):has(img[src*="1a8f1f_af977c3dde9d45a2903ffa26cce83b6f"]) :is(#comp-mvpgscvi) > [data-testid="responsive-container-content"]::after { background-image:url("https://static.wixstatic.com/media/1a8f1f_fd7bedccc7b6432da33a194ffdb67e55~mv2.png"); }
+/* Solution FAQs only: numbered teal CMS accordion. */
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) { background:#fff !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8tx14) { display:none !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8tx4) h2 { text-align:left !important; font-weight:400 !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) > [role="list"] { display:grid !important; grid-template-columns:minmax(0,1fr) !important; gap:16px !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) [role="listitem"] { display:grid !important; grid-template-columns:100px minmax(0,1fr) !important; grid-template-rows:auto auto !important; gap:0 !important; padding:0 !important; border:1px solid #07182e !important; border-radius:0 !important; background:#fff !important; box-shadow:none !important; overflow:visible !important; position:relative !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) :is(.comp-mvpa8tyi),
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) :is(.comp-mvpa8tyv),
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) [role="group"] { display:contents !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) :is(.inner-box),
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) :is(.comp-mvpa8tz21) { display:none !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) .wixui-solution-faq-number { grid-column:1 !important; grid-row:1 / 3 !important; width:100% !important; height:100% !important; min-height:96px !important; margin:0 !important; padding:20px 8px !important; box-sizing:border-box !important; display:flex !important; align-items:center !important; justify-content:center !important; background:#11bca5 !important; align-self:stretch !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) .wixui-solution-faq-number h6 { color:#fff !important; font-size:24px !important; font-weight:400 !important; text-align:center !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) .wixui-solution-faq-toggle { grid-column:2 !important; grid-row:1 !important; width:100% !important; max-width:none !important; height:auto !important; min-height:96px !important; margin:0 !important; padding:0 !important; align-self:stretch !important; aspect-ratio:auto !important; position:relative !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) .wixui-solution-faq-toggle { display:flex !important; align-items:center !important; justify-content:flex-start !important; box-sizing:border-box !important; padding:24px 72px 24px 32px !important; min-height:96px !important; height:100% !important; width:100% !important; background:#fff !important; border:0 !important; border-radius:0 !important; color:#07182e !important; text-align:left !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) .wixui-solution-faq-toggle .wixui-button__label { white-space:normal !important; text-align:left !important; font-size:22px !important; font-weight:400 !important; line-height:1.4 !important; color:#07182e !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) .wixui-solution-faq-toggle::after { content:""; position:absolute; width:13px; height:13px; border-right:2px solid #07182e; border-bottom:2px solid #07182e; right:30px; top:38px; transform:rotate(45deg); pointer-events:none; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) .wixui-solution-faq-toggle.wixui-solution-faq-open::after { transform:rotate(225deg); top:44px; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) .wixui-solution-faq-toggle:focus-visible { outline:3px solid #4f6aff !important; outline-offset:-4px !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) .wixui-solution-faq-answer { grid-column:2 !important; grid-row:2 !important; width:100% !important; height:auto !important; min-height:0 !important; margin:0 !important; padding:0 32px 28px !important; box-sizing:border-box !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) .wixui-solution-faq-answer p { font-size:17px !important; line-height:1.65 !important; color:#07182e !important; }
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) [role="listitem"]:has(.wixui-solution-faq-toggle:not(.wixui-solution-faq-open)) .wixui-solution-faq-answer { display:none !important; }
+@media(max-width:750px) {
+ #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) [role="listitem"] { grid-template-columns:54px minmax(0,1fr) !important; }
+ #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) .wixui-solution-faq-number h6 { font-size:19px !important; }
+ #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) .wixui-solution-faq-toggle { padding:20px 44px 20px 16px !important; }
+ #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) .wixui-solution-faq-toggle .wixui-button__label { font-size:18px !important; }
+ #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) .wixui-solution-faq-toggle::after { right:18px; width:10px; height:10px; }
+ #SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) .wixui-solution-faq-answer { padding:0 16px 24px !important; }
+}
+
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) :is(.comp-mw4y90so) { grid-column:2 !important; grid-row:1 !important; width:100% !important; max-width:none !important; min-height:96px !important; height:auto !important; margin:0 !important; padding:0 !important; align-self:stretch !important; aspect-ratio:auto !important; }
+
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) :is(.comp-mw4y90so) { display:flex !important; justify-self:stretch !important; min-width:0 !important; }
+
+/* Keep the accordion chevron square against Wix button defaults. */
+#SITE_CONTAINER #main_MF#main_MF .css-editing-scope :is(#PAGE_SECTIONSl9ycv) :is(#comp-mvpa8two) :is(#comp-mvpa8tyb) .wixui-solution-faq-toggle::after { width:13px!important; min-width:13px!important; max-width:13px!important; height:13px!important; }
