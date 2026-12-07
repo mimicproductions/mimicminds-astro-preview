@@ -1,4 +1,4 @@
-// No analytics or third-party runtime is loaded by this static review build.
+// Native page interactions. The original enquiry form loads separately inside its iframe.
 const currentScript=document.currentScript;
 const base=new URL(currentScript.src).pathname.replace(/\/assets\/preview\.js$/,'');
 for(const video of document.querySelectorAll('video')){video.muted=true;video.play().catch(()=>{});}
@@ -20,3 +20,13 @@ document.addEventListener('click',event=>{if(!event.target.closest('.mm-nav-drop
 document.addEventListener('keydown',event=>{if(event.key==='Escape')for(const dropdown of document.querySelectorAll('.mm-nav-dropdown'))dropdown.open=false;});
 // Mobile footer menus retain their original links and labels.
 for(const button of document.querySelectorAll('[data-testid="expandablemenu-toggle"]'))button.addEventListener('click',()=>{const open=button.getAttribute('aria-expanded')!=='true';button.setAttribute('aria-expanded',String(open));const li=button.closest('li');if(li)for(const ul of li.querySelectorAll('ul')){ul.style.display=open?'block':'none';ul.style.height='auto';ul.style.opacity='1';ul.style.visibility='visible';}});
+// Fixed chrome must live outside the captured Wix grids, which create containing blocks.
+const stickyHeader=document.querySelector('.mm-site-header,.mm-legacy-header');
+if(stickyHeader){
+ const spacer=document.createElement('div');spacer.className=stickyHeader.className+' mm-header-spacer';spacer.setAttribute('aria-hidden','true');
+ if(stickyHeader.id){spacer.id=stickyHeader.id;stickyHeader.removeAttribute('id');}
+ stickyHeader.replaceWith(spacer);document.body.prepend(stickyHeader);stickyHeader.classList.add('mm-sticky-header');
+ const syncHeaderSpace=()=>{const height=stickyHeader.getBoundingClientRect().height;spacer.style.setProperty('height',height+'px','important');spacer.style.setProperty('min-height',height+'px','important');};
+ syncHeaderSpace();new ResizeObserver(syncHeaderSpace).observe(stickyHeader);
+ const reflectScroll=()=>stickyHeader.classList.toggle('mm-header-scrolled',window.scrollY>8);reflectScroll();window.addEventListener('scroll',reflectScroll,{passive:true});
+}
