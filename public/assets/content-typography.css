@@ -1,5 +1,5 @@
 /* Body descriptions have one contract across native and captured page templates. */
-:root{--mm-description-color:#536174;--mm-description-line-height:1.65;--mm-heading-color:#071a30;--mm-inline-link-color:#007f78}
+:root{--mm-description-color:var(--mm-muted);--mm-description-line-height:var(--mm-body-line);--mm-heading-color:var(--mm-ink);--mm-inline-link-color:#007f78}
 [data-mm-tone="inverse"]{--mm-prose-color:#fff}
 body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope :is([data-mm-type="body"],[data-mm-prose="body"]),
 body.responsive .mm-editorial-site .mm-article-content,

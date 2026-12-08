@@ -1,0 +1,49 @@
+# Mimic Minds website design system
+
+Source: **Brand guidelines final.pdf**, Website-aligned edition 2026, supplied by the owner on 8 December 2026. The live Mimic Minds website remains the reference for original content, imagery and brand identity.
+
+## Typeface and logo
+
+Use **IBM Plex Sans** for marketing, navigation, forms and editorial content. Regular 400, Medium 500, SemiBold 600 and Bold 700 are self-hosted as variable WOFF2 fonts, with normal/italic and Latin/Latin Extended coverage. Inter is reserved for the existing Studio product interface. The PDF requests 800 for H1; the shipped IBM family has a maximum native weight of 700, so browsers resolve the 800 request to the available bold face. No alternate marketing font is substituted.
+
+Use the approved Mimic Minds logo image, not typed or redrawn lettering. Keep its proportions and clear space. Desktop header artwork is 34px high; mobile artwork is 28px high and at least 120px wide. Gradient accents frame the logo rather than recolouring it.
+
+## Colours
+
+| Token | Colour | Use |
+| --- | --- | --- |
+| Midnight navy | `#021228` | Headings, navigation, primary actions |
+| White | `#FFFFFF` | Main canvas and cards |
+| Cloud | `#F6F8FC` | Alternate sections and soft surfaces |
+| UI grey | `#697586` | Descriptions and secondary text |
+| Teal | `#15BAAB` | Accent strokes and FAQ numbers |
+| Blue | `#5589D7` | Accent and section labels |
+| Violet | `#796CF0` | Gradient endpoint |
+
+The accent gradient runs teal, blue, violet. Essential body text uses navy or grey, and dark surfaces use white text. Keep gradients away from long paragraphs.
+
+## Typography
+
+| Role | Desktop | Mobile |
+| --- | --- | --- |
+| H1 | 64/68, requested weight 800 | 40/44 |
+| H2 | 48/52, weight 700 | 32/38 |
+| H3 / card title | 28/34, weight 700 | 24/30 |
+| Intro | 18/28, weight 400 | 16/24 |
+| Body | 16/26, weight 400 | 16/24 |
+| Button | 16/20, weight 600 | 16/20 |
+| Eyebrow | 12/16, uppercase, weight 700 | 12/16 |
+
+Navigation remains regular weight, as requested by the owner. FAQ questions use 20/28 Medium rather than display-heading sizing. Captions and metadata retain their smaller shared role.
+
+## Layout and components
+
+The guide's 1200px content width is the baseline. The owner explicitly requested less empty margin on large monitors: marketing containers therefore expand to 90% of the viewport, capped at 2240px. Reading text keeps a narrower measure. Mobile side margins are 24px.
+
+Use 24px grid gaps, 96px desktop section spacing, 56px mobile section spacing, 16-20px card corners, 12px buttons and a 28px header capsule. Cards in the same row stretch to equal heights; text controls their height instead of captured pixel coordinates. Images use real media frames and intrinsic responsive grids. FAQ answers remain available through native accessible details controls.
+
+`public/assets/brand-system.css` loads last and owns these tokens and responsive rules. It is content-versioned alongside the shared layout/prose styles. `src/data/pages/*.json` retains original metadata and copy; `brandLayout` pages use rebuilt static section markup. `public/assets/fonts/OFL.txt` contains the IBM Plex font licence.
+
+## Preservation and testing
+
+Keep original URLs, canonical targets, titles, descriptions, original headings, social metadata, structured data and original media. The GitHub preview remains noindex; production tracking and production DNS are unchanged. Verify source parity and SEO before publication, then inspect mobile, tablet, laptop and wide-desktop layouts.

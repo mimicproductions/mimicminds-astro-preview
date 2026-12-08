@@ -1,67 +1,42 @@
-# Mimic Minds Astro design preview
+# Mimic Minds Astro preview
 
-An Astro design preview of Mimic Minds, captured and polished on 7 December 2026. The homepage and shared navigation/footer use native responsive components, while inner pages retain their existing content and design rules. All 202 sitemap-listed URLs are built as real HTML pages. The current Wix design rules, page content, original metadata and structured data are retained. Wix runtime and analytics scripts are excluded from this separate preview. Native JavaScript handles background videos, FAQ controls and mobile navigation.
+Astro preview of Mimic Minds, with all 203 original production routes, 107 individual articles and eight additional blog archive pages. The production domain, DNS and Wix content remain unchanged.
 
-## Run
+## Local development
 
 ```sh
 npm ci
 npm run dev
 npm run build
+npm run check:seo
 ```
 
-For GitHub Pages: `PREVIEW_BASE=/mimicminds-astro-preview npm run build`.
+GitHub Pages builds use `PREVIEW_BASE=/mimicminds-astro-preview npm run build`.
 
-## Preview SEO protection
+## Brand and layout
 
-Every page has `noindex, nofollow`. Canonical links, Open Graph URLs and structured data continue to point to the production www.mimicminds.com domain. There is no CNAME file and no domain or DNS change. The GitHub Pages workflow deploys only this preview repository.
+[BRAND-GUIDELINES.md](BRAND-GUIDELINES.md) records the owner's supplied 2026 guide: IBM Plex Sans, midnight navy, white, cloud, UI grey and a teal-blue-violet accent. [TYPOGRAPHY.md](TYPOGRAPHY.md) describes the shared text contract. The approved logo artwork is retained; it is not recreated as text.
 
-`src/data/seo-baseline.json` records the production titles, descriptions, canonicals, headings, social tags and JSON-LD. `python3 scripts/check_seo.py` compares these against the actual build (requires BeautifulSoup4 and lxml). Original image alt text and internal URL paths are preserved.
+Fonts are self-hosted in `public/assets/fonts/`, with their OFL licence. `typography.css` defines text roles, `content-typography.css` applies prose styles, and the final `brand-system.css` applies brand tokens and responsive layout. These stylesheets are content-versioned to refresh cached styles.
 
-## Scope and production migration
+The owner requested less unused space on large monitors. Marketing containers expand to 90% of the viewport, capped at 2240px; mobile margins are 24px. Article text keeps a readable measure alongside its contents navigation.
 
-This is a review build, not a production cutover. Layout rules and semantic HTML are retained from the current published site as migration data, rendered through Astro's static route. The homepage is implemented in `src/components/HomePage.astro` with preserved content in `src/data/home.json`. Header and footer templates are shared by all routes. Inner pages retain the captured Wix markup; this is not a Wix CMS integration. Media and fonts continue to use the existing asset CDNs. Native previews replace Wix's dynamic runtime; some app-driven features such as search, filters, sign-in and live chat need separate production integration and acceptance testing. Studio sign-in links keep their original destination. The homepage uses a native branded enquiry form backed by the official Wix Headless Forms state machine. It reads the existing form schema and submits to the original Wix form; required fields, rules, success copy and server-side spam settings remain owned by Wix. A separate secure link to the original form remains available. The original collaborator logos scroll continuously, pause on hover/focus, and respect reduced-motion preferences. The shared header stays fixed while scrolling on the homepage and inner pages.
+The homepage, journal, categories and articles use native Astro components. Seventy service, solution, industry, use-case, FAQ and pricing pages use rebuilt intrinsic sections rather than captured pixel coordinates. Bespoke original compositions, such as About and Projects, retain their reference layout, with targeted repairs to text widths, icons and responsive sections. Shared FAQ controls use native details elements. Header and footer templates are shared across all routes.
 
-Before any production migration: refresh all CMS/blog data and this baseline, verify every live URL including redirects and query routes, test forms and app integrations, preserve the production analytics and consent setup, use the same domain and canonical URL policy, confirm actual 404/redirect behavior, regenerate the production sitemap, and remove preview noindex only in the production deployment. Do not deploy this preview configuration to the live domain. Rankings cannot be guaranteed unchanged by a platform migration.
+## Original content and SEO
 
-## Analytics-safe review
+`src/data/pages/` preserves original metadata and copy. Rebuilt pages are marked `brandLayout`. Original headings and image references remain available in the static HTML. Blog data is in `src/data/articles/`, `blog-listings.json` and `blog-cards.json`.
 
-The reference design was inspected using a fresh isolated Playwright context with service workers blocked and request interception installed before navigation. Non-GET requests, fetch/XHR, pings, unknown hosts and detected tracker URLs were blocked. Network evidence is stored alongside the deliverables. Hosting/CDN logs and server-side analytics can still record source requests.
+Every preview page has `noindex, nofollow`. Canonical URLs, Open Graph URLs and structured data retain their production targets. There is no CNAME file or production sitemap change. The deployment runs `scripts/check_seo.py` against the original baseline before uploading the artifact; missing routes, changed metadata, missing headings, missing noindex and unexpected executable scripts fail the build.
 
-## Responsive polish
+A production migration would need its own refreshed content baseline, redirect/404 checks, analytics and consent preservation, sitemap generation, integration testing and a production-only indexing configuration. This preview is for design review.
 
-`public/assets/polish.css` controls the homepage grid, section rhythm, type scale, card and media ratios, shared header/footer, focus styles and mobile text corrections. The original teal-to-purple gradients, navy text, white/pale backgrounds, section order, metadata and page URLs are retained. FAQs use native accessible details controls. Shared navigation includes desktop dropdowns, keyboard dismissal and a mobile dialog with scroll locking.
+## Forms and interactions
 
-## Shared typography
+The homepage, About, Contact and newsletter use their existing Wix form IDs and schemas through the Forms store in `src/wix/forms/`. Initial schemas provide server-rendered controls. Public visitor authorization and the current schema are fetched at runtime before submission is enabled; no owner token is stored. Studio sign-in and persona chat links retain their existing destinations.
 
-`public/assets/typography.css` is the authoritative scale for all routes: Arial throughout; body 16px, buttons/navigation 14px, small labels 12px, captions/footer 14px and card titles 20px. Page headings use 56/44/32px and section headings 36/32/28px across desktop/tablet/mobile. Legacy editor elements carry `data-mm-type` visual roles so prose stored in h4/h5 tags and pricing numbers stored in paragraphs still receive the correct size. Existing heading tags, text and metadata are preserved. Pricing cards stack on narrow screens to fit readable text.
+Pricing tabs, FAQs, mobile navigation, sticky headers and image previews use the shared static runtime. Dynamic applications behind external destinations are not recreated by this visual migration.
 
-The sticky header follows the supplied screenshot: only the centered gradient-border pill is frosted, with transparent space around it and no full-width white bar. The pill stays fixed at a small top offset on every route.
+## Review protection
 
-## Enquiry UI
-
-`src/components/EnquiryForm.astro` and `src/scripts/enquiry-form.ts` render the existing form schema through the Wix Forms store in `src/wix/forms/`. The visitor authorization is fetched at runtime from the existing standalone form configuration. No owner credentials or saved bearer tokens are shipped. `enquiry-schema.json` provides the initial SSR fields; the current live schema is read before submission is enabled. Validation and the local success/error contract were tested with all live submission requests blocked or fulfilled locally; no test enquiry was sent.
-
-## Full-page parity repairs
-
-The preview includes static galleries on the blog, project, newsroom and enterprise pages, nine blog listing pages for the 106 captured posts, keyboard-operable pricing tabs, aligned persona action rows, and grouped desktop/mobile navigation. Seven fixed-height content sections were rebuilt with intrinsic grids so text determines their height. About, Contact and newsletter forms use their individual original Wix form IDs. The newsletter consent is required and unchecked by default; Contact retains its subject choices and consent. All form schemas are read live before submission is enabled. Schema snapshots provide initial HTML labels and controls without storing visitor authorization.
-
-QA covers the 202 original routes at mobile and desktop widths, plus pagination, navigation, gallery image visibility, pricing tabs and form validation. This checks the captured content and preview implementation; it is not a claim that every external application integration has been migrated.
-
-## Original-site comparison and journal redesign, 7 December 2026
-
-A fresh, script-free source review covered 203 unique production pages, including the newly published AI Clone article. Native blog and category listings and all 107 individual article pages now use shared editorial components. Original article text, images, tables, internal links, related-post selections and SEO tags are retained. The current production source is the refreshed SEO baseline; the older source baseline is archived outside this repository.
-
-Navigation labels use regular weight, mega-menu redirect glyphs are removed, and pages with FAQs use the homepage numbered accordion treatment. Additional tablet layouts were repaired. The project enquiry card is compact, about 455px tall at desktop width, with balanced copy alignment and a stacked phone layout.
-
-Image checks found malformed nested CDN URLs and two articles whose published records contained `seo-*` placeholders. The original image files were recovered through read-only Media Manager filename searches, with visual checks for duplicate healthcare filenames. No Wix content was changed. Files rejected by Wix's image transformer use their working original URLs. The review's content/media comparison and HTTP asset verification are recorded in the external QA deliverables.
-
-The GitHub Pages build runs the SEO baseline check before uploading the deployment artifact. A missing original route, changed title/canonical/description/structured data/social tags, missing original heading, missing noindex or unexpected executable script fails the deployment.
-
-## Typography follow-up
-
-A computed-style audit now includes every visible text node, including untagged Wix widget text. Remaining IBM Plex Sans, Eurostile and Madefor font rules are overridden by the shared Arial family. Editorial headings and body spacing use the homepage type roles. The remaining 14 legacy accordion templates now use the shared FAQ component. The editorial stylesheet uses a content-hashed query version to refresh existing browser caches.
-
-## Description style contract
-
-`public/assets/content-typography.css` owns description colour, size, line height, weight and spacing across native and legacy templates. See `TYPOGRAPHY.md` for the role definitions and intentional inverse/link/metadata exceptions. Computed-style QA checks actual rendered text nodes, including inline spans and previously untagged widget text, rather than only checking font-family declarations.
+Automated reviews use isolated browser contexts with service workers blocked and request interception installed before navigation. Analytics, beacons and collection requests are blocked; form tests block real submissions. Read-only public schema/config requests are separately allowlisted for functional checks. Production tracking stays unchanged. Hosting/CDN logs and server-side analytics may still record source requests.

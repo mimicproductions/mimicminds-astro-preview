@@ -1,41 +1,41 @@
 /* One typography scale for the Astro homepage and all captured inner pages.
    The existing heading tags, wording and SEO hierarchy are retained. */
 :root {
-  --mm-font-family: Arial, Helvetica, sans-serif;
-  --mm-font-page-title: 56px;
-  --mm-font-section-title: 36px;
-  --mm-font-card-title: 20px;
+  --mm-font-family: 'IBM Plex Sans', Arial, sans-serif;
+  --mm-font-page-title: 64px;
+  --mm-font-section-title: 48px;
+  --mm-font-card-title: 28px;
   --mm-font-body: 16px;
-  --mm-font-button: 14px;
+  --mm-font-button: 16px;
   --mm-font-caption: 14px;
   --mm-font-eyebrow: 12px;
   --mm-font-stat: 32px;
   --mm-font-price: 36px;
 }
 @media (max-width: 1100px) {
-  :root { --mm-font-page-title: 44px; --mm-font-section-title: 32px; }
+  :root { --mm-font-page-title: 52px; --mm-font-section-title: 40px; }
 }
 @media (max-width: 640px) {
-  :root { --mm-font-page-title: 32px; --mm-font-section-title: 28px; --mm-font-stat: 28px; --mm-font-price: 32px; }
+  :root { --mm-font-page-title: 40px; --mm-font-section-title: 32px; --mm-font-stat: 28px; --mm-font-price: 32px; }
 }
 /* Native homepage: section roles may differ from semantic heading levels (e.g. statistics). */
 body.responsive .mm-home-site .mm-home :is(h1,h2,h3,p,li,a,span) { font-family: var(--mm-font-family); }
-body.responsive .mm-home-site .mm-home h1 { font-size:var(--mm-font-page-title)!important;line-height:1.12!important;font-weight:700!important;letter-spacing:-.035em!important; }
-body.responsive .mm-home-site .mm-home h2 { font-size:var(--mm-font-section-title)!important;line-height:1.2!important;font-weight:700!important;letter-spacing:-.025em!important; }
-body.responsive .mm-home-site .mm-home h3 { font-size:var(--mm-font-card-title)!important;line-height:1.4!important;font-weight:600!important;letter-spacing:-.015em!important; }
-body.responsive .mm-home-site .mm-home :is(p,li) { font-size:var(--mm-font-body)!important;line-height:1.65!important;font-weight:400;letter-spacing:normal!important; }
-body.responsive .mm-home-site .mm-home :is(.mm-eyebrow,h3.mm-eyebrow) { font-size:var(--mm-font-eyebrow)!important;line-height:1.5!important;font-weight:600!important;letter-spacing:.06em!important; }
-body.responsive .mm-home-site .mm-home .mm-solution-title { font-size:var(--mm-font-card-title)!important;line-height:1.4!important;font-weight:600!important;letter-spacing:-.015em!important; }
-body.responsive .mm-home-site .mm-home .mm-studio-subtitle { font-size:var(--mm-font-body)!important;line-height:1.65!important;letter-spacing:normal!important; }
+body.responsive .mm-home-site .mm-home h1 { font-size:var(--mm-font-page-title)!important;line-height:1.0625!important;font-weight:800!important;letter-spacing:-.035em!important; }
+body.responsive .mm-home-site .mm-home h2 { font-size:var(--mm-font-section-title)!important;line-height:1.083333!important;font-weight:700!important;letter-spacing:-.025em!important; }
+body.responsive .mm-home-site .mm-home h3 { font-size:var(--mm-font-card-title)!important;line-height:1.214286!important;font-weight:700!important;letter-spacing:-.015em!important; }
+body.responsive .mm-home-site .mm-home :is(p,li) { font-size:var(--mm-font-body)!important;line-height:var(--mm-body-line)!important;font-weight:400;letter-spacing:normal!important; }
+body.responsive .mm-home-site .mm-home :is(.mm-eyebrow,h3.mm-eyebrow) { font-size:var(--mm-font-eyebrow)!important;line-height:1.333333!important;font-weight:700!important;letter-spacing:.06em!important; }
+body.responsive .mm-home-site .mm-home .mm-solution-title { font-size:var(--mm-font-card-title)!important;line-height:1.214286!important;font-weight:700!important;letter-spacing:-.015em!important; }
+body.responsive .mm-home-site .mm-home .mm-studio-subtitle { font-size:var(--mm-font-body)!important;line-height:var(--mm-body-line)!important;letter-spacing:normal!important; }
 body.responsive .mm-home-site .mm-home :is(.mm-solution-number,.mm-stats h2) { font-size:var(--mm-font-stat)!important;line-height:1.2!important;font-weight:700!important;white-space:nowrap; }
 body.responsive .mm-home-site .mm-home :is(.mm-review-note,.mm-stats p,.mm-form-fallback) { font-size:var(--mm-font-caption)!important;line-height:1.6!important; }
 body.responsive .mm-home-site .mm-home .mm-emphasis {font-weight:600!important;}
 /* Editor markup gets an explicit visual role, independent of its legacy h4/h5/p tag. */
-[data-mm-type="page-title"] { --mm-type-size:var(--mm-font-page-title);--mm-type-line:1.12;--mm-type-weight:700;--mm-type-spacing:-.035em; }
-[data-mm-type="section-title"] { --mm-type-size:var(--mm-font-section-title);--mm-type-line:1.2;--mm-type-weight:700;--mm-type-spacing:-.025em; }
-[data-mm-type="card-title"] { --mm-type-size:var(--mm-font-card-title);--mm-type-line:1.4;--mm-type-weight:600;--mm-type-spacing:-.015em; }
-[data-mm-type="body"] { --mm-type-size:var(--mm-font-body);--mm-type-line:1.65;--mm-type-weight:400;--mm-type-spacing:normal; }
-[data-mm-type="eyebrow"] { --mm-type-size:var(--mm-font-eyebrow);--mm-type-line:1.5;--mm-type-weight:600;--mm-type-spacing:.06em; }
+[data-mm-type="page-title"] { --mm-type-size:var(--mm-font-page-title);--mm-type-line:1.0625;--mm-type-weight:800;--mm-type-spacing:-.035em; }
+[data-mm-type="section-title"] { --mm-type-size:var(--mm-font-section-title);--mm-type-line:1.083333;--mm-type-weight:700;--mm-type-spacing:-.025em; }
+[data-mm-type="card-title"] { --mm-type-size:var(--mm-font-card-title);--mm-type-line:1.214286;--mm-type-weight:700;--mm-type-spacing:-.015em; }
+[data-mm-type="body"] { --mm-type-size:var(--mm-font-body);--mm-type-line:var(--mm-body-line);--mm-type-weight:400;--mm-type-spacing:normal; }
+[data-mm-type="eyebrow"] { --mm-type-size:var(--mm-font-eyebrow);--mm-type-line:1.333333;--mm-type-weight:700;--mm-type-spacing:.06em; }
 [data-mm-type="caption"] { --mm-type-size:var(--mm-font-caption);--mm-type-line:1.6;--mm-type-weight:400;--mm-type-spacing:normal; }
 [data-mm-type="stat"] { --mm-type-size:var(--mm-font-stat);--mm-type-line:1.2;--mm-type-weight:700;--mm-type-spacing:-.025em; }
 [data-mm-type="price"] { --mm-type-size:var(--mm-font-price);--mm-type-line:1.2;--mm-type-weight:700;--mm-type-spacing:-.025em; }
@@ -50,21 +50,21 @@ body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPa
 body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope [data-mm-type="body"] :is(strong,b) {font-weight:700!important;}
 body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope :is([data-mm-type="stat"],[data-mm-type="price"]) {width:max-content!important;max-width:100%!important;white-space:nowrap!important;}
 /* Blog article content is supplied by a separate Wix renderer. */
-body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope article[data-hook="post"] :is(p,li) {font-family:var(--mm-font-family)!important;font-size:var(--mm-font-body)!important;line-height:1.65!important;font-weight:400!important;letter-spacing:normal!important;}
-body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope article[data-hook="post"] h1 {font-family:var(--mm-font-family)!important;font-size:var(--mm-font-page-title)!important;line-height:1.12!important;font-weight:700!important;letter-spacing:-.035em!important;}
-body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope article[data-hook="post"] h2 {font-family:var(--mm-font-family)!important;font-size:var(--mm-font-section-title)!important;line-height:1.2!important;font-weight:700!important;letter-spacing:-.025em!important;}
-body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope article[data-hook="post"] :is(h3,h4) {font-family:var(--mm-font-family)!important;font-size:var(--mm-font-card-title)!important;line-height:1.4!important;font-weight:600!important;letter-spacing:-.015em!important;}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope article[data-hook="post"] :is(p,li) {font-family:var(--mm-font-family)!important;font-size:var(--mm-font-body)!important;line-height:var(--mm-body-line)!important;font-weight:400!important;letter-spacing:normal!important;}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope article[data-hook="post"] h1 {font-family:var(--mm-font-family)!important;font-size:var(--mm-font-page-title)!important;line-height:1.0625!important;font-weight:800!important;letter-spacing:-.035em!important;}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope article[data-hook="post"] h2 {font-family:var(--mm-font-family)!important;font-size:var(--mm-font-section-title)!important;line-height:1.083333!important;font-weight:700!important;letter-spacing:-.025em!important;}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope article[data-hook="post"] :is(h3,h4) {font-family:var(--mm-font-family)!important;font-size:var(--mm-font-card-title)!important;line-height:1.214286!important;font-weight:700!important;letter-spacing:-.015em!important;}
 body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope article[data-hook="post"] :is(h1,h2,h3,h4,p,li) :is(span,a,em,strong,b) {font-family:inherit!important;font-size:inherit!important;line-height:inherit!important;}
 /* Shared controls and footer use the same sizes at every breakpoint. */
 body.responsive .mm-button,body.responsive .mm-header-cta,
-body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope :is(.wixui-button,.wixui-button__label,.wixui-stylable-button__label) {font-family:var(--mm-font-family)!important;font-size:var(--mm-font-button)!important;line-height:1.4!important;font-weight:500!important;letter-spacing:normal!important;}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope :is(.wixui-button,.wixui-button__label,.wixui-stylable-button__label) {font-family:var(--mm-font-family)!important;font-size:var(--mm-font-button)!important;line-height:1.25!important;font-weight:600!important;letter-spacing:normal!important;}
 body.responsive .mm-header-wrap :is(a,summary),body.responsive .mm-dropdown-panel a {font-family:var(--mm-font-family)!important;font-size:var(--mm-font-button)!important;line-height:1.5!important;}
 body.responsive .mm-footer-inner :is(p,a,address,span) {font-family:var(--mm-font-family)!important;font-size:var(--mm-font-caption)!important;line-height:1.6!important;letter-spacing:normal!important;}
 body.responsive .mm-footer-inner .mm-footer-label {font-size:var(--mm-font-caption)!important;font-weight:600!important;}
 body.responsive .mm-footer-inner .mm-partner-names span {font-size:var(--mm-font-eyebrow)!important;}
 body.responsive .mm-footer-inner .mm-support-name span {font-size:10px!important;}
 body.responsive .mm-home-site .mm-home .mm-faq-number {font-family:var(--mm-font-family)!important;font-size:var(--mm-font-body)!important;font-weight:500!important;}
-[data-mm-type="button"] { --mm-type-size:var(--mm-font-button);--mm-type-line:1.4;--mm-type-weight:500;--mm-type-spacing:normal; }
+[data-mm-type="button"] { --mm-type-size:var(--mm-font-button);--mm-type-line:1.25;--mm-type-weight:600;--mm-type-spacing:normal; }
 body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-pricing-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;align-items:stretch!important;gap:24px!important;position:relative!important;inset:auto!important;transform:none!important;width:100%!important;max-width:100%!important;height:auto!important;min-height:0!important;margin:0!important;padding:12px 0 0!important;box-sizing:border-box!important;}
 .mm-price-card{position:relative;display:flex;flex-direction:column;gap:18px;min-width:0;box-sizing:border-box;padding:28px 24px;background:#fff;border:1px solid #64d7c6;border-radius:14px;color:var(--mm-ink)}
 .mm-price-card [data-mm-type]{width:100%;min-width:0;overflow-wrap:normal}
@@ -78,7 +78,7 @@ body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPa
  .mm-price-card{padding:28px 24px}
 }
 /* Enquiry fields follow the same body / label / caption roles as the page. */
-body.responsive .mm-home-site .mm-home .mm-form-kicker{font-size:var(--mm-font-eyebrow)!important;line-height:1.5!important;font-weight:600!important;letter-spacing:.07em!important}
+body.responsive .mm-home-site .mm-home .mm-form-kicker{font-size:var(--mm-font-eyebrow)!important;line-height:1.333333!important;font-weight:700!important;letter-spacing:.07em!important}
 body.responsive .mm-home-site .mm-home :is(.mm-field-error,.mm-form-notice){font-size:var(--mm-font-caption)!important;line-height:1.5!important}
 body.responsive .mm-home-site .mm-home .mm-form-success p{font-size:var(--mm-font-card-title)!important;line-height:1.5!important;font-weight:600!important}
 
