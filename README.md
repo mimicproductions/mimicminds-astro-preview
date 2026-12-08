@@ -61,3 +61,7 @@ The GitHub Pages build runs the SEO baseline check before uploading the deployme
 ## Typography follow-up
 
 A computed-style audit now includes every visible text node, including untagged Wix widget text. Remaining IBM Plex Sans, Eurostile and Madefor font rules are overridden by the shared Arial family. Editorial headings and body spacing use the homepage type roles. The remaining 14 legacy accordion templates now use the shared FAQ component. The editorial stylesheet uses a content-hashed query version to refresh existing browser caches.
+
+## Description style contract
+
+`public/assets/content-typography.css` owns description colour, size, line height, weight and spacing across native and legacy templates. See `TYPOGRAPHY.md` for the role definitions and intentional inverse/link/metadata exceptions. Computed-style QA checks actual rendered text nodes, including inline spans and previously untagged widget text, rather than only checking font-family declarations.

@@ -1,0 +1,47 @@
+/* Body descriptions have one contract across native and captured page templates. */
+:root{--mm-description-color:#536174;--mm-description-line-height:1.65;--mm-heading-color:#071a30;--mm-inline-link-color:#007f78}
+[data-mm-tone="inverse"]{--mm-prose-color:#fff}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope :is([data-mm-type="body"],[data-mm-prose="body"]),
+body.responsive .mm-editorial-site .mm-article-content,
+body.responsive .mm-home-site .mm-home p:not(:is(.mm-eyebrow,.mm-solution-title,.mm-review-note,.mm-form-kicker,.mm-field-error,.mm-form-notice,.mm-form-fallback,.mm-faq-question,.mm-stats p,.mm-form-success p)),
+body.responsive .mm-home-site .mm-home li,
+body.responsive .mm-home-site .mm-home .mm-studio-subtitle,
+body.responsive .mm-editorial-site .mm-article-content p:not(.mm-faq-question),
+body.responsive .mm-editorial-site .mm-article-content li,
+body.responsive .mm-editorial-site .mm-journal-intro p,
+body.responsive .mm-editorial-site .mm-journal-excerpt,
+body.responsive .mm-editorial-site .mm-journal-category-description,
+body.responsive .mm-editorial-site .mm-newsletter-description,
+body.responsive .mm-gallery-caption p:not(.mm-gallery-author),
+body.responsive .mm-shared-faq .mm-faq-answer :is(p,li){font-family:var(--mm-font-family)!important;font-size:var(--mm-font-body)!important;font-weight:400!important;line-height:var(--mm-description-line-height)!important;letter-spacing:normal!important;color:var(--mm-prose-color,var(--mm-description-color))!important;}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope :is([data-mm-type="body"],[data-mm-prose="body"]) :is(p,li,h1,h2,h3,h4,h5,h6,span,em,strong,b){font-family:inherit!important;font-size:inherit!important;line-height:inherit!important;letter-spacing:inherit!important;color:inherit!important;}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope :is([data-mm-type="body"],[data-mm-prose="body"]) :is(span,em){font-weight:inherit!important;}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope :is([data-mm-type="body"],[data-mm-prose="body"]) :is(strong,b){font-weight:700!important;}
+body.responsive .mm-editorial-site .mm-article-content :is(span,em,strong,b){font-family:inherit!important;font-size:inherit!important;line-height:inherit!important;letter-spacing:inherit!important;color:inherit!important;}
+body.responsive .mm-home-site .mm-home p:not(:is(.mm-eyebrow,.mm-solution-title,.mm-review-note,.mm-form-kicker,.mm-field-error,.mm-form-notice,.mm-form-fallback,.mm-faq-question,.mm-stats p,.mm-form-success p)) :is(span,em,strong,b){font-family:inherit!important;font-size:inherit!important;line-height:inherit!important;letter-spacing:inherit!important;color:inherit!important;}
+body.responsive .mm-home-site .mm-home li :is(span,em,strong,b){font-family:inherit!important;font-size:inherit!important;line-height:inherit!important;letter-spacing:inherit!important;color:inherit!important;}
+body.responsive .mm-home-site .mm-home .mm-studio-subtitle :is(span,em,strong,b){font-family:inherit!important;font-size:inherit!important;line-height:inherit!important;letter-spacing:inherit!important;color:inherit!important;}
+body.responsive .mm-editorial-site .mm-article-content p:not(.mm-faq-question) :is(span,em,strong,b){font-family:inherit!important;font-size:inherit!important;line-height:inherit!important;letter-spacing:inherit!important;color:inherit!important;}
+body.responsive .mm-editorial-site .mm-article-content li :is(span,em,strong,b){font-family:inherit!important;font-size:inherit!important;line-height:inherit!important;letter-spacing:inherit!important;color:inherit!important;}
+body.responsive .mm-editorial-site .mm-journal-intro p :is(span,em,strong,b){font-family:inherit!important;font-size:inherit!important;line-height:inherit!important;letter-spacing:inherit!important;color:inherit!important;}
+body.responsive .mm-editorial-site .mm-journal-excerpt :is(span,em,strong,b){font-family:inherit!important;font-size:inherit!important;line-height:inherit!important;letter-spacing:inherit!important;color:inherit!important;}
+body.responsive .mm-editorial-site .mm-journal-category-description :is(span,em,strong,b){font-family:inherit!important;font-size:inherit!important;line-height:inherit!important;letter-spacing:inherit!important;color:inherit!important;}
+body.responsive .mm-editorial-site .mm-newsletter-description :is(span,em,strong,b){font-family:inherit!important;font-size:inherit!important;line-height:inherit!important;letter-spacing:inherit!important;color:inherit!important;}
+body.responsive .mm-gallery-caption p:not(.mm-gallery-author) :is(span,em,strong,b){font-family:inherit!important;font-size:inherit!important;line-height:inherit!important;letter-spacing:inherit!important;color:inherit!important;}
+body.responsive .mm-shared-faq .mm-faq-answer :is(p,li) :is(span,em,strong,b){font-family:inherit!important;font-size:inherit!important;line-height:inherit!important;letter-spacing:inherit!important;color:inherit!important;}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope :is([data-mm-type="body"],[data-mm-prose="body"]) a,body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope :is([data-mm-type="body"],[data-mm-prose="body"]) a :is(span,strong,b,em){color:var(--mm-prose-color,var(--mm-inline-link-color))!important;}
+body.responsive .mm-editorial-site .mm-article-content a,body.responsive .mm-editorial-site .mm-article-content a :is(span,strong,b,em){color:var(--mm-inline-link-color)!important;}
+body.responsive .mm-shared-faq .mm-faq-answer a,body.responsive .mm-shared-faq .mm-faq-answer a :is(span,strong,b,em){color:var(--mm-inline-link-color)!important;}
+body.responsive .mm-home-site .mm-home :is(.mm-review-note,.mm-stats p),body.responsive .mm-home-site .mm-home .mm-enquiry .mm-form-fallback,body.responsive .mm-editorial-site :is(.mm-article-end,.mm-journal-section-title p),body.responsive .mm-gallery-author{font-family:var(--mm-font-family)!important;font-size:var(--mm-font-caption)!important;line-height:1.6!important;font-weight:400!important;letter-spacing:normal!important;color:var(--mm-description-color)!important}
+body.responsive .mm-home-site .mm-home :is(.mm-eyebrow,.mm-form-kicker),body.responsive .mm-editorial-site .mm-editorial-kicker{font-family:var(--mm-font-family)!important;font-size:var(--mm-font-eyebrow)!important;line-height:1.5!important;font-weight:600!important;letter-spacing:.06em!important}
+body.responsive .mm-home-site .mm-home .mm-solution-title{font-size:var(--mm-font-card-title)!important;line-height:1.4!important;font-weight:600!important;color:var(--mm-heading-color)!important}
+body.responsive .mm-home-site .mm-home .mm-form-success p{font-size:var(--mm-font-card-title)!important;line-height:1.4!important;font-weight:600!important;color:var(--mm-heading-color)!important}
+body.responsive .mm-mega-description{font-family:var(--mm-font-family)!important;font-size:var(--mm-font-caption)!important;line-height:1.6!important;font-weight:400!important;color:var(--mm-description-color)!important}
+
+[data-mm-type="icon"]{--mm-type-size:20px;--mm-type-line:1;--mm-type-weight:400;--mm-type-spacing:normal}
+body.responsive .mm-branded-enquiry :is(.mm-form-notice,.mm-field-error){font-family:var(--mm-font-family)!important;font-size:var(--mm-font-caption)!important;line-height:1.5!important;font-weight:400!important;letter-spacing:normal!important;color:#a3303e!important}
+body.responsive .mm-branded-enquiry .mm-form-success p{font-family:var(--mm-font-family)!important;font-size:var(--mm-font-card-title)!important;line-height:1.4!important;font-weight:600!important;letter-spacing:-.015em!important;color:var(--mm-heading-color)!important}
+
+body.responsive .mm-home-site .mm-home p a,body.responsive .mm-home-site .mm-home p a :is(span,strong,b,em){color:var(--mm-inline-link-color)!important}
+body.responsive .mm-editorial-site .mm-article-content :is(figcaption,cite){font-family:var(--mm-font-family)!important;font-size:var(--mm-font-caption)!important;font-weight:400!important;line-height:1.6!important;letter-spacing:normal!important;color:var(--mm-description-color)!important}
+body.responsive .mm-editorial-site .mm-article-content figcaption :is(p:not(.mm-faq-question),li,span){font-family:inherit!important;font-size:inherit!important;font-weight:400!important;line-height:inherit!important;letter-spacing:normal!important;color:inherit!important}
