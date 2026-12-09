@@ -21,7 +21,7 @@ Fonts are self-hosted in `public/assets/fonts/`, with their OFL licence. `typogr
 
 The owner requested matching the original live-site geometry on 9 December. Desktop marketing containers use 80% of the viewport; the fully rounded header uses 79.77% and scales with the viewport. Mobile containers use 88.69%. Article text keeps a readable measure alongside its contents navigation.
 
-The homepage, journal, categories and articles use native Astro components. Seventy service, solution, industry, use-case, FAQ and pricing pages, plus the Enterprise page, use rebuilt intrinsic sections rather than captured pixel coordinates. Bespoke original compositions, such as About and Projects, retain their reference layout, with targeted repairs to text widths, icons and responsive sections. Shared FAQ controls use native details elements. Header and footer templates are shared across all routes.
+The homepage, journal, categories and articles use native Astro components. Seventy-nine marketing pages use rebuilt intrinsic sections rather than captured pixel coordinates, including the service, solution, industry, use-case, Enterprise, Careers and overview pages. About, Mimic AI Studio and Personas retain their bespoke reference compositions, with intrinsic repairs to cards, features, pricing, icons and responsive sections. Legal pages retain their original content. Shared FAQ controls use native details elements. Header and footer templates are shared across all routes.
 
 ## Original content and SEO
 

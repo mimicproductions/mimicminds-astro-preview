@@ -90,3 +90,14 @@ for(const carousel of document.querySelectorAll('.mm-partner-carousel')){
   viewport.scrollLeft+=1;
  },40);
 }
+
+// Preserve the Careers department filters with native, accessible controls.
+for(const board of document.querySelectorAll('.mm-job-board')){
+ const buttons=[...board.querySelectorAll('[data-job-filter]')],cards=[...board.querySelectorAll('.mm-job-card')];
+ for(const button of buttons)button.addEventListener('click',()=>{
+  const filter=button.dataset.jobFilter;
+  for(const item of buttons)item.setAttribute('aria-pressed',String(item===button));
+  for(const card of cards)card.hidden=filter!=='All Departments'&&card.dataset.department!==filter;
+  const empty=board.querySelector('.mm-job-empty');if(empty)empty.hidden=cards.some(card=>!card.hidden);
+ });
+}
