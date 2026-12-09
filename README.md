@@ -17,11 +17,11 @@ GitHub Pages builds use `PREVIEW_BASE=/mimicminds-astro-preview npm run build`.
 
 [BRAND-GUIDELINES.md](BRAND-GUIDELINES.md) records the owner's supplied 2026 guide: IBM Plex Sans, midnight navy, white, cloud, UI grey and a teal-blue-violet accent. [TYPOGRAPHY.md](TYPOGRAPHY.md) describes the shared text contract. The approved logo artwork is retained; it is not recreated as text.
 
-Fonts are self-hosted in `public/assets/fonts/`, with their OFL licence. `typography.css` defines text roles, `content-typography.css` applies prose styles, and the final `brand-system.css` applies brand tokens and responsive layout. These stylesheets are content-versioned to refresh cached styles.
+Fonts are self-hosted in `public/assets/fonts/`, with their OFL licence. `typography.css` defines text roles, `content-typography.css` applies prose styles, and the final `brand-system.css` applies brand tokens and responsive layout. These stylesheets and the shared runtime are content-versioned to refresh cached assets.
 
 The owner requested matching the original live-site geometry on 9 December. Desktop marketing containers use 80% of the viewport; the fully rounded header uses 79.77% and scales with the viewport. Mobile containers use 88.69%. Article text keeps a readable measure alongside its contents navigation.
 
-The homepage, journal, categories and articles use native Astro components. Seventy service, solution, industry, use-case, FAQ and pricing pages use rebuilt intrinsic sections rather than captured pixel coordinates. Bespoke original compositions, such as About and Projects, retain their reference layout, with targeted repairs to text widths, icons and responsive sections. Shared FAQ controls use native details elements. Header and footer templates are shared across all routes.
+The homepage, journal, categories and articles use native Astro components. Seventy service, solution, industry, use-case, FAQ and pricing pages, plus the Enterprise page, use rebuilt intrinsic sections rather than captured pixel coordinates. Bespoke original compositions, such as About and Projects, retain their reference layout, with targeted repairs to text widths, icons and responsive sections. Shared FAQ controls use native details elements. Header and footer templates are shared across all routes.
 
 ## Original content and SEO
 

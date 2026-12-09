@@ -1,6 +1,12 @@
 // Native page interactions for the Astro preview.
 const currentScript=document.currentScript;
 const base=new URL(currentScript.src).pathname.replace(/\/assets\/preview\.js$/,'');
+// Mark only the actual page active, including links inside the mega menu.
+const activePath=location.pathname.replace(/\/+$/,'')||'/';
+for(const link of document.querySelectorAll('.mm-desktop-nav a[href]')){
+ const target=new URL(link.href,location.href);
+ if(target.origin===location.origin&&(target.pathname.replace(/\/+$/,'')||'/')===activePath)link.setAttribute('aria-current','page');
+}
 for(const video of document.querySelectorAll('video')){video.muted=true;video.play().catch(()=>{});}
 for(const button of document.querySelectorAll('[data-hook="accordion-item-header"]')){
  const region=document.getElementById(button.getAttribute('aria-controls'));if(!region)continue;
@@ -61,4 +67,26 @@ for(const opener of document.querySelectorAll('.mm-image-zoom')){
   close.onclick=()=>dialog.close();dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close()});
   dialog.addEventListener('close',()=>{document.body.style.overflow=previousOverflow;dialog.remove();opener.focus()},{once:true});dialog.showModal();
  });
+}
+
+// Accessible, continuous client-logo strip. Pause when hovered or focused.
+for(const carousel of document.querySelectorAll('.mm-partner-carousel')){
+ const viewport=carousel.querySelector('.mm-partner-viewport'),group=carousel.querySelector('.mm-partner-group');
+ if(!viewport||!group)continue;
+ let paused=false;
+ carousel.addEventListener('mouseenter',()=>paused=true);
+ carousel.addEventListener('mouseleave',()=>paused=carousel.contains(document.activeElement));
+ carousel.addEventListener('focusin',()=>paused=true);
+ carousel.addEventListener('focusout',event=>paused=carousel.contains(event.relatedTarget));
+ for(const [selector,direction]of[['.mm-carousel-prev',-1],['.mm-carousel-next',1]])carousel.querySelector(selector)?.addEventListener('click',()=>{
+  const tile=group.querySelector('.mm-partner-tile');
+  if(direction<0&&viewport.scrollLeft<1)viewport.scrollLeft=group.getBoundingClientRect().width;
+  viewport.scrollBy({left:direction*((tile?.getBoundingClientRect().width||174)+parseFloat(getComputedStyle(group).gap)),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+ });
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{
+  if(paused||document.hidden||!carousel.isConnected)return;
+  const span=group.getBoundingClientRect().width;
+  if(viewport.scrollLeft>=span)viewport.scrollLeft-=span;
+  viewport.scrollLeft+=1;
+ },40);
 }

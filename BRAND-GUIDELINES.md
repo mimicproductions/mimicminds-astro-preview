@@ -26,9 +26,9 @@ The accent gradient runs teal, blue, violet. Essential body text uses navy or gr
 
 | Role | Desktop | Mobile |
 | --- | --- | --- |
-| H1 | 64/68, requested weight 800 | 40/44 |
-| H2 | 48/52, weight 700 | 32/38 |
-| H3 / card title | 28/34, weight 700 | 24/30 |
+| H1 | Fluid with viewport, about 53px at 1440px, requested weight 800 | 40/44 (Enterprise hero 36px) |
+| H2 | Fluid with viewport, about 36px at 1440px, weight 700 | 32/38 |
+| H3 / card title | Fluid with viewport, about 22px at 1440px, weight 700 | 24/30 |
 | Intro | 18/28, weight 400 | 16/24 |
 | Body | 16/26, weight 400 | 16/24 |
 | Button | 16/20, weight 600 | 16/20 |
@@ -47,3 +47,7 @@ Use 24px grid gaps, 96px desktop section spacing, 56px mobile section spacing, 1
 ## Preservation and testing
 
 Keep original URLs, canonical targets, titles, descriptions, original headings, social metadata, structured data and original media. The GitHub preview remains noindex; production tracking and production DNS are unchanged. Verify source parity and SEO before publication, then inspect mobile, tablet, laptop and wide-desktop layouts.
+
+## Section component correction, 9 December
+
+Enterprise uses an explicit intrinsic layout for its client carousel, benefit cards, feature lists, industry cards, four delivery steps and pricing offer. The About team, location and ecosystem blocks use the same spacing components. Preserve the source heading tags while assigning display roles; a source h3 can be a section title and a source p can be a card title. Roles must win over generic heading-tag rules. Small section labels never inherit body-description sizing. The active navigation link follows the current URL. Client logos scroll continuously and pause on hover/focus, with working previous/next controls and reduced-motion support. Shared CSS and runtime URLs are content-versioned.

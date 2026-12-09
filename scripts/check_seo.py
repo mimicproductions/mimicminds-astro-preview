@@ -19,7 +19,7 @@ for old in baseline:
  for script in s.select('script[src]'):
   src=script['src'];url=urlparse(src)
   native_form_module=(not url.netloc and script.get('type')=='module' and re.fullmatch(r'/(?:mimicminds-astro-preview/)?_astro/(?:EnquiryForm|_\.\.\.slug_)\.astro_astro_type_script_index_0_lang\.[\w-]+\.js',url.path))
-  if not src.endswith('/assets/preview.js') and not native_form_module:errors.append('unexpected executable script')
+  if not (not url.netloc and url.path.endswith('/assets/preview.js')) and not native_form_module:errors.append('unexpected executable script')
  results.append({'slug':old['slug'] or '/','errors':errors})
 report={'pages':len(results),'passed':sum(not x['errors'] for x in results),'failed':[x for x in results if x['errors']], 'checks':['route','title','description','canonical','structured data','social metadata','original headings','preview noindex','executable scripts']}
 (root/'seo-check-results.json').write_text(json.dumps(report,indent=2));print(json.dumps(report,indent=2));sys.exit(bool(report['failed']))
