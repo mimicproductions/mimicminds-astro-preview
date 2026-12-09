@@ -6,7 +6,7 @@ Source: **Brand guidelines final.pdf**, Website-aligned edition 2026, supplied b
 
 Use **IBM Plex Sans** for marketing, navigation, forms and editorial content. Regular 400, Medium 500, SemiBold 600 and Bold 700 are self-hosted as variable WOFF2 fonts, with normal/italic and Latin/Latin Extended coverage. Inter is reserved for the existing Studio product interface. The PDF requests 800 for H1; the shipped IBM family has a maximum native weight of 700, so browsers resolve the 800 request to the available bold face. No alternate marketing font is substituted.
 
-Use the approved Mimic Minds logo image, not typed or redrawn lettering. Keep its proportions and clear space. Desktop header artwork is 34px high; mobile artwork is 28px high and at least 120px wide. Gradient accents frame the logo rather than recolouring it.
+Use the approved Mimic Minds logo image, not typed or redrawn lettering. Keep its proportions and clear space. Header artwork follows the measured live-site proportions: approximately 110 × 36px at a 1440px desktop viewport and 122 × 38px at a 390px mobile viewport. Gradient accents frame the logo rather than recolouring it.
 
 ## Colours
 
@@ -38,9 +38,9 @@ Navigation remains regular weight, as requested by the owner. FAQ questions use 
 
 ## Layout and components
 
-The guide's 1200px content width is the baseline. The owner explicitly requested less empty margin on large monitors: marketing containers therefore expand to 90% of the viewport, capped at 2240px. Reading text keeps a narrower measure. Mobile side margins are 24px.
+The owner's 9 December correction makes the live website the reference for outer geometry. Desktop marketing containers use 80% of the viewport, and the header capsule uses 79.77%. The header height, logo and vertical offset scale with the viewport, matching the original at 1440, 1920 and 2560px. Mobile containers use 88.69% of the viewport, with a readable tablet layout. Reading text keeps a narrower measure. The homepage hero and capability introduction follow the original fluid sizing and spacing rather than the previous fixed display sizes.
 
-Use 24px grid gaps, 96px desktop section spacing, 56px mobile section spacing, 16-20px card corners, 12px buttons and a 28px header capsule. Cards in the same row stretch to equal heights; text controls their height instead of captured pixel coordinates. Images use real media frames and intrinsic responsive grids. FAQ answers remain available through native accessible details controls.
+Use 24px grid gaps, 96px desktop section spacing, 56px mobile section spacing, 16-20px card corners, 12px buttons and a fully rounded header capsule. Cards in the same row stretch to equal heights; text controls their height instead of captured pixel coordinates. Images use real media frames and intrinsic responsive grids. FAQ answers remain available through native accessible details controls.
 
 `public/assets/brand-system.css` loads last and owns these tokens and responsive rules. It is content-versioned alongside the shared layout/prose styles. `src/data/pages/*.json` retains original metadata and copy; `brandLayout` pages use rebuilt static section markup. `public/assets/fonts/OFL.txt` contains the IBM Plex font licence.
 
