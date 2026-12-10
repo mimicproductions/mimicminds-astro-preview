@@ -692,3 +692,22 @@ body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPa
 body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope :is(#comp-mp5fh9ow,#comp-mp2iv97m) .wixui-button *{font-weight:400!important}
 :where(#comp-mp6vfcbj,#comp-mppc8ncf,#comp-mqrzhkoc,#comp-mrxcol4w,#comp-mpc9wbrd,#comp-mqj87sz8){scroll-margin-top:100px}
 .mm-reference-mimicverse .mm-card-band .mm-brand-card>.mm-brand-copy:has(>.mm-brand-media)>:not(.mm-brand-media){margin-inline:0}
+/* Article rhythm: captured Wix blank-line blocks must not add a second paragraph gap. */
+.mm-article-content div:has(>span:only-child>br:only-child):not(:has(img,video,iframe)){display:none!important}
+body.responsive .mm-home-site.mm-editorial-site .mm-article{padding-top:24px}
+body.responsive .mm-home-site.mm-editorial-site .mm-article-header{max-width:none;padding-block:16px 28px}
+.mm-article-header .mm-article-breadcrumb{margin-bottom:20px}
+body.responsive .mm-home-site.mm-editorial-site .mm-article-header h1{max-width:100%;width:100%;font-size:clamp(32px,3.2vw,64px)!important;line-height:1.12!important;letter-spacing:-.025em!important;text-wrap:pretty;margin-top:12px}
+.mm-article-header .mm-article-meta{margin-top:20px}
+.mm-article-layout{padding-top:28px}
+body.responsive .mm-home-site.mm-editorial-site .mm-article-content{max-width:980px}
+.mm-article-content>div{margin-bottom:0}
+.mm-article-content p{margin:0 0 16px}
+.mm-article-content :is(ul,ol){margin-block:12px 20px}
+.mm-article-content li{margin-bottom:8px}
+.mm-article-content li>p{margin-bottom:0}
+.mm-article-content :is(h2,h3,h4,h5,h6){margin-block:28px 12px}
+.mm-article-content figure{margin:20px 0}
+.mm-article-content figure img{margin:0}
+.mm-article-content>div>div:has(>figure:empty){display:none}
+@media(max-width:640px){body.responsive .mm-home-site.mm-editorial-site .mm-article{padding-top:12px}.mm-article-header .mm-article-breadcrumb{margin-bottom:16px}.mm-article-content :is(h2,h3,h4,h5,h6){margin-block:24px 10px}.mm-article-content figure{margin:16px 0}}
