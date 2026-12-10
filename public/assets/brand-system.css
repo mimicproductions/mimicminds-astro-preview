@@ -711,3 +711,8 @@ body.responsive .mm-home-site.mm-editorial-site .mm-article-content{max-width:98
 .mm-article-content figure img{margin:0}
 .mm-article-content>div>div:has(>figure:empty){display:none}
 @media(max-width:640px){body.responsive .mm-home-site.mm-editorial-site .mm-article{padding-top:12px}.mm-article-header .mm-article-breadcrumb{margin-bottom:16px}.mm-article-content :is(h2,h3,h4,h5,h6){margin-block:24px 10px}.mm-article-content figure{margin:16px 0}}
+/* Every individual post fills the available space to the container's right edge. */
+body.responsive .mm-home-site.mm-editorial-site .mm-article-header h1{max-width:none!important;width:100%!important;text-wrap:wrap!important}
+body.responsive .mm-home-site.mm-editorial-site .mm-article-layout{grid-template-columns:240px minmax(0,1fr)}
+body.responsive .mm-home-site.mm-editorial-site .mm-article-content{width:100%;max-width:none;margin-inline:0}
+@media(max-width:850px){body.responsive .mm-home-site.mm-editorial-site .mm-article-layout{grid-template-columns:minmax(0,1fr)}}
