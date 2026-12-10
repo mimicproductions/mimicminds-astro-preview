@@ -728,3 +728,39 @@ body.responsive .mm-brand-page .mm-brand-section--dark :is(.mm-brand-card,.mm-de
 #comp-mppi257s .mm-brand-copy:has(>.mm-source-label)>[data-mm-type="body"]{--mm-type-size:15px;--mm-type-line:1.5;--mm-type-weight:400;color:#021228!important}
 #comp-mppi257s .mm-brand-split{align-items:center}
 @media(max-width:640px){#comp-mppi257s .mm-brand-copy:has(>.mm-source-label)>[data-mm-type="body"]{--mm-type-size:14px}#comp-mppi257s .mm-brand-copy>.mm-brand-copy:has(>.mm-source-label){gap:10px}}
+/* Intrinsic pricing layout keeps both billing periods at the same position. */
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-studio-billing{display:block!important;height:auto!important;min-height:0!important;padding:48px 0 64px!important;background:var(--mm-cloud,#F6F8FC)!important}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-billing-heading{display:flex!important;flex-direction:column!important;align-items:center!important;gap:12px!important;text-align:center!important;margin:0 0 24px!important}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-billing-heading [data-mm-type]{position:relative!important;inset:auto!important;transform:none!important;width:100%!important;max-width:none!important;height:auto!important;min-height:0!important;margin:0!important;grid-area:auto!important}
+.mm-billing-tabs{display:flex;justify-content:center;gap:16px;margin-bottom:36px}
+.mm-billing-tabs [role="tab"]{position:static!important;min-height:44px!important;height:auto!important;padding:10px 28px!important;width:auto!important;margin:0!important;border-radius:999px!important;cursor:pointer}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-billing-panel{position:static!important;height:auto!important;min-height:0!important;margin:0!important;padding:0!important;transform:none!important;opacity:1!important;visibility:visible!important}
+.mm-billing-panel[hidden]{display:none!important}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-billing-panel .mm-studio-pricing{position:static!important;margin:0!important;padding:0!important;transform:none!important;width:100%!important}
+/* Process descriptions follow their titles without a reserved empty title row. */
+body.responsive .mm-enterprise-page .mm-process-grid .mm-designed-card{grid-template-rows:auto auto 1fr;gap:12px}
+/* The team introduction and both card rows share one continuous grey backdrop. */
+body.responsive .mm-about-team-row{background:#F6F8FC!important}
+@media(max-width:640px){.mm-billing-tabs{gap:12px}.mm-billing-tabs [role="tab"]{padding:10px 16px!important}.mm-billing-tabs [role="tab"] span{font-size:14px!important}}
+#comp-moh7tlin>.mm-container>.mm-brand-copy{max-width:none;width:100%;gap:28px}
+#comp-moh7tlin .mm-plan-features-heading{max-width:760px;margin-inline:auto;text-align:center;align-items:center;gap:12px}
+#comp-moh7tlin .mm-plan-features-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;width:100%;text-align:left}
+#comp-moh7tlin .mm-plan-feature{display:flex;flex-direction:column;align-items:flex-start;gap:12px;min-width:0;padding:24px;background:white;border:1px solid var(--mm-line);border-radius:18px}
+#comp-moh7tlin .mm-plan-feature [data-mm-type="card-title"]{--mm-type-size:20px;--mm-type-weight:600;color:var(--mm-ink)}
+#comp-moh7tlin .mm-plan-feature .mm-brand-icon{width:44px;height:44px;color:var(--mm-teal)}
+#comp-moh7tlin .mm-plan-feature [data-mm-type="body"]{--mm-type-size:16px;--mm-type-line:1.6}
+@media(max-width:1000px){#comp-moh7tlin .mm-plan-features-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){#comp-moh7tlin .mm-plan-features-grid{grid-template-columns:1fr;gap:16px}}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-about-team-row{background:#F6F8FC!important}
+.mm-billing-tabs [role="tab"]{border:1px solid #c5cbd3!important;font-size:16px!important;line-height:1.5!important;min-height:44px!important;display:flex!important;align-items:center!important;justify-content:center!important;background:transparent!important;color:#021228!important}
+.mm-billing-tabs [role="tab"] span{font-size:16px!important;line-height:1.5!important;color:inherit!important}
+.mm-billing-tabs [role="tab"][aria-selected="true"]{background:#021228!important;color:white!important;border-color:#15baab!important}
+#comp-mp432jgf .mm-brand-copy{align-items:center;text-align:center;gap:16px}
+#comp-mp432jgf .mm-button{align-self:center}
+#comp-mqup2rl75,#comp-mqup231n{padding-bottom:24px!important}
+#comp-mqup2rl75+.mm-brand-section,#comp-mqup231n+.mm-brand-section{padding-top:0!important}
+body.responsive .mm-industry-process :is(.mm-brand-icon,.mm-section-icon){color:#00877e!important}
+body.responsive .mm-industry-process :is(.mm-brand-icon,.mm-section-icon) svg{color:#00877e!important}
+body.responsive .mm-industry-process :is(.mm-brand-icon,.mm-section-icon) svg [fill]:not([fill="none"]){fill:#00877e!important}
+body.responsive .mm-industry-process :is(.mm-brand-icon,.mm-section-icon) svg [stroke]:not([stroke="none"]){stroke:#00877e!important}
+.mm-industry-link{display:inline-flex;align-items:center;gap:8px}
