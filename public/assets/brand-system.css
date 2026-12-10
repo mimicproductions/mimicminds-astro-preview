@@ -764,3 +764,5 @@ body.responsive .mm-industry-process :is(.mm-brand-icon,.mm-section-icon) svg{co
 body.responsive .mm-industry-process :is(.mm-brand-icon,.mm-section-icon) svg [fill]:not([fill="none"]){fill:#00877e!important}
 body.responsive .mm-industry-process :is(.mm-brand-icon,.mm-section-icon) svg [stroke]:not([stroke="none"]){stroke:#00877e!important}
 .mm-industry-link{display:inline-flex;align-items:center;gap:8px}
+/* Legal copy fills the same content width as the page heading and header. */
+body.responsive .mm-legal-page .mm-legal-content,body.responsive .mm-legal-page .mm-legal-document{width:100%;max-width:none}
