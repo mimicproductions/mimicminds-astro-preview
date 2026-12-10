@@ -648,3 +648,47 @@ body.responsive #comp-mp2j10m9~a,body.responsive #comp-mp2j10m9~div a{font-weigh
 @media(max-width:640px){body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope #comp-mp2j10m9{font-size:16px!important;max-width:100%!important}body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope #comp-mp2j10m7{--mm-type-size:30px!important}}
 body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope #PAGE_SECTIONSq9z6j .mm-button,
 body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope #PAGE_SECTIONSq9z6j .mm-button *{font-weight:400!important}
+/* Mimicverse reference: orbital hero, compact editorial cards and teal actions. */
+body.responsive .mm-reference-mimicverse .mm-mimicverse-hero{padding-block:130px 100px;overflow:hidden}
+.mm-reference-mimicverse .mm-mimicverse-hero>.mm-container{position:relative}
+.mm-reference-mimicverse .mm-mimicverse-hero>.mm-container>.mm-brand-copy{gap:0}
+.mm-reference-mimicverse .mm-mimicverse-hero .mm-brand-copy>.mm-brand-copy{position:relative;gap:20px}
+.mm-reference-mimicverse .mm-mimicverse-rings{display:block!important;position:absolute;inset:-120px -20vw;pointer-events:none;z-index:-1}
+.mm-reference-mimicverse .mm-mimicverse-rings svg{width:100%;height:100%;min-height:540px;overflow:visible}
+body.responsive .mm-reference-mimicverse .mm-mimicverse-hero [data-mm-type="eyebrow"]{width:auto;align-self:center;padding:7px 32px;border:1px solid #07565a;border-radius:40px;background:#032535;text-transform:none;--mm-type-size:12.48px;--mm-type-weight:500;--mm-type-spacing:normal;color:#15baab!important}
+body.responsive .mm-reference-mimicverse .mm-mimicverse-hero [data-mm-type="eyebrow"] *{color:#15baab!important}
+body.responsive .mm-reference-mimicverse .mm-mimicverse-hero [data-mm-type="page-title"]{--mm-type-size:4.4912vw;--mm-type-line:1.05;--mm-type-weight:700}
+body.responsive .mm-reference-mimicverse .mm-mimicverse-hero [data-mm-type="section-title"]{--mm-type-size:1.4035vw;--mm-type-line:1.3;--mm-type-weight:300;font-style:italic}
+body.responsive .mm-reference-mimicverse .mm-mimicverse-hero [data-mm-type="body"]{width:44.36vw!important;max-width:100%!important;font-size:1.193vw!important;line-height:1.65!important;--mm-type-size:1.193vw!important;--mm-type-weight:300!important}
+body.responsive .mm-reference-mimicverse .mm-mimicverse-hero [data-mm-type="body"] *{font-weight:300!important}
+body.responsive .mm-reference-mimicverse .mm-mimicverse-hero .mm-button{background:#15baab!important;border-color:#15baab!important;color:white!important;min-height:42px;padding:10px 28px}
+.mm-reference-mimicverse .mm-card-band .mm-brand-card{border-color:#15baab;box-shadow:0 5px 20px #02122805;overflow:hidden}
+.mm-reference-mimicverse .mm-card-band .mm-brand-media{aspect-ratio:1.78;border-radius:0;position:relative}
+.mm-reference-mimicverse .mm-card-band .mm-source-label{position:absolute;top:12px;left:12px;border-radius:30px;padding:4px 10px;background:#ffffffef;color:#5d657d;font-size:9px;font-weight:400;line-height:1.5}
+.mm-reference-mimicverse .mm-card-band .mm-brand-card>.mm-brand-copy{gap:14px;padding:0 24px 16px;height:100%}
+.mm-reference-mimicverse .mm-card-band .mm-brand-card>.mm-brand-copy>.mm-brand-media{margin-inline:-24px;width:calc(100% + 48px);max-width:none}
+body.responsive .mm-reference-mimicverse .mm-card-band [data-mm-type="card-title"]{--mm-type-size:1.2vw;--mm-type-weight:600;--mm-type-line:1.3}
+body.responsive .mm-reference-mimicverse .mm-card-band [data-mm-type="body"]{--mm-type-size:.9149vw;--mm-type-line:1.6615;--mm-type-weight:300;color:#5d657d!important}
+.mm-reference-mimicverse .mm-card-band .mm-brand-actions{margin-top:auto}
+body.responsive .mm-reference-mimicverse .mm-card-band .mm-brand-visit{background:transparent!important;border:0!important;padding:0!important;color:#021228!important;min-height:44px;gap:6px;font-size:13.44px!important;box-shadow:none}
+body.responsive .mm-reference-mimicverse #comp-mp5d9tvb{color:#15baab!important;--mm-type-weight:500;--mm-type-spacing:normal}
+body.responsive .mm-reference-mimicverse #comp-mp5d9tvb *{color:#15baab!important}
+body.responsive .mm-reference-mimicverse #comp-mp5d9tvd{--mm-type-size:2.4667vw;--mm-type-line:1.3}
+body.responsive .mm-reference-mimicverse #comp-mp5d9tvd .mm-closing-accent{color:#15baab!important}
+body.responsive .mm-reference-mimicverse #comp-mp5d9tvf{--mm-type-weight:300;--mm-type-size:1.0667vw;--mm-type-line:1.6;max-width:53.35vw!important;margin-inline:auto}
+body.responsive .mm-reference-mimicverse #comp-mp5d9tv6 .mm-button{font-weight:400!important}
+body.responsive .mm-reference-mimicverse #comp-mp5d9tv6 .mm-button:last-child{background:#15baab!important;border-color:#15baab!important;color:#021228!important}
+@media(max-width:850px){body.responsive .mm-reference-mimicverse .mm-card-band [data-mm-type="card-title"]{--mm-type-size:20px}body.responsive .mm-reference-mimicverse .mm-card-band [data-mm-type="body"]{--mm-type-size:14px}}
+@media(max-width:640px){body.responsive .mm-reference-mimicverse .mm-mimicverse-hero{padding-block:64px}body.responsive .mm-reference-mimicverse .mm-mimicverse-hero [data-mm-type="page-title"]{--mm-type-size:44px}body.responsive .mm-reference-mimicverse .mm-mimicverse-hero [data-mm-type="section-title"]{--mm-type-size:20px}body.responsive .mm-reference-mimicverse .mm-mimicverse-hero [data-mm-type="body"]{width:100%!important;font-size:16px!important;line-height:1.65!important;--mm-type-size:16px!important}body.responsive .mm-reference-mimicverse #comp-mp5d9tvd{--mm-type-size:30px}body.responsive .mm-reference-mimicverse #comp-mp5d9tvf{--mm-type-size:16px;max-width:100%!important}body.responsive .mm-persona-socials a{min-width:44px!important;min-height:44px!important}body.responsive .mm-persona-chat{min-height:44px!important}}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope #comp-mp5fh9p2{--mm-type-size:3.6491vw!important;--mm-type-line:1.1!important;--mm-type-weight:700!important;width:43.09vw!important;max-width:100%!important;margin-inline:auto!important}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope #comp-mp5fh9p8{font-size:1.2vw!important;line-height:1.6!important;font-weight:400!important;color:#021228!important;width:50.816vw!important;max-width:100%!important;margin-inline:auto!important}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope #comp-mp5fh9p64{--mm-type-weight:400!important;--mm-type-spacing:normal!important}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope #comp-mp5fh9ow .mm-button,body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope #comp-mp5fh9ow .mm-button *{font-weight:400!important}
+body.responsive .mm-about-reference-team{gap:16px;padding:28px}
+body.responsive .mm-about-reference-team [data-mm-type="card-title"]{--mm-type-size:1.2vw;--mm-type-weight:600;--mm-type-line:1.3}
+body.responsive .mm-about-reference-team [data-mm-type="body"]{--mm-type-size:.93333vw;--mm-type-weight:300;--mm-type-line:1.6;color:#5d657d!important}
+@media(max-width:640px){body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope #comp-mp5fh9p2{--mm-type-size:34px!important;width:100%!important}body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope #comp-mp5fh9p8{font-size:16px!important;width:100%!important}body.responsive .mm-about-reference-team [data-mm-type="card-title"]{--mm-type-size:20px}body.responsive .mm-about-reference-team [data-mm-type="body"]{--mm-type-size:14px}}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope :is(#comp-mp5fh9ow,#comp-mp2iv97m) .wixui-button,
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope :is(#comp-mp5fh9ow,#comp-mp2iv97m) .wixui-button *{font-weight:400!important}
+:where(#comp-mp6vfcbj,#comp-mppc8ncf,#comp-mqrzhkoc,#comp-mrxcol4w,#comp-mpc9wbrd,#comp-mqj87sz8){scroll-margin-top:100px}
+.mm-reference-mimicverse .mm-card-band .mm-brand-card>.mm-brand-copy:has(>.mm-brand-media)>:not(.mm-brand-media){margin-inline:0}
