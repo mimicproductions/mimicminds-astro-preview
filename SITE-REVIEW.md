@@ -12,3 +12,11 @@ Validation on the final build:
 - Local interaction checks covered enquiry forms without submission, mobile navigation, FAQs, Careers filters and Studio billing tabs.
 
 The GitHub preview remains noindex. Production Wix tracking and configuration are unchanged. Browser verification used isolated contexts with service workers blocked and collection requests denied before navigation. Hosting logs can still record requests.
+
+## December 10 corrections
+
+Replaced Enterprise placeholder pricing on the Enterprise, Studio and Pricing pages, including both billing tabs, with the requested project-scoped offer and “Talk to our team” link. About and Mimicverse now have direct desktop navigation links and mobile overview links, while their dropdowns remain available.
+
+Matched Newsroom and Projects to the original centred introductions, horizontal story feeds, two-column press-resource layout and five social cards. Newsletter headings now share one line when space allows, and the forms use a compact centred panel. Removed captured pricing scroll arrows and corrected shared heading alignment.
+
+Validated the seven affected routes at 390, 768, 1440 and 2560 pixels with no detected overflow. Sixteen desktop/mobile interaction checks passed, with no form submissions. All 203 SEO checks passed. Fresh title, description and canonical comparisons for the five supplied reference routes were unchanged. Source parity found only the requested Enterprise wording changes across three routes and no missing media.

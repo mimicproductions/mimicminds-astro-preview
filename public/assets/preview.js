@@ -24,6 +24,7 @@ for(const item of document.querySelector('.mm-desktop-nav').children){
   const group=document.createElement('details');group.className='mm-mobile-nav-group';
   const summary=document.createElement('summary');summary.textContent=item.querySelector('summary').textContent;
   const links=document.createElement('div');links.className='mm-mobile-subnav';
+  const overview=item.querySelector('summary a');if(overview){const a=overview.cloneNode(true);a.textContent='Overview: '+overview.textContent;links.append(a);}
   for(const link of item.querySelectorAll('.mm-mega-feature-link,.mm-mega-column a')){const a=link.cloneNode(true);for(const arrow of a.querySelectorAll('.mm-mega-arrow'))arrow.remove();links.append(a);}
   group.append(summary,links);mobileNav.append(group);
  }

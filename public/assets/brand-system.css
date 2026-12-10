@@ -464,3 +464,75 @@ body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPa
 .mm-brand-section--dark .mm-button-primary{background:white!important;color:var(--mm-ink)!important;border-color:white!important}
 .mm-brand-section--dark .mm-button-outline{background:transparent!important;color:white!important;border-color:white!important}
 .mm-brand-section--dark :is(.mm-brand-card,.mm-designed-card,.mm-price-card) .mm-button-primary{background:var(--mm-ink)!important;color:white!important;border-color:var(--mm-ink)!important}
+/* Direct overview links share the dropdown label; the chevron still opens the menu. */
+.mm-nav-dropdown>summary>a{color:inherit;text-decoration:none;font:inherit}
+.mm-nav-dropdown>summary>a:hover{color:var(--mm-teal)}
+/* A section's label, heading and description use the same centre axis. */
+.mm-designed-heading,.mm-centered-intro,.mm-section-intro>.mm-container>.mm-brand-copy{align-items:center;text-align:center}
+.mm-designed-heading>.mm-brand-text,.mm-centered-intro>.mm-brand-text,.mm-section-intro>.mm-container>.mm-brand-copy>.mm-brand-text{width:100%;margin-inline:auto;text-align:center}
+.mm-designed-heading>.mm-brand-text>*,.mm-centered-intro>.mm-brand-text>*,.mm-section-intro>.mm-container>.mm-brand-copy>.mm-brand-text>*{margin-inline:auto}
+.mm-brand-section :is(.mm-designed-heading,.mm-centered-intro)>.mm-button{align-self:center}
+/* Scoped enterprise pricing replaces the captured placeholder amount. */
+body.responsive .mm-scoped-enterprise{box-sizing:border-box;gap:32px!important;padding:32px!important;margin-top:28px!important}
+body.responsive .mm-scoped-enterprise :is(.mm-enterprise-copy,.mm-enterprise-features){display:flex;flex-direction:column;align-items:flex-start;gap:20px;min-width:0}
+body.responsive .mm-scoped-enterprise [data-mm-type]{width:auto!important;max-width:100%;margin:0!important;text-align:left}
+body.responsive .mm-scoped-enterprise [data-mm-type="price"]{--mm-type-size:clamp(32px,2.5vw,52px);--mm-type-line:1.15;--mm-type-weight:600;margin-top:4px!important}
+body.responsive .mm-scoped-enterprise .mm-included-list{display:grid;gap:14px;padding:0;margin:0;list-style:none;color:var(--mm-muted);font:400 16px/1.625 var(--mm-font-family)}
+body.responsive .mm-scoped-enterprise .mm-included-list li{display:flex;gap:12px;margin:0;padding:0;font:inherit;color:inherit}
+body.responsive .mm-scoped-enterprise .mm-included-list li:before{content:'✓';color:var(--mm-teal);flex:none}
+body.responsive .mm-scoped-enterprise .mm-button{margin-top:4px;width:100%;max-width:100%}
+.mm-enterprise-offer{align-items:stretch}
+.mm-enterprise-offer .mm-scoped-enterprise{margin-top:0!important;height:auto}
+.mm-enterprise-offer>.mm-brand-media{height:100%;min-height:0;aspect-ratio:1}
+/* Editorial index layouts follow the original centred hero and horizontal stories. */
+body.responsive .mm-publication-page .mm-publication-hero{padding-block:72px 64px}
+body.responsive .mm-publication-page .mm-publication-heading{width:100%;max-width:1100px;gap:24px;align-items:center;text-align:center}
+.mm-publication-heading>.mm-brand-copy{align-items:center;text-align:center;width:100%}
+body.responsive .mm-publication-heading [data-mm-type="page-title"]{width:100%;max-width:none}
+body.responsive .mm-publication-heading [data-mm-type="body"]{max-width:68ch;margin-inline:auto;text-align:center}
+body.responsive .mm-publication-heading [data-mm-type="eyebrow"]{align-self:center;width:auto;padding:7px 18px;border:1px solid #b7e8e1;border-radius:999px;background:#f1fbf9;text-transform:none;--mm-type-weight:500;letter-spacing:normal}
+body.responsive .mm-publication-heading>.mm-button,.mm-publication-heading .mm-button{align-self:center}
+body.responsive .mm-publication-page .mm-publication-feed{padding-top:0}
+body.responsive .mm-publication-page .mm-static-gallery{display:grid;grid-template-columns:1fr;gap:28px}
+body.responsive .mm-publication-page .mm-gallery-card{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--mm-line);border-radius:18px;text-align:left}
+.mm-publication-page .mm-gallery-card>a{display:block;min-width:0;min-height:280px}
+.mm-publication-page .mm-gallery-card>a>img{width:100%;height:100%;aspect-ratio:1.55;object-fit:cover}
+.mm-publication-page .mm-gallery-caption{padding:32px;justify-content:center;gap:18px;min-width:0}
+body.responsive .mm-publication-page .mm-gallery-caption h2{font-size:var(--mm-font-card-title)!important;line-height:1.3!important}
+.mm-publication-page .mm-gallery-author{display:flex;align-items:center;gap:10px;order:-1}
+.mm-publication-page .mm-gallery-author img{width:28px;height:28px;aspect-ratio:1;object-fit:contain}
+body.responsive .mm-publication-page .mm-press-layout{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.mm-publication-page .mm-press-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;min-width:0}
+body.responsive .mm-publication-page .mm-press-cards .mm-brand-card{border-color:var(--mm-teal);height:auto}
+body.responsive .mm-publication-page .mm-press-cards .mm-brand-card>.mm-brand-copy{display:grid;grid-template-columns:44px minmax(0,1fr);gap:6px 14px;padding:22px;height:auto;align-content:center}
+.mm-press-cards .mm-source-label{grid-row:1/3;width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:#edf8f6}
+body.responsive .mm-publication-page .mm-press-cards [data-mm-type="card-title"]{--mm-type-size:18px;--mm-type-line:1.3;margin:0}
+.mm-publication-page .mm-press-cards [data-mm-type="body"]{--mm-type-size:14px;--mm-type-line:1.5;margin:0}
+.mm-publication-page .mm-press-intro{text-align:left;align-items:flex-start}
+body.responsive .mm-publication-page .mm-social-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px;max-width:100%;margin-inline:auto}
+body.responsive .mm-publication-page .mm-social-card{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;padding:26px 16px;border:1px solid #e8ecf2;border-radius:18px;background:var(--mm-band);text-align:center;min-width:0}
+.mm-publication-page .mm-social-card .mm-brand-copy{align-items:center;gap:12px}
+body.responsive .mm-publication-page .mm-social-card a{color:var(--mm-ink);text-decoration:none;font-weight:500;text-transform:none;letter-spacing:normal}
+body.responsive .mm-publication-page .mm-social-card [data-mm-type]{--mm-type-size:16px;--mm-type-weight:500;--mm-type-spacing:normal;text-transform:none;text-align:center}
+body.responsive .mm-publication-page .mm-social-card svg{width:28px!important;height:28px!important}
+.mm-publication-page .mm-social-card .mm-section-icon{background:transparent}
+body.responsive .mm-publication-page .mm-publication-newsletter>.mm-container>.mm-brand-copy{gap:24px;max-width:780px;align-items:center;text-align:center}
+.mm-publication-newsletter .mm-newsletter-title-row{display:flex;flex-direction:row;flex-wrap:wrap;justify-content:center;gap:.25em;width:100%}
+.mm-publication-newsletter .mm-newsletter-title-row>.mm-brand-text{width:auto!important}
+.mm-publication-newsletter .mm-branded-enquiry{width:100%;max-width:620px;margin-top:8px;text-align:left}
+.mm-publication-newsletter .mm-branded-enquiry button.mm-button-primary{background:var(--mm-ink)!important;color:white!important;border-color:var(--mm-ink)!important}
+@media(max-width:1000px){body.responsive .mm-publication-page .mm-press-layout{grid-template-columns:1fr;gap:32px}.mm-publication-page .mm-press-cards{max-width:100%}}
+@media(max-width:640px){body.responsive .mm-scoped-enterprise{padding:24px!important;gap:24px!important}.mm-enterprise-offer>.mm-brand-media{height:auto;aspect-ratio:1.2}body.responsive .mm-publication-page .mm-publication-hero{padding-block:40px 40px}body.responsive .mm-publication-page .mm-gallery-card{grid-template-columns:1fr}.mm-publication-page .mm-gallery-card>a{min-height:0}.mm-publication-page .mm-gallery-card>a>img{aspect-ratio:1.6}.mm-publication-page .mm-gallery-caption{padding:24px}body.responsive .mm-publication-page .mm-social-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.mm-publication-page .mm-press-cards{grid-template-columns:1fr}body.responsive .mm-publication-page .mm-press-cards .mm-brand-card>.mm-brand-copy{padding:20px}.mm-publication-page .mm-publication-newsletter .mm-branded-enquiry{max-width:100%}}
+body.responsive .mm-brand-page .mm-publication-heading .mm-button{align-self:center}
+body.responsive .mm-publication-page .mm-gallery-card>a{position:relative;overflow:hidden}
+body.responsive .mm-publication-page .mm-gallery-card>a>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;aspect-ratio:auto}
+body.responsive .mm-scoped-enterprise [data-mm-type="price"],body.responsive .mm-scoped-enterprise [data-mm-type="price"] p{color:var(--mm-ink)!important}
+.mm-home .mm-section-heading.mm-center>*{width:100%;margin-inline:auto;text-align:center}
+.mm-home .mm-section-heading>.mm-eyebrow,.mm-home .mm-copy>.mm-eyebrow{color:var(--mm-blue)}
+body.responsive .mm-publication-page .mm-social-card .mm-source-label{font-size:28px!important;line-height:1!important}
+@media(max-width:640px){body.responsive .mm-publication-page .mm-gallery-card>a{aspect-ratio:1.6}}
+body.responsive .mm-brand-page .mm-price-amount [data-mm-type]{color:var(--mm-ink)!important}
+body.responsive [data-page-slug="pricing"] .mm-brand-copy:has(>[role="tablist"]){gap:0}
+body.responsive [data-page-slug="pricing"] [role="tablist"]{margin:0}
+body.responsive .mm-scoped-enterprise{justify-content:flex-start}
+body.responsive .mm-brand-page .mm-price-amount [data-mm-type] :is(p,span){color:var(--mm-ink)!important}
