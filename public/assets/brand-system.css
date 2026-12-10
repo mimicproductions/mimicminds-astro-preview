@@ -716,3 +716,8 @@ body.responsive .mm-home-site.mm-editorial-site .mm-article-header h1{max-width:
 body.responsive .mm-home-site.mm-editorial-site .mm-article-layout{grid-template-columns:240px minmax(0,1fr)}
 body.responsive .mm-home-site.mm-editorial-site .mm-article-content{width:100%;max-width:none;margin-inline:0}
 @media(max-width:850px){body.responsive .mm-home-site.mm-editorial-site .mm-article-layout{grid-template-columns:minmax(0,1fr)}}
+/* White cards retain dark text even when placed inside an inverse section. */
+body.responsive .mm-brand-page .mm-brand-section--dark :is(.mm-brand-card,.mm-designed-card,.mm-price-card) .mm-brand-text:not([data-mm-type="body"]):not([data-mm-type="eyebrow"]):not([data-mm-type="caption"]):not([data-mm-type="step"]),
+body.responsive .mm-brand-page .mm-brand-section--dark :is(.mm-brand-card,.mm-designed-card,.mm-price-card) .mm-brand-text:not([data-mm-type="body"]):not([data-mm-type="eyebrow"]):not([data-mm-type="caption"]):not([data-mm-type="step"]) :is(h2,h3,h4,h5,h6,p,span){color:var(--mm-ink)!important}
+body.responsive .mm-brand-page .mm-brand-section--dark :is(.mm-brand-card,.mm-designed-card,.mm-price-card) [data-mm-type="body"]{--mm-prose-color:var(--mm-muted);color:var(--mm-muted)!important}
+body.responsive .mm-brand-page .mm-brand-section--dark :is(.mm-brand-card,.mm-designed-card,.mm-price-card) [data-mm-type="body"] :is(p,span,li){color:var(--mm-muted)!important}
