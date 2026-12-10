@@ -536,3 +536,34 @@ body.responsive [data-page-slug="pricing"] .mm-brand-copy:has(>[role="tablist"])
 body.responsive [data-page-slug="pricing"] [role="tablist"]{margin:0}
 body.responsive .mm-scoped-enterprise{justify-content:flex-start}
 body.responsive .mm-brand-page .mm-price-amount [data-mm-type] :is(p,span){color:var(--mm-ink)!important}
+/* Text-only introductions use one spacing rhythm across marketing pages. */
+.mm-brand-section .mm-container>.mm-brand-copy:not(:has(.mm-brand-grid,.mm-designed-grid,.mm-static-gallery,[role="tablist"],form,.mm-brand-split,.mm-brand-comparison)){gap:24px}
+/* The original About contact introduction spans the page, above a contained form. */
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-about-contact-content{display:flex!important;flex-direction:column!important;align-items:center!important;gap:32px!important}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-about-contact-intro{width:100%!important;max-width:820px!important;align-items:center!important;text-align:center!important;gap:20px!important}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-about-contact-intro>[data-mm-type]{width:100%!important;text-align:center!important}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-about-contact-content>.mm-branded-enquiry{width:100%!important;max-width:760px!important;align-self:center!important}
+@media(max-width:640px){body.responsive .mm-reference-mobile-center{align-items:center;text-align:center;width:100%}body.responsive .mm-reference-mobile-center>.mm-brand-text{width:100%;max-width:100%;text-align:center;margin-inline:auto}body.responsive .mm-reference-mobile-center>.mm-brand-text>*{margin-inline:auto;text-align:center!important}body.responsive .mm-reference-mobile-center>.mm-button{align-self:center}body.responsive .mm-reference-mobile-center>.mm-brand-actions{justify-content:center;width:100%}.mm-brand-section .mm-container>.mm-brand-copy:not(:has(.mm-brand-grid,.mm-designed-grid,.mm-static-gallery,[role="tablist"],form,.mm-brand-split,.mm-brand-comparison)){gap:20px}}
+.mm-reference-center{align-items:center;text-align:center;width:100%}
+.mm-reference-center>.mm-brand-text{width:100%;max-width:100%;text-align:center;margin-inline:auto}
+.mm-reference-center>.mm-brand-text>*{margin-inline:auto;text-align:center!important}
+.mm-reference-center>.mm-button{align-self:center}
+.mm-reference-center>.mm-brand-actions{justify-content:center;width:100%}
+/* Centre the rendered text, including short labels constrained by captured paragraph widths. */
+body.responsive .mm-designed-heading [data-mm-type]>:is(p,h1,h2,h3,h4,h5,h6){width:100%;max-width:100%;margin-inline:auto!important;text-align:center!important}
+body.responsive .mm-designed-heading>[data-mm-type="body"]{max-width:72ch;margin-inline:auto!important}
+body.responsive .mm-mimicverse-hero .mm-brand-copy{align-items:center;text-align:center}
+body.responsive .mm-brand-page .mm-mimicverse-hero .mm-button{align-self:center}
+.mm-mimicverse-hero [hidden]{display:none!important}
+body.responsive .mm-brand-page .mm-brand-visit{display:inline-flex;align-items:center;justify-content:center;gap:16px;white-space:nowrap;text-decoration:none}
+.mm-legal-content{display:flex;flex-direction:column;align-items:flex-start;gap:32px;max-width:960px}
+body.responsive .mm-legal-page .mm-legal-section{padding-block:64px 80px;min-height:55vh}
+body.responsive .mm-legal-content [data-mm-type]{width:100%;text-align:left;position:static;height:auto}
+body.responsive .mm-legal-content h1{max-width:none;white-space:normal}
+body.responsive .mm-legal-content [data-mm-type="body"] p{margin:0 0 16px;line-height:1.625!important}
+@media(max-width:640px){body.responsive .mm-legal-page .mm-legal-section{padding-block:40px 56px}.mm-legal-content{gap:24px}}
+.mm-legal-document{width:100%;max-width:74ch;color:var(--mm-muted);font:400 16px/1.7 var(--mm-font-family);overflow-wrap:anywhere}
+body.responsive .mm-legal-document :is(p,li){font:400 16px/1.7 var(--mm-font-family)!important;color:var(--mm-muted)}
+body.responsive .mm-legal-document h2{font:600 24px/1.3 var(--mm-font-family)!important;color:var(--mm-ink);margin:32px 0 16px!important}
+.mm-legal-document p{margin:0 0 16px}.mm-legal-document ul{padding-left:24px;margin:0 0 20px}.mm-legal-document li{margin-bottom:10px}.mm-legal-document a{color:#007f78;text-underline-offset:3px}
+body[data-page-slug="imprint"] .TvbeET,body[data-page-slug="privacy-policy"] .TvbeET{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important}
