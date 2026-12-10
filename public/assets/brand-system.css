@@ -721,3 +721,10 @@ body.responsive .mm-brand-page .mm-brand-section--dark :is(.mm-brand-card,.mm-de
 body.responsive .mm-brand-page .mm-brand-section--dark :is(.mm-brand-card,.mm-designed-card,.mm-price-card) .mm-brand-text:not([data-mm-type="body"]):not([data-mm-type="eyebrow"]):not([data-mm-type="caption"]):not([data-mm-type="step"]) :is(h2,h3,h4,h5,h6,p,span){color:var(--mm-ink)!important}
 body.responsive .mm-brand-page .mm-brand-section--dark :is(.mm-brand-card,.mm-designed-card,.mm-price-card) [data-mm-type="body"]{--mm-prose-color:var(--mm-muted);color:var(--mm-muted)!important}
 body.responsive .mm-brand-page .mm-brand-section--dark :is(.mm-brand-card,.mm-designed-card,.mm-price-card) [data-mm-type="body"] :is(p,span,li){color:var(--mm-muted)!important}
+/* Career location amenities read as compact icon-and-text rows. */
+#comp-mppi257s .mm-brand-copy>.mm-brand-copy:has(>.mm-source-label){display:grid;grid-template-columns:32px minmax(0,1fr);align-items:center;gap:12px;text-align:left}
+#comp-mppi257s .mm-brand-copy>.mm-brand-copy:has(>.mm-brand-copy>.mm-source-label){gap:14px;margin-top:4px}
+#comp-mppi257s .mm-source-label{display:grid;place-items:center;width:32px;height:32px;padding:0;border-radius:50%;font-size:14px;line-height:1;box-sizing:border-box}
+#comp-mppi257s .mm-brand-copy:has(>.mm-source-label)>[data-mm-type="body"]{--mm-type-size:15px;--mm-type-line:1.5;--mm-type-weight:400;color:#021228!important}
+#comp-mppi257s .mm-brand-split{align-items:center}
+@media(max-width:640px){#comp-mppi257s .mm-brand-copy:has(>.mm-source-label)>[data-mm-type="body"]{--mm-type-size:14px}#comp-mppi257s .mm-brand-copy>.mm-brand-copy:has(>.mm-source-label){gap:10px}}
