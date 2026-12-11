@@ -1,6 +1,6 @@
 {
-  "pages": 203,
-  "passed": 203,
+  "pages": 205,
+  "passed": 205,
   "failed": [],
   "checks": [
     "route",
@@ -10,7 +10,7 @@
     "structured data",
     "social metadata",
     "original headings",
-    "preview noindex",
+    "environment-specific robots",
     "executable scripts"
   ]
 }
