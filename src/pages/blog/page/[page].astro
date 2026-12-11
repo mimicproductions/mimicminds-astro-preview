@@ -2,6 +2,7 @@
 import cards from '../../../data/blog-cards.json';
 import {editorialVersion} from '../../../utils/editorial-version';
 import routes from '../../../data/routes.json';
+import {loadLiveTypography} from '../../../utils/live-typography';
 import {readFileSync} from 'node:fs';
 import BlogListing from '../../../components/BlogListing.astro';
 export const getStaticPaths = () => Array.from({length: 8}, (_, i) => ({params: {page: String(i + 2)}}));
@@ -9,8 +10,9 @@ const current = Number(Astro.params.page);
 const total = Math.ceil(cards.length / 12);
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL.slice(0, -1) : import.meta.env.BASE_URL;
 const blogRoute = routes.find(route => route.slug === 'blog');
+const liveTypography=loadLiveTypography(blogRoute.file);
 const source = JSON.parse(readFileSync('src/data/pages/' + blogRoute.file, 'utf8'));
 const head = source.head.replace(/<link\b[^>]*href="[^"]*\/assets\/style-[^"]*"[^>]*>/g, '').replaceAll('@@BASE@@', base).replaceAll('https://www.mimicminds.com/blog', 'https://www.mimicminds.com/blog/page/' + current);
 
 ---
-<!doctype html><html lang="en"><head><Fragment set:html={head}/><link rel="stylesheet" href={`${base}/assets/polish.css?v=${editorialVersion}`}/><link rel="stylesheet" href={`${base}/assets/typography.css?v=${editorialVersion}`}/><link rel="stylesheet" href={`${base}/assets/editorial.css?v=${editorialVersion}`}/><link rel="stylesheet" href={`${base}/assets/content-typography.css?v=${editorialVersion}`} /><link rel="stylesheet" href={`${base}/assets/brand-system.css?v=${editorialVersion}`} /><link rel="preload" href={`${base}/assets/fonts/plex-latin.woff2`} as="font" type="font/woff2" crossorigin /></head><body class="responsive"><BlogListing pagination={current}/><script is:inline src={`${base}/assets/preview.js?v=${editorialVersion}`}></script><script>import '../../../scripts/enquiry-form';</script></body></html>
+<!doctype html><html lang="en"><head><Fragment set:html={head}/><link rel="stylesheet" href={`${base}/assets/polish.css?v=${editorialVersion}`}/><link rel="stylesheet" href={`${base}/assets/typography.css?v=${editorialVersion}`}/><link rel="stylesheet" href={`${base}/assets/editorial.css?v=${editorialVersion}`}/><link rel="stylesheet" href={`${base}/assets/content-typography.css?v=${editorialVersion}`} /><link rel="stylesheet" href={`${base}/assets/brand-system.css?v=${editorialVersion}`} /><link rel="preload" href={`${base}/assets/fonts/plex-latin.woff2`} as="font" type="font/woff2" crossorigin /></head><body class="responsive"><BlogListing pagination={current}/><script is:inline id="mm-live-typography" type="application/json" set:html={liveTypography}></script><script is:inline src={`${base}/assets/preview.js?v=${editorialVersion}`}></script><script>import '../../../scripts/enquiry-form';</script></body></html>

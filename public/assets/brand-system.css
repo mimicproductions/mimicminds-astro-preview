@@ -897,3 +897,10 @@ body.responsive .mm-sticky-header .mm-header-pill{position:relative;background:r
 body.responsive .mm-sticky-header .mm-header-pill::before{content:"";position:absolute;inset:-2px;padding:2px;border-radius:inherit;background:linear-gradient(135deg,#13c2a3,#4f6aff,#7b5cff);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;pointer-events:none}
 body.responsive .mm-header-wrap :is(.mm-desktop-nav>a:not(.mm-header-cta),.mm-nav-dropdown>summary,.mm-nav-dropdown>summary>a){font-size:18px!important}
 body.responsive .mm-header-wrap .mm-desktop-nav>a.mm-header-cta{--mm-font-family:"IBM Plex Sans",Arial,sans-serif;font-weight:700!important}
+
+@font-face{font-family:"Mimic Inter Text";src:url("./fonts/inter-text.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Mimic Madefor";src:url("./fonts/madefor-text.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+
+/* Keep the live mobile text scale in a single card column. */
+@media(max-width:750px){body.responsive .mm-home :is(.mm-capability-grid,.mm-solutions-grid){grid-template-columns:1fr!important}}
+body.responsive .mm-home .mm-solution-number{min-width:2ch!important;width:auto!important}
