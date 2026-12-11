@@ -46,3 +46,5 @@ body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPa
 body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope [class*="typography-11-runningText"]{font-size:var(--mm-font-body)!important;line-height:var(--mm-body-line)!important;letter-spacing:normal!important}
 body.responsive .mm-editorial-site .mm-shared-faq .mm-faq-question{font-size:var(--mm-font-card-title)!important;font-weight:500!important;line-height:1.45!important}
 body.responsive .mm-editorial-site .mm-shared-faq .mm-faq-answer :is(p,li){font-size:var(--mm-font-body)!important;line-height:1.7!important}
+
+.mm-article-categories{display:flex;flex-wrap:wrap;gap:8px;margin-block:12px}.mm-article-categories a{font-size:14px;color:#021228;text-decoration:underline;text-underline-offset:3px}

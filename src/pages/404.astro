@@ -1,0 +1,6 @@
+---
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+const base=import.meta.env.BASE_URL.replace(/\/$/,'');
+---
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="robots" content="noindex, follow"/><title>Page Not Found | Mimic Minds</title><link rel="stylesheet" href={`${base}/assets/editorial.css`}/><link rel="stylesheet" href={`${base}/assets/brand-system.css`}/></head><body class="responsive"><SiteHeader/><main class="mm-editorial-container" style="padding-block:100px"><p>404</p><h1>Page not found</h1><p>The address may have changed. Find what you need below.</p><nav aria-label="Find a page"><p><a href={`${base}/`}>Home</a></p><p><a href={`${base}/mimic-ai-studio`}>Mimic AI Studio</a></p><p><a href={`${base}/blog`}>Journal</a></p><p><a href={`${base}/contact-us`}>Contact us</a></p></nav></main><SiteFooter/><script is:inline src={`${base}/assets/preview.js`}></script></body></html>

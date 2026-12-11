@@ -1,0 +1,285 @@
+{
+  "": [],
+  "about": [],
+  "avatar-services/ai-avatar-api": [
+    "follow, index, max-image-preview:large"
+  ],
+  "avatar-services/white-label-ai-avatars": [
+    "follow, index, max-image-preview:large"
+  ],
+  "blog": [],
+  "blog/categories/ai": [
+    "index"
+  ],
+  "blog/categories/ai-agents": [
+    "index"
+  ],
+  "blog/categories/ai-assistants": [
+    "index"
+  ],
+  "blog/categories/ai-avatars": [
+    "index"
+  ],
+  "blog/categories/ai-npc": [
+    "index"
+  ],
+  "blog/categories/announcements": [
+    "index"
+  ],
+  "blog/categories/conversational-ai": [
+    "index"
+  ],
+  "blog/categories/digital-humans": [
+    "index"
+  ],
+  "blog/categories/project": [
+    "index"
+  ],
+  "blog/categories/virtual-assistant": [
+    "index"
+  ],
+  "career": [],
+  "contact-us": [],
+  "enterprise": [],
+  "faqs": [],
+  "imprint": [],
+  "industries": [],
+  "industries/ai-avatar-for-business": [],
+  "industries/ai-avatar-for-cartoon": [],
+  "industries/ai-avatar-for-creatures": [],
+  "industries/ai-avatar-for-education": [],
+  "industries/ai-avatar-for-fashion": [],
+  "industries/ai-avatar-for-gaming": [],
+  "industries/ai-avatar-for-healthcare": [],
+  "industries/ai-avatar-for-influencer": [],
+  "industries/ai-avatar-for-mobility": [],
+  "industries/ai-avatar-for-retail": [],
+  "industries/ai-avatar-for-robotic": [],
+  "industries/ai-avatar-for-sports": [],
+  "industries/ai-avatar-for-wellness": [],
+  "mimic-ai-studio": [],
+  "mimicverse": [],
+  "newsroom": [],
+  "personas": [
+    "max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ],
+  "post/3d-ai-avatar-vs-2d-talking-avatars": [],
+  "post/3d-avatars-in-the-metaverse": [],
+  "post/agentic-ai-vs-generative-ai-key-differences-explained": [],
+  "post/ai-agents-vs-ai-avatars": [],
+  "post/ai-anchor-for-news-and-media": [],
+  "post/ai-avatar-api-integration-guide": [],
+  "post/ai-avatar-fitness-trainer-for-home-workouts": [],
+  "post/ai-avatar-for-real-estate": [],
+  "post/ai-avatar-for-saas-onboarding": [],
+  "post/ai-avatar-for-sports-commentary": [],
+  "post/ai-avatar-keynote-speakers": [],
+  "post/ai-avatar-vs-deepfake": [],
+  "post/ai-avatars-for-automotive": [],
+  "post/ai-avatars-for-corporate-onboarding": [],
+  "post/ai-avatars-for-education": [],
+  "post/ai-avatars-in-customer-support": [],
+  "post/ai-avatars-in-museums-cultural-heritage": [],
+  "post/ai-avatars-replace-customer-support-teams": [],
+  "post/ai-avatars-vs-traditional-chatbots": [],
+  "post/ai-clone": [],
+  "post/ai-coach-vs-tutor-vs-mentor": [],
+  "post/ai-concierge-avatars": [],
+  "post/ai-dubbing-vs-ai-video-translation": [],
+  "post/ai-emotional-intelligence": [],
+  "post/ai-employees-in-workforce": [],
+  "post/ai-for-financial-services": [],
+  "post/ai-for-small-businesses": [],
+  "post/ai-healthcare-virtual-assistants": [],
+  "post/ai-holographic-avatars-for-trade-shows-exhibitions": [],
+  "post/ai-host-avatar-for-events": [],
+  "post/ai-in-fashion-shaping-fashion-industry": [],
+  "post/ai-in-hr": [],
+  "post/ai-in-sports-is-transforming-the-games": [],
+  "post/ai-in-the-entertainment-industry": [],
+  "post/ai-in-the-hospitality-industry": [],
+  "post/ai-influencers-vs-human-influencers": [],
+  "post/ai-interview-practice": [
+    "follow, index, max-image-preview:large"
+  ],
+  "post/ai-interviewer-avatar-for-candidate-screening": [],
+  "post/ai-lead-qualification-questions": [
+    "follow, index, max-image-preview:large"
+  ],
+  "post/ai-lip-sync-for-avatars": [],
+  "post/ai-npcs-in-gaming": [],
+  "post/ai-npcs-vs-scripted-npcs": [],
+  "post/ai-powered-virtual-agents-vs-human-agents-which-delivers-better-cx": [],
+  "post/ai-receptionist-explained": [],
+  "post/ai-sales-avatar": [],
+  "post/ai-sales-roleplay-scenarios": [
+    "follow, index, max-image-preview:large"
+  ],
+  "post/ai-spokesperson-vs-human-spokesperson-cost-scale-and-use-cases": [],
+  "post/ai-wellness-coach-benefits-limits": [],
+  "post/best-ai-avatar-services-for-multilingual-marketing-campaigns": [],
+  "post/build-ai-knowledge-base-customer-facing-avatars": [],
+  "post/can-an-ai-avatar-brand-spokesperson": [],
+  "post/coca-cola-sundblom-santa": [],
+  "post/conversational-ai-agent-how-it-works-and-why-businesses-need-it": [],
+  "post/conversational-ai-avatar": [],
+  "post/conversational-ai-in-banking-and-finance": [],
+  "post/conversational-ai-voice-assistants": [],
+  "post/conversational-ai-vs-chatbot": [],
+  "post/customer-service-automation": [],
+  "post/d2cin-advancing-inclusive-education-through-conversational-ai": [],
+  "post/difference-between-an-ai-avatar-and-a-virtual-assistant": [],
+  "post/digital-kiosk-vs-ai-kiosk": [],
+  "post/digital-resurrection": [],
+  "post/embeddable-avatar-widget-for-websites": [],
+  "post/embodied-ai-vs-conversational-ai": [],
+  "post/eu-ai-act-ai-avatars": [],
+  "post/how-ai-is-making-autonomous-vehicles-safer": [],
+  "post/how-ai-powered-digital-humans-improve-customer-engagement-in-2025": [],
+  "post/how-much-does-an-ai-avatar-cost": [],
+  "post/how-multilingual-ai-avatars-are-breaking-language-barriers": [],
+  "post/how-to-choose-conversational-ai-platform": [
+    "follow, index, max-image-preview:large"
+  ],
+  "post/how-to-create-an-ai-avatar": [],
+  "post/how-to-launch-ai-avatar-pilot": [
+    "follow, index"
+  ],
+  "post/how-to-use-mimic-studio": [],
+  "post/interactive-ai-avatar-kiosks-transforming-trade-show-expo-engagement": [],
+  "post/itea-mosim-motion-capture-3d-avatar-modeling": [],
+  "post/kai-ai-event-host-bold-community-experience": [],
+  "post/kiki-the-virtual-human-sign-language-interpreter": [],
+  "post/mimic-ai-studio-personas": [],
+  "post/mimic-minds-3d-ai-avatars-ifa-kick-off-2026": [],
+  "post/mimic-minds-at-hannover-messe": [],
+  "post/mimic-minds-joins-the-mediatech-hub-accelerator-in-potsdam": [],
+  "post/mimic-studio-use-cases-ai-avatars": [],
+  "post/multilingual-ai-avatars": [],
+  "post/no-code-ai-agent-builder": [],
+  "post/noonoori-x-siemens-real-time-motion-capture": [],
+  "post/real-time-ai-avatar-vs-pre-recorded": [],
+  "post/real-time-conversational-avatar-what-makes-them-feel-human": [],
+  "post/shopping-with-ai-avatar-the-future-of-shopping-is-here": [],
+  "post/text-to-video-ai-avatar-generator": [],
+  "post/the-future-of-digital-interaction-conversational-ai-avatars": [],
+  "post/the-rise-of-ai-avatars": [],
+  "post/top-5-industries-using-conversational-ai-avatars": [],
+  "post/training-simulations-with-ai-avatars": [],
+  "post/uncanny-valley-explained": [],
+  "post/virtual-agent-vs-chatbot-vs-ai-avatar": [],
+  "post/virtual-assistants-explained": [],
+  "post/virtual-brand-ambassadors": [],
+  "post/virtual-reality-avatars": [],
+  "post/visual-ai-agents-explained": [],
+  "post/ways-to-use-ai-avatars-for-personal-branding": [],
+  "post/what-are-embodied-ai-agents": [],
+  "post/what-are-virtual-customer-service-agents": [],
+  "post/what-happens-when-an-ai-avatar-doesn-t-know-the-answer": [],
+  "post/what-is-agentic-ai-and-how-will-it-change-work": [],
+  "post/what-is-agentic-commerce-how-ai-shopping-assistants-move-from-recommendation-to-purchase": [],
+  "post/what-is-an-ai-agent": [],
+  "post/why-ai-avatars-are-the-future-of-influencer-marketing": [],
+  "pricing": [],
+  "privacy-policy": [],
+  "projects": [],
+  "services": [],
+  "services/ai-avatar-creator": [],
+  "services/ai-avatar-kiosk": [],
+  "services/ai-avatar-widget-for-websites": [],
+  "services/ai-concierge-avatar": [],
+  "services/ai-explainer-video-maker": [],
+  "services/ai-influencer-generator": [],
+  "services/ai-marketing-video-maker": [],
+  "services/ai-spokesperson": [],
+  "services/ai-training-video-generator": [],
+  "services/ai-video-generator": [],
+  "services/ai-video-presentation-maker": [],
+  "services/conversational-ai-avatars": [],
+  "services/digital-human-creator": [],
+  "services/personal-ai-avatar": [],
+  "services/podcast-clip-maker": [],
+  "services/talking-avatar-creator": [],
+  "services/text-to-video": [],
+  "solutions/ai-automotive-showroom-avatar": [
+    "follow, index, max-image-preview:large"
+  ],
+  "solutions/ai-avatar-for-real-estate": [
+    "follow, index, max-image-preview:large"
+  ],
+  "solutions/ai-customer-onboarding-avatar": [
+    "follow, index, max-image-preview:large"
+  ],
+  "solutions/ai-customer-service-avatar": [
+    "follow, index, max-image-preview:large"
+  ],
+  "solutions/ai-customer-service-training-avatar": [
+    "follow, index, max-image-preview:large"
+  ],
+  "solutions/ai-employee-onboarding-avatar": [
+    "follow, index, max-image-preview:large"
+  ],
+  "solutions/ai-hotel-concierge-avatar": [
+    "follow, index, max-image-preview:large"
+  ],
+  "solutions/ai-hr-assistant": [
+    "follow, index, max-image-preview:large"
+  ],
+  "solutions/ai-insurance-support-avatar": [
+    "follow, index, max-image-preview:large"
+  ],
+  "solutions/ai-interview-practice-avatar": [
+    "follow, index, max-image-preview:large"
+  ],
+  "solutions/ai-it-helpdesk-avatar": [
+    "follow, index, max-image-preview:large"
+  ],
+  "solutions/ai-language-tutor-avatar": [
+    "follow, index, max-image-preview:large"
+  ],
+  "solutions/ai-museum-guide-avatar": [
+    "follow, index, max-image-preview:large"
+  ],
+  "solutions/ai-patient-education-avatar": [
+    "follow, index, max-image-preview:large"
+  ],
+  "solutions/ai-product-demo-avatar": [
+    "follow, index, max-image-preview:large"
+  ],
+  "solutions/ai-receptionist-avatar": [
+    "follow, index, max-image-preview:large"
+  ],
+  "solutions/ai-sales-avatar": [
+    "follow, index, max-image-preview:large"
+  ],
+  "solutions/ai-sales-roleplay": [
+    "follow, index, max-image-preview:large"
+  ],
+  "solutions/ai-trade-show-avatar": [
+    "follow, index, max-image-preview:large"
+  ],
+  "solutions/ai-university-admissions-avatar": [
+    "follow, index, max-image-preview:large"
+  ],
+  "solutions/ai-wayfinding-avatar": [
+    "follow, index, max-image-preview:large"
+  ],
+  "use-cases": [],
+  "use-cases/ai-avatar-for-fan-engagement": [],
+  "use-cases/ai-avatar-for-streaming-platforms": [],
+  "use-cases/ai-avatar-widget-for-streaming-apps": [],
+  "use-cases/ai-avatars-for-advertising": [],
+  "use-cases/ai-avatars-for-gaming": [],
+  "use-cases/ai-avatars-for-influencer-marketing": [],
+  "use-cases/ai-avatars-for-music-videos": [],
+  "use-cases/ai-avatars-for-ott-advertising": [],
+  "use-cases/ai-character-companion-for-streaming": [],
+  "use-cases/ai-photo-avatar": [],
+  "use-cases/ai-sales-avatar-for-media-buyers": [],
+  "use-cases/ai-video-generator-for-streaming-promos": [],
+  "use-cases/ai-virtual-host-for-live-streaming": [],
+  "use-cases/digital-talent-for-streaming-promotions": [],
+  "use-cases/shoppable-ai-avatar-for-streaming": [],
+  "post/ai-voice-cloning": [],
+  "use-cases/ai-avatar-streaming-platforms-concept": []
+}

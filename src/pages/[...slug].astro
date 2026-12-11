@@ -1,4 +1,5 @@
 ---
+import {renderSEOHead} from '../utils/seo';
 import routes from '../data/routes.json';
 import {loadLiveTypography} from '../utils/live-typography';
 import {editorialVersion} from '../utils/editorial-version';
@@ -21,5 +22,5 @@ const article=page.slug.startsWith('post/') ? JSON.parse(readFileSync(`src/data/
 const head = !native ? page.head : page.head.replace(/<link\b[^>]*href="[^"]*\/assets\/style-[^"]*"[^>]*>/g, '');
 ---
 <!DOCTYPE html>
-<html lang="en"><head><Fragment set:html={rewrite(head)} /><link rel="stylesheet" href={`${base}/assets/preview.css?v=${editorialVersion}`} /><link rel="stylesheet" href={`${base}/assets/polish.css?v=${editorialVersion}`} /><link rel="stylesheet" href={`${base}/assets/typography.css?v=${editorialVersion}`} /><link rel="stylesheet" href={`${base}/assets/editorial.css?v=${editorialVersion}`} /><link rel="stylesheet" href={`${base}/assets/content-typography.css?v=${editorialVersion}`} /><link rel="stylesheet" href={`${base}/assets/brand-system.css?v=${editorialVersion}`} /><link rel="preload" href={`${base}/assets/fonts/plex-latin.woff2`} as="font" type="font/woff2" crossorigin /></head>
+<html lang="en"><head><Fragment set:html={rewrite(renderSEOHead(head,page.slug))} /><link rel="stylesheet" href={`${base}/assets/preview.css?v=${editorialVersion}`} /><link rel="stylesheet" href={`${base}/assets/polish.css?v=${editorialVersion}`} /><link rel="stylesheet" href={`${base}/assets/typography.css?v=${editorialVersion}`} /><link rel="stylesheet" href={`${base}/assets/editorial.css?v=${editorialVersion}`} /><link rel="stylesheet" href={`${base}/assets/content-typography.css?v=${editorialVersion}`} /><link rel="stylesheet" href={`${base}/assets/brand-system.css?v=${editorialVersion}`} /><link rel="preload" href={`${base}/assets/fonts/plex-latin.woff2`} as="font" type="font/woff2" crossorigin /></head>
 <body class="responsive" data-mm-layout={page.brandLayout?"brand":native?"native":"legacy"} data-page-slug={page.slug}>{article ? <BlogArticle article={article}/> : page.slug==='blog'||page.slug.startsWith('blog/categories/') ? <BlogListing slug={page.slug}/> : page.slug ? <Fragment set:html={rewrite(renderFormFields(page.body))} /> : <HomePage />}<script is:inline id="mm-live-typography" type="application/json" set:html={liveTypography}></script><script is:inline src={`${base}/assets/preview.js?v=${editorialVersion}`}></script><script>import '../scripts/enquiry-form';</script></body></html>

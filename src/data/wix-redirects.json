@@ -1,0 +1,1232 @@
+[
+  {
+    "from": "/mimic-studio",
+    "to": "/mimic-ai-studio",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "0388d349-12fd-4705-9702-074af999387e",
+    "createdDate": "2026-01-20T18:31:58.647Z"
+  },
+  {
+    "from": "/ai-avatar-for-sports",
+    "to": "/industries/ai-avatar-for-sports",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "68f80342-31d5-413f-82bd-5a1a5b9b89d1",
+    "createdDate": "2026-07-20T13:08:17.698Z"
+  },
+  {
+    "from": "/blank-2",
+    "to": "/faqs",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "35df12cb-73a6-4c43-bb08-e5f307dd5722",
+    "createdDate": "2025-11-10T14:42:25.197Z"
+  },
+  {
+    "from": "/use-cases/ai-avatars-for-ott-advertising-1-1-1-2",
+    "to": "/use-cases/ai-avatars-for-advertising",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "9d4ed6a9-f073-4bdf-907f-514a095b4100",
+    "createdDate": "2026-08-10T08:25:12.050Z"
+  },
+  {
+    "from": "/ai-avatar-for-education",
+    "to": "/industries/ai-avatar-for-education",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "3ee4c1cd-f797-4336-ab85-01695dcebd6e",
+    "createdDate": "2025-09-24T03:07:34.472Z"
+  },
+  {
+    "from": "/post/what-is-an-ai-avatar",
+    "to": "/post/the-rise-of-ai-avatars",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "54cfc9e9-e56f-4321-9209-a2be0c84449d",
+    "createdDate": "2026-11-13T12:21:25.505Z"
+  },
+  {
+    "from": "/post/ai-wellness-coach-where-it-helps-without-replacing-human-care",
+    "to": "/post/ai-wellness-coach-benefits-limits",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "23431219-dd05-4ff3-8b4e-8794a09db899",
+    "createdDate": "2026-11-06T16:35:37.916Z"
+  },
+  {
+    "from": "/login",
+    "to": "https://studio.mimicminds.com/login",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "9f296016-c0bf-4723-a9a2-afbfa036d57d",
+    "createdDate": "2026-09-08T17:21:11.699Z"
+  },
+  {
+    "from": "/ai-tutor-avatar-for-education",
+    "to": "/industries/ai-avatar-for-education",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "19e31388-8843-4f5a-92de-1913927c923d",
+    "createdDate": "2026-07-20T13:08:17.238Z"
+  },
+  {
+    "from": "/ai-avatar-for-robotic",
+    "to": "/industries/ai-avatar-for-robotic",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "df9edc94-c4fe-4103-bcf2-b0225a82101b",
+    "createdDate": "2026-07-20T13:08:17.194Z"
+  },
+  {
+    "from": "/post/how-conversational-ai-avatars-are-redefining-human-machine-interaction-in-real-time-environments",
+    "to": "/post/the-future-of-digital-interaction-conversational-ai-avatars",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "9c9d1f86-31ef-4505-a570-94ea1fb2c125",
+    "createdDate": "2026-09-28T11:34:46.793Z"
+  },
+  {
+    "from": "/projects/coca-cola-sunboom-santa",
+    "to": "/post/coca-cola-sundblom-santa",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "d7a65e1c-03e9-4960-997c-00f6633dd4c3",
+    "createdDate": "2026-09-01T11:02:23.743Z"
+  },
+  {
+    "from": "/conversationalai",
+    "to": "/services/conversational-ai-avatars",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "2cb3df63-8864-4472-9fe3-a236b0678829",
+    "createdDate": "2025-09-11T12:40:50.044Z"
+  },
+  {
+    "from": "/individual-1",
+    "to": "/pricing",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "3575a41f-1559-4dfc-bb82-e95e37c30de2",
+    "createdDate": "2025-11-10T14:42:25.444Z"
+  },
+  {
+    "from": "/ai-avatar-for-gaming",
+    "to": "/industries/ai-avatar-for-gaming",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "04497456-d670-4805-8d33-b8261139f4b2",
+    "createdDate": "2026-07-20T13:08:17.602Z"
+  },
+  {
+    "from": "/post/ai-avatars-for-automotive-vehicle",
+    "to": "/post/ai-avatars-for-automotive",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "d4daced9-e739-43c1-94a7-2bf307df4476",
+    "createdDate": "2026-09-28T10:19:22.896Z"
+  },
+  {
+    "from": "/service/ai-influencer-generator",
+    "to": "/services/ai-influencer-generator",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "7284312b-93e3-4dae-af2f-a519047b825d",
+    "createdDate": "2026-08-26T16:57:45.627Z"
+  },
+  {
+    "from": "/post/ai-vs-scripted-npcs-gameplay-compared",
+    "to": "/post/ai-npcs-vs-scripted-npcs",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "8d34a71a-a517-4a0b-8457-d1f616143e2d",
+    "createdDate": "2026-09-15T09:26:19.432Z"
+  },
+  {
+    "from": "/use-cases/ai-avatars-for-ott-advertising-1-1-1-2-1",
+    "to": "/use-cases/ai-sales-avatar-for-media-buyers",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "e722b0df-29ca-4450-bef1-b4119be86504",
+    "createdDate": "2026-08-09T15:09:29.805Z"
+  },
+  {
+    "from": "/services/ai-photo-avatar",
+    "to": "/use-cases/ai-photo-avatar",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "0a9f14b7-bbe0-4a6b-93b0-915b08ca67e5",
+    "createdDate": "2026-08-24T15:58:25.566Z"
+  },
+  {
+    "from": "/post/ai-influencer-marketing",
+    "to": "/post/why-ai-avatars-are-the-future-of-influencer-marketing",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "96901718-1da0-4266-98e1-91ec788b02ff",
+    "createdDate": "2026-11-13T12:21:25.505Z"
+  },
+  {
+    "from": "/use-cases/ai-avatars-for-ott-advertising-1-1-1",
+    "to": "/use-cases/ai-avatar-widget-for-streaming-apps",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "c3e137e0-f65a-4b0e-86f4-74e707e8f5d6",
+    "createdDate": "2026-08-10T08:25:12.100Z"
+  },
+  {
+    "from": "/how-to",
+    "to": "/post/how-to-use-mimic-studio",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "f7709d67-5670-43a0-8676-72d593dfd749",
+    "createdDate": "2026-11-13T12:19:10.988Z"
+  },
+  {
+    "from": "/blog/categories/ai-avatars-1",
+    "to": "/blog/categories/ai-avatars",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "cfb5169f-edb2-43d2-99ac-d8c39bbc5dba",
+    "createdDate": "2026-08-26T16:57:45.627Z"
+  },
+  {
+    "from": "/ai-avatar-for-healthcare",
+    "to": "/industries/ai-avatar-for-healthcare",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "0f40275d-8875-4e98-afdf-32f33bcab0b3",
+    "createdDate": "2026-07-22T06:51:12.615Z"
+  },
+  {
+    "from": "/post/ai-in-healthcare-industry",
+    "to": "/post/ai-healthcare-virtual-assistants",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "a5dbe4b4-eff9-485c-a081-973d78668655",
+    "createdDate": "2026-09-28T11:34:46.793Z"
+  },
+  {
+    "from": "/services/ai-video-generator-1-1",
+    "to": "/services/ai-video-presentation-maker",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "facc09b7-c172-4b9f-8bdf-a0173c3ab8d2",
+    "createdDate": "2026-08-21T13:36:16.214Z"
+  },
+  {
+    "from": "/case-studies",
+    "to": "/projects",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "87c5e1c5-4137-4713-a671-f39b3ee2e535",
+    "createdDate": "2026-09-08T16:39:23.952Z"
+  },
+  {
+    "from": "/ai-avatar-for-fashion",
+    "to": "/industries/ai-avatar-for-fashion",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "eafa3edc-6295-4c14-8195-43e119c5f19b",
+    "createdDate": "2026-07-20T13:08:25.787Z"
+  },
+  {
+    "from": "/services/ai-avatar-for-streaming-platforms",
+    "to": "/use-cases/ai-avatar-for-streaming-platforms",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "5565a067-073a-429b-8817-d24f777bbf76",
+    "createdDate": "2026-09-01T12:10:23.639Z"
+  },
+  {
+    "from": "/industries/ai-avatar-for-shopping",
+    "to": "/industries/ai-avatar-for-retail",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "45cab058-cceb-4738-b03a-bd35a3b7e75c",
+    "createdDate": "2026-07-20T13:36:15.743Z"
+  },
+  {
+    "from": "/book-a-demo",
+    "to": "/contact-us",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "fc0143cc-cdc9-4243-88fc-2ac8b33fcc61",
+    "createdDate": "2026-02-25T07:59:12.200Z"
+  },
+  {
+    "from": "/post/ai-in-retail",
+    "to": "/post/shopping-with-ai-avatar-the-future-of-shopping-is-here",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "07e5a7f7-dc9f-47f5-afac-8e3effc49ded",
+    "createdDate": "2026-09-28T10:20:36.596Z"
+  },
+  {
+    "from": "/post/ai-digital-humans-in-the-creative-industries-by-david-bennett",
+    "to": "/blog",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "145531ca-0e68-4cad-8061-9118e484a1bb",
+    "createdDate": "2026-07-29T15:06:21.457Z"
+  },
+  {
+    "from": "/services/ai-video-generator-with-lifelike-avatars",
+    "to": "/services/ai-video-generator",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "06b258db-2a42-4a88-8005-beb88c600a21",
+    "createdDate": "2026-09-29T09:15:39.736Z"
+  },
+  {
+    "from": "/post/ai-virtual-assistants",
+    "to": "/post/virtual-assistants-explained",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "a360037b-60b1-499b-868d-9b83c598aedf",
+    "createdDate": "2026-11-03T15:12:25.105Z"
+  },
+  {
+    "from": "/individual",
+    "to": "/services/personal-ai-avatar",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "5b6fef52-c00c-425f-b8fd-ecd5df3ca177",
+    "createdDate": "2026-08-26T16:57:45.627Z"
+  },
+  {
+    "from": "/ai-avatar-for-shopping",
+    "to": "/industries/ai-avatar-for-retail",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "980c48cb-f4b4-4fa7-a567-027584b942e8",
+    "createdDate": "2026-07-20T13:08:17.181Z"
+  },
+  {
+    "from": "/blank",
+    "to": "/mimic-ai-studio",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "19da3da3-05db-4f32-881c-409801ec19be",
+    "createdDate": "2026-09-01T12:37:05.250Z"
+  },
+  {
+    "from": "/use-cases/ai-avatars-for-ott-advertising-1",
+    "to": "/use-cases/ai-video-generator-for-streaming-promos",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "4146db0c-5a2c-4b9f-99ca-870517988272",
+    "createdDate": "2026-08-10T08:25:12.083Z"
+  },
+  {
+    "from": "/service/ai-training-video-generator",
+    "to": "/services/ai-training-video-generator",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "ccd441da-18ba-4126-b3c2-13be59bb3510",
+    "createdDate": "2026-09-01T11:02:23.743Z"
+  },
+  {
+    "from": "/customer-services",
+    "to": "/solutions/ai-customer-service-avatar",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "6588d164-d234-432f-b522-b1b4500ba6a0",
+    "createdDate": "2026-11-13T12:19:10.988Z"
+  },
+  {
+    "from": "/service/ai-photo-avatar",
+    "to": "/use-cases/ai-photo-avatar",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "2252f404-5576-4362-8879-8346b273ce33",
+    "createdDate": "2026-09-08T16:39:23.952Z"
+  },
+  {
+    "from": "/services/ai-avatars-for-media-and-entertainment",
+    "to": "/services/conversational-ai-avatars",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "9dfbbed9-6e64-4c9a-80a7-305d79e8eb44",
+    "createdDate": "2026-07-16T13:23:55.602Z"
+  },
+  {
+    "from": "/services/talking-avatar-creator-1",
+    "to": "/services/talking-avatar-creator",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "00625610-e725-48e1-8d0f-3b9d418abc2c",
+    "createdDate": "2026-09-08T16:39:23.952Z"
+  },
+  {
+    "from": "/business",
+    "to": "/industries/ai-avatar-for-business",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "c6b8c642-eddb-415e-91d5-6c8af519d8b5",
+    "createdDate": "2026-08-26T16:57:45.627Z"
+  },
+  {
+    "from": "/service/digital-human-creator",
+    "to": "/services/digital-human-creator",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "cc9bb349-61dd-47d5-b4f9-8b1c0d5de371",
+    "createdDate": "2026-08-24T15:58:25.566Z"
+  },
+  {
+    "from": "/post/ai-avatars-for-customer-engagement",
+    "to": "/post/how-ai-powered-digital-humans-improve-customer-engagement-in-2025",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "f462fbe5-e56f-4392-85a1-21263c50bf51",
+    "createdDate": "2026-11-13T12:21:25.505Z"
+  },
+  {
+    "from": "/services/ai-video-generator-1",
+    "to": "/services/ai-avatar-creator",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "36a48527-639a-464c-bad2-deaad0222ebf",
+    "createdDate": "2026-08-17T04:39:17.389Z"
+  },
+  {
+    "from": "/post/ai-in-the-metaverse",
+    "to": "/post/3d-avatars-in-the-metaverse",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "ebe6b067-4f10-4adc-8a0e-0c4dd3404ff1",
+    "createdDate": "2026-09-28T10:20:36.596Z"
+  },
+  {
+    "from": "/services/ai-spokesperson-videos-with-lifelike-digital-humans",
+    "to": "/services/ai-spokesperson",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "1b511539-7c25-43cb-8c01-cffe304e907b",
+    "createdDate": "2026-09-08T16:39:23.952Z"
+  },
+  {
+    "from": "/services/ai-training-video-generator-1",
+    "to": "/use-cases/ai-avatars-for-ott-advertising",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "b77b2eb9-1179-4328-be3b-f64ca7f2568b",
+    "createdDate": "2026-07-28T10:57:05.638Z"
+  },
+  {
+    "from": "/service/ai-avatar-for-streaming-platforms",
+    "to": "/use-cases/ai-avatar-for-streaming-platforms",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "d3f5190c-ef21-477f-9887-aed0b9c5be19",
+    "createdDate": "2026-08-26T16:57:45.627Z"
+  },
+  {
+    "from": "/use-cases/ai-avatars-for-music-videos-1-1",
+    "to": "/use-cases/ai-avatars-for-influencer-marketing",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "f7e24ae9-f9e7-4845-86e4-4895fa537502",
+    "createdDate": "2026-08-21T14:59:33.416Z"
+  },
+  {
+    "from": "/custom-ai-avatars",
+    "to": "/enterprise",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "b4b05af0-96f5-4caf-80d2-e9b28536d353",
+    "createdDate": "2025-12-12T11:25:07.976Z"
+  },
+  {
+    "from": "/service/ai-video-generator-with-lifelike-avatars",
+    "to": "/services/ai-video-generator",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "512b88bb-c898-4073-8607-cbb1d3ad16a9",
+    "createdDate": "2026-09-08T16:39:23.952Z"
+  },
+  {
+    "from": "/use-cases/ai-avatars-for-streaming-platforms",
+    "to": "/use-cases/ai-avatar-for-streaming-platforms",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "bb54a79c-31d2-45e6-9666-4ff88ce16eab",
+    "createdDate": "2026-08-24T15:58:25.566Z"
+  },
+  {
+    "from": "/service/ai-avatar-widget-for-websites",
+    "to": "/services/ai-avatar-widget-for-websites",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "6097b242-3e1e-432b-9738-801aed144a7a",
+    "createdDate": "2026-08-24T15:58:25.566Z"
+  },
+  {
+    "from": "/service/personal-ai-avatar",
+    "to": "/services/personal-ai-avatar",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "83925bf9-4f3a-44a7-822b-4fe379b26e71",
+    "createdDate": "2026-08-24T15:58:25.566Z"
+  },
+  {
+    "from": "/service/conversational-ai-avatars",
+    "to": "/services/conversational-ai-avatars",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "77f0f885-75bd-4f73-8fd5-eef66bdb86ad",
+    "createdDate": "2026-07-21T10:44:42.921Z"
+  },
+  {
+    "from": "/home",
+    "to": "/",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "e4da3566-1ec8-44da-8a7e-d4d478f4b116",
+    "createdDate": "2026-08-17T10:42:55.107Z"
+  },
+  {
+    "from": "/post/mimicminds-joins-impulse",
+    "to": "/newsroom",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "1faf730e-fac1-4de6-9cea-000e766d5600",
+    "createdDate": "2026-07-29T15:05:56.420Z"
+  },
+  {
+    "from": "/service/ai-explainer-video-maker",
+    "to": "/services/ai-explainer-video-maker",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "1da56057-20c7-4b96-9ceb-6972af069d2e",
+    "createdDate": "2026-08-26T16:57:45.627Z"
+  },
+  {
+    "from": "/contact",
+    "to": "/contact-us",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "e001af7a-6d0f-4abf-9a93-a3f4dd4f2adf",
+    "createdDate": "2026-10-05T13:24:54.658Z"
+  },
+  {
+    "from": "/healthcare",
+    "to": "/industries/ai-avatar-for-healthcare",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "d0451006-99af-42d2-badd-2a9fd0e153c7",
+    "createdDate": "2026-11-13T12:19:10.988Z"
+  },
+  {
+    "from": "/ai-avatar-for-influencer",
+    "to": "/industries/ai-avatar-for-influencer",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "91bbc3da-1bbd-4fe9-8acf-599d1ce5469f",
+    "createdDate": "2026-07-16T07:12:05.144Z"
+  },
+  {
+    "from": "/service",
+    "to": "/services",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "11cb5d46-bc6e-48d0-8205-5714461d79f1",
+    "createdDate": "2026-09-08T16:39:23.952Z"
+  },
+  {
+    "from": "/blog/categories/conversational-ai-1",
+    "to": "/blog/categories/conversational-ai",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "e831687e-2b69-4e16-896f-3af3c5f6f894",
+    "createdDate": "2026-09-28T12:40:37.150Z"
+  },
+  {
+    "from": "/ai-avatar-for-streaming-platforms",
+    "to": "/use-cases/ai-avatar-for-streaming-platforms",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "a178f97e-1f1e-4b51-a8f2-2ce1233c35bc",
+    "createdDate": "2026-09-01T12:10:22.246Z"
+  },
+  {
+    "from": "/service/ai-avatars-for-creators-and-real-conversations",
+    "to": "/services/ai-avatar-creator",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "1040d806-2cb4-44b4-b2c9-da6d56b30cba",
+    "createdDate": "2026-08-26T16:57:45.627Z"
+  },
+  {
+    "from": "/services/ai-avatars-for-creators-and-real-conversations",
+    "to": "/services/ai-avatar-creator",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "bae4bb1a-e290-4b24-a0ed-b3be08dd5388",
+    "createdDate": "2026-09-29T09:14:13.281Z"
+  },
+  {
+    "from": "/service/ai-spokesperson-videos-with-lifelike-digital-humans",
+    "to": "/services/ai-spokesperson",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "a86a7e9b-acb4-491f-9f41-b58f76f7c587",
+    "createdDate": "2026-08-26T16:57:45.627Z"
+  },
+  {
+    "from": "/service/podcast-clip-maker",
+    "to": "/services/podcast-clip-maker",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "e44d7ac8-41e7-43d5-82dc-f6431b33b5f2",
+    "createdDate": "2026-08-26T16:57:45.627Z"
+  },
+  {
+    "from": "/ai-avatar-for-wellness",
+    "to": "/industries/ai-avatar-for-wellness",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "0bc2d991-0f59-488d-89cc-6d599afa7ba5",
+    "createdDate": "2026-07-20T13:08:17.174Z"
+  },
+  {
+    "from": "/service/talking-avatar-creator",
+    "to": "/services/talking-avatar-creator",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "41ac95c7-ad9b-4e31-be28-a9c42f5fb526",
+    "createdDate": "2026-09-29T09:15:24.563Z"
+  },
+  {
+    "from": "/post/ai-for-training-explained",
+    "to": "/post/training-simulations-with-ai-avatars",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "9eb7c431-9b0b-4927-a2f7-cf24a9ee95af",
+    "createdDate": "2026-09-28T11:34:46.793Z"
+  },
+  {
+    "from": "/ai-avatars-for-media-and-entertainment",
+    "to": "/services/conversational-ai-avatars",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "0883f8bd-6ece-4b2a-bfe3-5f487d27039c",
+    "createdDate": "2026-09-01T12:37:06.662Z"
+  },
+  {
+    "from": "/service/text-to-video",
+    "to": "/services/text-to-video",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "c905c6c4-2848-4c3c-ad20-49ecd66c4bbc",
+    "createdDate": "2026-08-24T15:58:25.566Z"
+  },
+  {
+    "from": "/services.html",
+    "to": "/services",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "11b5fe09-6874-4ccf-b484-b05a6610824f",
+    "createdDate": "2026-11-13T12:01:34.754Z"
+  },
+  {
+    "from": "/post/conversational-ai-in-education-how-virtual-tutors-are-shaping-modern-learning",
+    "to": "/post/conversational-ai-in-education",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "8bf1cf72-652e-4f23-8b8a-c54c03547121",
+    "createdDate": "2026-09-24T13:48:46.152Z"
+  },
+  {
+    "from": "/use-cases/ai-sales-avatar-for-media-buyers-1-1",
+    "to": "/use-cases/ai-sales-avatar-for-media-buyers",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "036a078e-49e6-492b-bb04-ac83bb827c32",
+    "createdDate": "2026-08-11T18:20:12.265Z"
+  },
+  {
+    "from": "/post/healthcare-virtual-assistants",
+    "to": "/post/ai-healthcare-virtual-assistants",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "a3ff807a-c6ba-4dbf-bfd9-e5fc615c854c",
+    "createdDate": "2026-11-13T12:01:34.754Z"
+  },
+  {
+    "from": "/services/shoppable-ai-avatar-for-streaming",
+    "to": "/use-cases/shoppable-ai-avatar-for-streaming",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "0c8c3f4e-1979-45ae-8e74-bc389527dfc4",
+    "createdDate": "2026-08-10T11:11:30.764Z"
+  },
+  {
+    "from": "/ai-avatar-for-retail",
+    "to": "/industries/ai-avatar-for-retail",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "6e4635d3-e251-470c-832d-6519e7a1c515",
+    "createdDate": "2026-04-08T12:43:04.187Z"
+  },
+  {
+    "from": "/blank-1",
+    "to": "/privacy-policy",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "194d8ca5-3173-4e49-b50b-eee2cf508885",
+    "createdDate": "2025-07-26T02:31:21.407Z"
+  },
+  {
+    "from": "/post/uncanny_valley",
+    "to": "/post/uncanny-valley-explained",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "7080696c-ff0f-4653-8535-949d0a1db3cc",
+    "createdDate": "2026-09-24T13:49:09.660Z"
+  },
+  {
+    "from": "/post/ai-in-fashion",
+    "to": "/post/ai-in-fashion-shaping-fashion-industry",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "5952baec-07f4-48b4-bf4e-9697a8ef991a",
+    "createdDate": "2026-11-13T12:21:25.505Z"
+  },
+  {
+    "from": "/service/ai-marketing-video-maker",
+    "to": "/services/ai-marketing-video-maker",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "61b956c9-7f1d-477d-ad0b-ce5425b72f54",
+    "createdDate": "2026-08-26T16:57:45.627Z"
+  },
+  {
+    "from": "/newsroom-1",
+    "to": "/newsroom",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "f70c8784-63e5-488b-8e0a-d21eedc8ea10",
+    "createdDate": "2026-06-29T09:50:10.528Z"
+  },
+  {
+    "from": "/services/ai-avatar-api",
+    "to": "/avatar-services/ai-avatar-api",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "82295ddd-36c3-4218-802e-a182ab010185",
+    "createdDate": "2026-11-13T12:01:34.754Z"
+  },
+  {
+    "from": "/service/talking-avatar-creator-1",
+    "to": "/services/talking-avatar-creator",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "1e9059f7-ff4a-43bc-9868-47b136094ee8",
+    "createdDate": "2026-09-01T11:02:23.743Z"
+  },
+  {
+    "from": "/services/ai-training-video-generator-1-1",
+    "to": "/use-cases/shoppable-ai-avatar-for-streaming",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "36619b38-a59c-41d2-b6b2-e62aafac0240",
+    "createdDate": "2026-09-01T12:37:08.054Z"
+  },
+  {
+    "from": "/use-cases/ai-avatars-for-ott-advertising-1-1",
+    "to": "/use-cases/digital-talent-for-streaming-promotions",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "0bb5864a-814a-4149-97f4-20dc72baafa4",
+    "createdDate": "2026-08-10T08:25:12.078Z"
+  },
+  {
+    "from": "/use-cases/ai-avatars-for-ott-advertising-1-1-1-1",
+    "to": "/use-cases/ai-virtual-host-for-live-streaming",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "be2f7372-b98d-4fd0-bb94-f0f2635b6285",
+    "createdDate": "2026-08-10T08:25:12.100Z"
+  },
+  {
+    "from": "/projects/coca-cola-sunbloom-santa",
+    "to": "/post/coca-cola-sundblom-santa",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "7c0ed6c2-0245-4385-bbe4-9f480c57ad2f",
+    "createdDate": "2026-09-29T07:28:57.580Z"
+  },
+  {
+    "from": "/post/uncanny_valley-explained",
+    "to": "/post/uncanny-valley-explained",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "3f589a93-eaf3-4c0d-a105-33fb61b920ce",
+    "createdDate": "2026-09-24T13:49:33.072Z"
+  },
+  {
+    "from": "/ai-avatar-streaming-platforms-concept",
+    "to": "/use-cases/ai-avatar-streaming-platforms-concept",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "834b1566-d51a-447c-9476-d6605c44f0e7",
+    "createdDate": "2026-09-03T07:31:02.363Z"
+  },
+  {
+    "from": "/services/ai-spokesperson-1",
+    "to": "/services/ai-avatar-widget-for-websites",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "205ddb82-e92e-4e77-872d-848a41921836",
+    "createdDate": "2026-08-21T07:45:55.171Z"
+  },
+  {
+    "from": "/post/how-smart-avatars-are-reducing-hr-workload-in-enterprises",
+    "to": "/post/ai-in-hr",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "7111fff7-57d8-49b8-84c4-ab9f81ae5763",
+    "createdDate": "2025-10-24T09:44:54.632Z"
+  },
+  {
+    "from": "/projects-list",
+    "to": "/projects",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "cdd5e473-a22f-4312-8cbe-d503f2609a07",
+    "createdDate": "2026-09-08T16:39:23.952Z"
+  },
+  {
+    "from": "/post/conversational-ai-in-education",
+    "to": "/post/ai-avatars-for-education",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "0de5fee9-d970-45bd-a5e4-7abfc0bfb937",
+    "createdDate": "2026-09-28T10:20:36.596Z"
+  },
+  {
+    "from": "/custom",
+    "to": "/enterprise",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "0f24c5a0-393a-42dd-a15d-046622253b09",
+    "createdDate": "2025-10-28T10:16:22.849Z"
+  },
+  {
+    "from": "/services/ai-video-generator-1-1-1",
+    "to": "/services/text-to-video",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "407f2755-94bf-46ff-aa43-01a3df90eac7",
+    "createdDate": "2026-08-21T14:05:03.069Z"
+  },
+  {
+    "from": "/ai-avatar-for-mobility",
+    "to": "/industries/ai-avatar-for-mobility",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "979fa8ab-a17a-46c8-be04-fe850520f0bf",
+    "createdDate": "2026-07-20T13:08:17.417Z"
+  },
+  {
+    "from": "/use-cases/ai-avatars-for-ott-advertising-1-1-1-1-1",
+    "to": "/use-cases/ai-avatar-for-fan-engagement",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "57bfb4e6-85ba-4f2e-8ac7-76029048e7be",
+    "createdDate": "2026-08-10T08:25:12.117Z"
+  },
+  {
+    "from": "/ai-avatar-for-business",
+    "to": "/industries/ai-avatar-for-business",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "44ced454-d954-44d9-95f5-839e3322df5b",
+    "createdDate": "2026-07-20T13:08:23.010Z"
+  },
+  {
+    "from": "/post/ai-brand-spokespersons",
+    "to": "/post/can-an-ai-avatar-brand-spokesperson",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "f46fd714-555c-4120-9acc-04b3d0a8a29f",
+    "createdDate": "2026-11-13T12:21:25.505Z"
+  },
+  {
+    "from": "/studio",
+    "to": "/mimic-ai-studio",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "a17e30e9-78e3-43c5-b2b4-04196a7dd691",
+    "createdDate": "2026-08-14T10:30:31.056Z"
+  },
+  {
+    "from": "/post/how-to-use-mimic-studio-comprehensive-guide",
+    "to": "/post/how-to-use-mimic-studio",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "e8c87fc6-d319-41b8-94aa-640792522503",
+    "createdDate": "2026-11-13T12:21:25.505Z"
+  },
+  {
+    "from": "/industries/ai-tutor-avatar-for-education",
+    "to": "/industries/ai-avatar-for-education",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "fd65b926-efa2-4d24-82c3-00c60e85de3b",
+    "createdDate": "2026-07-20T13:38:57.701Z"
+  },
+  {
+    "from": "/about-us",
+    "to": "/about",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "1c7d9484-0b79-4d99-973c-566c8ffa1a53",
+    "createdDate": "2025-09-11T12:40:49.812Z"
+  },
+  {
+    "from": "/post/emotion-ai",
+    "to": "/post/ai-emotional-intelligence",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "e8ee4260-fcc1-4192-b2ba-dea614bad672",
+    "createdDate": "2026-11-13T12:21:25.505Z"
+  },
+  {
+    "from": "/agents",
+    "to": "/personas",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "246373d6-29dc-47ac-95cd-1d5b4d1810a2",
+    "createdDate": "2026-08-27T10:24:55.958Z"
+  },
+  {
+    "from": "/ai-avatar-for-creatures",
+    "to": "/industries/ai-avatar-for-creatures",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "7043fcf3-a950-4bb2-b77e-a0ef7223ba38",
+    "createdDate": "2026-07-20T13:08:17.235Z"
+  },
+  {
+    "from": "/use-cases/podcast-clip-maker",
+    "to": "/services/podcast-clip-maker",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "47f60f72-205c-483f-b66f-9e441d5b4d8a",
+    "createdDate": "2026-08-21T12:54:22.961Z"
+  },
+  {
+    "from": "/post/conversational-ai-vs-chatbot-what-s-the-difference",
+    "to": "/post/conversational-ai-vs-chatbot",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "582d4d10-5475-40dd-95d8-89b7e7e5c0bb",
+    "createdDate": "2026-07-29T15:19:53.594Z"
+  },
+  {
+    "from": "/ai-avatar-for-cartoon",
+    "to": "/industries/ai-avatar-for-cartoon",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "4c991e14-ffbb-4126-9b6d-61ddce537679",
+    "createdDate": "2026-07-20T13:08:17.263Z"
+  },
+  {
+    "from": "/projects/coca-cola-sunbloom-santa-temporary-fix",
+    "to": "/post/coca-cola-sundblom-santa",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "69c7bc7e-e42e-4dd6-a8ce-98d3df663782",
+    "createdDate": "2026-09-29T07:28:37.097Z"
+  },
+  {
+    "from": "/mimicaistudio",
+    "to": "/mimic-ai-studio",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "32efc35c-fd67-4117-8504-d9ccede149bf",
+    "createdDate": "2025-12-19T08:56:43.119Z"
+  },
+  {
+    "from": "/use-cases/ai-sales-avatar-for-media-buyers-1",
+    "to": "/use-cases/ai-sales-avatar-for-media-buyers",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "a7b65154-463b-4ec8-8a66-2df4bdce9d89",
+    "createdDate": "2026-08-11T17:37:47.653Z"
+  },
+  {
+    "from": "/service/ai-video-presentation-maker",
+    "to": "/services/ai-video-presentation-maker",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "facd6de6-4dfc-40ac-9bb3-e7f91c8a803a",
+    "createdDate": "2026-08-24T15:58:25.566Z"
+  },
+  {
+    "from": "/service/-ai-video-generator-with-lifelike-avatars",
+    "to": "/services/ai-video-generator",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "REDIRECTOR",
+    "id": "7d4de116-738d-44ed-97ba-ff23a908844c",
+    "createdDate": "2026-08-26T16:57:25.509Z"
+  },
+  {
+    "from": "/use-cases/ai-avatars-for-music-videos-1",
+    "to": "/use-cases/ai-avatars-for-gaming",
+    "options": {
+      "groupRedirect": false
+    },
+    "source": "PAGE_SLUG_RENAME",
+    "id": "c0036e32-d864-4b4b-9186-a9add2e4edfe",
+    "createdDate": "2026-08-21T18:02:07.094Z"
+  }
+]

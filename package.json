@@ -1,1 +1,16 @@
-{"name":"mimicminds-astro-preview","private":true,"type":"module","scripts":{"dev":"astro dev","build":"astro build","preview":"astro preview","check:seo":"python3 scripts/check_seo.py"},"dependencies":{"astro":"5.16.6"}}
+{
+  "name": "mimicminds-astro-preview",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check:seo": "python3 scripts/check_seo.py",
+    "build:production": "SITE_ENV=production astro build",
+    "check:seo:production": "SITE_ENV=production python3 scripts/check_seo.py"
+  },
+  "dependencies": {
+    "astro": "5.16.6"
+  }
+}

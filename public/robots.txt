@@ -1,3 +1,16 @@
+# Mimic Minds robots.txt
+
+# Purpose: Allow search engines, AI answer engines and LLM crawlers
+# to access all public and indexable website content.
+
+# Manage noindex pages through Wix SEO settings.
+
 User-agent: *
 Allow: /
-# Preview pages carry noindex. Allow crawling so search engines can read that directive.
+
+# Prevent unnecessary Wix lightbox parameter crawling
+Disallow: /*?lightbox=
+Disallow: /*?*lightbox=
+
+# XML sitemap
+Sitemap: https://www.mimicminds.com/sitemap.xml
