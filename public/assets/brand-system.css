@@ -896,3 +896,9 @@ body.responsive #SITE_CONTAINER#SITE_CONTAINER#SITE_CONTAINER #main_MF#main_MF #
 body.responsive .mm-header-wrap :is(.mm-desktop-nav>a:not(.mm-header-cta),.mm-nav-dropdown>summary,.mm-nav-dropdown>summary>a){font-size:clamp(13px,1.25vw,18px)!important}
 body.responsive .mm-header-wrap,body.responsive #astro-mobile-menu{--mm-font-family:"Mimic Inter",Inter,sans-serif}
 body.responsive .mm-header-wrap .mm-desktop-nav>a.mm-header-cta{font-family:"IBM Plex Sans",Arial,sans-serif!important}
+
+/* Live glass header: translucent white over a strong backdrop blur. */
+body.responsive .mm-sticky-header .mm-header-pill{position:relative;background:rgba(255,255,255,.3)!important;backdrop-filter:blur(50px)!important;-webkit-backdrop-filter:blur(50px)!important;box-shadow:none!important;border-color:transparent}
+body.responsive .mm-sticky-header .mm-header-pill::before{content:"";position:absolute;inset:-2px;padding:2px;border-radius:inherit;background:linear-gradient(135deg,#13c2a3,#4f6aff,#7b5cff);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;pointer-events:none}
+body.responsive .mm-header-wrap :is(.mm-desktop-nav>a:not(.mm-header-cta),.mm-nav-dropdown>summary,.mm-nav-dropdown>summary>a){font-size:18px!important}
+body.responsive .mm-header-wrap .mm-desktop-nav>a.mm-header-cta{--mm-font-family:"IBM Plex Sans",Arial,sans-serif;font-weight:700!important}
