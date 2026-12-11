@@ -904,3 +904,27 @@ body.responsive .mm-header-wrap .mm-desktop-nav>a.mm-header-cta{--mm-font-family
 /* Keep the live mobile text scale in a single card column. */
 @media(max-width:750px){body.responsive .mm-home :is(.mm-capability-grid,.mm-solutions-grid){grid-template-columns:1fr!important}}
 body.responsive .mm-home .mm-solution-number{min-width:2ch!important;width:auto!important}
+
+/* The live hero accents are gradients even though the captured HTML stores teal. */
+body.responsive:is([data-page-slug="mimic-ai-studio"],[data-page-slug="personas"]) h1>span.wixui-rich-text__text{background-image:linear-gradient(90deg,#13c2a3 0%,#4f6aff 50%,#7b5cff 100%)!important;background-clip:text!important;-webkit-background-clip:text!important;-webkit-text-fill-color:transparent!important;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+
+/* Preserve the live collaborators title measure and its two-line desktop wrap. */
+body.responsive[data-page-slug="enterprise"] #comp-mp3vw036{width:48.2433vw!important;max-width:100%!important;margin-inline:auto!important}
+@media(max-width:750px){body.responsive[data-page-slug="enterprise"] #comp-mp3vw036{width:79.7877vw!important}}
+
+/* Pricing cards use one flow so measured text margins cannot cross the price. */
+body.responsive[data-page-slug="pricing"] .mm-price-card{background:transparent!important;border:1px solid #13c2a3!important;padding:28px 20px!important;gap:16px!important;align-items:stretch!important}
+body.responsive[data-page-slug="pricing"] .mm-price-card>[data-mm-type]{margin:0!important}
+body.responsive[data-page-slug="pricing"] .mm-price-card .mm-price-name{min-height:32px}
+body.responsive[data-page-slug="pricing"] .mm-price-card .mm-price-description{min-height:84px!important}
+body.responsive[data-page-slug="pricing"] .mm-price-card .mm-price-amount{justify-content:flex-start!important;gap:5px!important;margin:0!important;min-height:54px}
+body.responsive[data-page-slug="pricing"] .mm-price-card .mm-price-included{border-top:0!important;border-bottom:1px solid #dce3ed!important;padding:0 0 16px!important}
+body.responsive[data-page-slug="pricing"] .mm-price-card .mm-price-feature{padding-left:32px!important;min-height:24px}
+body.responsive[data-page-slug="pricing"] .mm-price-card .mm-price-feature:before{width:22px;height:22px;border-radius:7px;background:#e2f3f2;color:#13c2a3;display:grid;place-items:center;top:0}
+body.responsive[data-page-slug="pricing"] .mm-price-card .mm-price-popular{background:linear-gradient(90deg,#13c2a3,#7b5cff)!important}
+body.responsive[data-page-slug="pricing"] .mm-price-card .mm-button{background:transparent!important;color:#021228!important;border:1px solid #13c2a3!important;width:100%;text-align:center!important}
+@media(max-width:850px){body.responsive[data-page-slug="pricing"] .mm-price-card .mm-price-description{min-height:0!important}}
+body.responsive[data-page-slug="pricing"] .mm-price-card :is(p,h4,h6){text-align:left!important}
+body.responsive[data-page-slug="pricing"] .mm-price-card .mm-price-popular :is(p,h2){text-align:center!important}
+body.responsive[data-page-slug="pricing"] .mm-price-card .mm-price-amount+.mm-price-description{min-height:0!important}
+body.responsive[data-page-slug="enterprise"] .mm-partners-section{padding-top:0!important}

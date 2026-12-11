@@ -137,8 +137,10 @@ for(const node of document.querySelectorAll('[data-mm-type],.mm-eyebrow,.mm-edit
 const mmApplyLiveType=()=>{
  const mobile=innerWidth<=750;
  for(const {node,reference,label} of mmTypeNodes){
+  if(document.body.dataset.pageSlug==='pricing'&&node.closest('.mm-price-card')&&!node.closest('.mm-price-popular'))for(const text of [node,...node.querySelectorAll('p,h1,h2,h3,h4,h5,h6,span')])text.style.setProperty('text-align','left','important');
   const buttonText=!!node.closest('button,.mm-button,.wixui-button,[role=button],[role=tab]');
-  const style=mmLiveTypeStyles[reference[0]][mobile?1:0],size=style[0],fluid=mobile?Math.abs(size-Math.round(size))>.01:Math.abs(size-Math.round(size))>.01;
+  // The live address is 10px Arial; use the contact text scale requested for this block.
+  const style=node.id==='comp-mp5fipb5'?[13.44,1.6,300,'Plex','rgb(2, 18, 40)','none','normal']:mmLiveTypeStyles[reference[0]][mobile?1:0],size=style[0],fluid=mobile?Math.abs(size-Math.round(size))>.01:Math.abs(size-Math.round(size))>.01;
   const readableMinimum=label?11.5:size>=28?24:size>=17?16:12;
   const minimum=mobile?readableMinimum:Math.min(size,readableMinimum);
   const fontSize=fluid?`max(${minimum}px,${size/(mobile?3.9:14.4)}vw)`:`${Math.max(minimum,size)}px`;
@@ -167,7 +169,7 @@ const mmApplyLiveSpacing=()=>{
  const contentRect=element=>{const r=element.getBoundingClientRect(),s=getComputedStyle(element);return{top:r.top+(parseFloat(s.paddingTop)||0)+(parseFloat(s.borderTopWidth)||0),bottom:r.bottom-(parseFloat(s.paddingBottom)||0)-(parseFloat(s.borderBottomWidth)||0),left:r.left,right:r.right,width:r.width}};
  const ordered=pairs.map(([from,to,gap])=>{let a=resolve(from),b=resolve(to),ac=a?.closest('.mm-price-card'),bc=b?.closest('.mm-price-card');if(ac&&bc&&ac!==bc){const otherB=scoped(to,ac),otherA=scoped(from,bc);if(otherB)b=otherB;else if(otherA)a=otherA;}return{a,b,gap}}).filter(pair=>pair.a&&pair.b).sort((x,y)=>x.a.getBoundingClientRect().top-y.a.getBoundingClientRect().top);
  for(const {a,b,gap} of ordered){
-  if(a.contains(b)||b.contains(a))continue;
+  if(a.contains(b)||b.contains(a)||a.closest('.mm-price-card')||b.closest('.mm-price-card'))continue;
   let common=a.parentElement;while(common&&!common.contains(b))common=common.parentElement;if(!common)continue;
   let first=a,second=b;while(first.parentElement!==common)first=first.parentElement;while(second.parentElement!==common)second=second.parentElement;
   if(first.matches('section,article')||second.matches('section,article')||first.querySelector('img,video,iframe,button,.mm-button,.wixui-button')||second.querySelector('img,video,iframe,button,.mm-button,.wixui-button'))continue;
