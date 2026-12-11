@@ -51,7 +51,7 @@ body.responsive .mm-journal-card{border-radius:20px}
 .mm-brand-page [hidden],.mm-brand-source-hidden{display:none!important}
 .mm-brand-section{padding:96px 0;background:white}
 .mm-brand-section--cloud{background:var(--mm-band)}
-.mm-brand-section .mm-container>.mm-brand-copy{gap:40px}
+.mm-brand-section .mm-container>.mm-brand-copy{gap:24px}
 .mm-brand-section .mm-container>.mm-brand-copy>.mm-brand-copy:first-child{text-align:center;align-items:center}
 .mm-brand-copy{display:flex;flex-direction:column;gap:20px;min-width:0}
 .mm-brand-text{min-width:0;max-width:100%;margin:0;overflow-wrap:anywhere}
@@ -381,8 +381,8 @@ body.responsive .mm-desktop-nav>a:first-child{color:var(--mm-ink)!important}
 body.responsive .mm-desktop-nav>a[aria-current="page"],body.responsive .mm-nav-dropdown:has(a[aria-current="page"])>summary{color:var(--mm-teal)!important}
 body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-designed-section .mm-brand-copy>*{order:0!important;position:relative!important;inset:auto!important;transform:none!important;height:auto!important;min-height:0!important;margin:0!important}
 body.responsive .mm-brand-page [data-mm-type="body"] :is(strong,b){font-weight:700!important}
-/* Keep delivery-step descriptions on the same baseline when titles wrap. */
-.mm-process-grid .mm-designed-card{display:grid;grid-template-rows:auto minmax(calc(var(--mm-font-card-title) * 2.43),auto) 1fr;align-content:start;align-items:start}
+/* Delivery cards size their heading rows to the actual text. */
+.mm-process-grid .mm-designed-card{display:grid;grid-template-rows:auto auto 1fr;align-content:start;align-items:start}
 body.responsive .mm-brand-page [data-mm-type="step"] :is(p,span){color:inherit!important}
 @media(max-width:640px){.mm-process-grid .mm-designed-card{grid-template-rows:auto auto auto}}
 
@@ -434,7 +434,7 @@ body.responsive .mm-brand-page .mm-brand-section--dark :is(.mm-brand-card,.mm-de
 .mm-centered-intro .mm-brand-actions{justify-content:center}
 .mm-centered-section>.mm-container>.mm-brand-copy{max-width:100%!important}
 .mm-brand-card>.mm-brand-copy{flex:1;min-height:0}
-.mm-brand-card>.mm-brand-copy>.mm-brand-actions{margin-top:auto!important;padding-top:8px;align-self:stretch}
+.mm-brand-card>.mm-brand-copy>.mm-brand-actions{margin-top:0!important;padding-top:0;align-self:stretch}
 .mm-finished-page .mm-source-label{--mm-type-size:11px;--mm-type-line:1.4;--mm-type-weight:600;display:inline-block;align-self:flex-start;width:auto!important;background:#e7f7f4;color:#087b72!important;border-radius:999px;padding:4px 10px;letter-spacing:.04em;text-transform:uppercase}
 .mm-finished-page .mm-brand-card .mm-brand-actions{align-items:flex-end}
 .mm-finished-page .mm-brand-card .mm-brand-actions>.mm-button{max-width:100%;width:auto;white-space:normal;text-align:center}
@@ -824,3 +824,24 @@ body.responsive .mm-enterprise-page #comp-mpcn9xag{padding-bottom:28px}
 body.responsive .mm-enterprise-page #comp-mpcnb206{padding-top:0;padding-bottom:28px}
 body.responsive .mm-enterprise-page #comp-mpcneso3{padding-top:0}
 @media(max-width:640px){body.responsive .mm-enterprise-page #comp-mpcn9xag{padding-bottom:24px}body.responsive .mm-enterprise-page #comp-mpcnb206{padding-bottom:20px}}
+
+/* Plan headers share the centred Monthly reference in both billing periods. */
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope #comp-mp2lx5o1 [role="tabpanel"] .mm-price-card>[data-mm-type="card-title"]:not(.mm-price-included){text-align:center!important;}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope #comp-mp2lx5o1 [role="tabpanel"] .mm-price-card>[data-mm-type="card-title"]:not(.mm-price-included) :is(p,h4){text-align:center!important;}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope #comp-mp2lx5o1 [role="tabpanel"] .mm-price-card>.mm-price-description p{text-align:center!important;}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope #comp-mp2lx5o1 [role="tabpanel"] .mm-price-card>.mm-price-amount{justify-content:center!important;}
+
+/* Headings and their following card grids share a single section gutter. */
+body.responsive .mm-brand-page>.mm-section-intro+.mm-brand-section:has(>.mm-container>:is(.mm-designed-grid,.mm-brand-grid,.mm-social-grid)){padding-top:0}
+body.responsive .mm-brand-page>.mm-card-row:has(+.mm-card-row){padding-bottom:28px}
+body.responsive .mm-brand-page>.mm-card-row+.mm-card-row{padding-top:0}
+@media(max-width:640px){body.responsive .mm-brand-page>.mm-card-row:has(+.mm-card-row){padding-bottom:20px}}
+
+body.responsive .mm-home .mm-capabilities>.mm-section-heading{margin-bottom:32px}
+/* Captured percentage margins must not grow into large gaps on wide screens. */
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope :is(#comp-mp5fi1j75,#comp-mp3tyyls,#comp-mp3u3qj17,#comp-mp2iv9bm){margin-bottom:24px!important}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-persona-actions{margin-top:0!important}
+/* Title-to-description spacing remains bounded at the widest breakpoint. */
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope :is(#comp-mp5fhur45,#comp-mp5fi1j5,#comp-mp2jhhcd,#comp-mp2jkoj6,#comp-mp2jnby2,#comp-mp3u3bsa6,#comp-mp3u3iuh4){margin-bottom:24px!important}
+body.responsive .mm-about-reference-team{gap:20px!important}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-about-reference-team [data-mm-type]{margin:0!important}
