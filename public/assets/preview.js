@@ -102,3 +102,10 @@ for(const board of document.querySelectorAll('.mm-job-board')){
   const empty=board.querySelector('.mm-job-empty');if(empty)empty.hidden=cards.some(card=>!card.hidden);
  });
 }
+
+// Section labels use Title Case while preserving familiar brand abbreviations.
+const labelAbbreviations=new Map(['AI','3D','2D','XR','AR','VR','VFX','API','LLM','TTS','STT','SEO','SDK','B2B'].map(word=>[word.toLowerCase(),word]));
+labelAbbreviations.set('faqs','FAQs');labelAbbreviations.set('faq','FAQ');
+for(const label of document.querySelectorAll('.mm-eyebrow,[data-mm-type="eyebrow"],.mm-editorial-kicker')){
+ const nodes=document.createTreeWalker(label,NodeFilter.SHOW_TEXT);let node;while(node=nodes.nextNode()){node.textContent=node.textContent.replace(/[a-z0-9]+/gi,word=>labelAbbreviations.get(word.toLowerCase())||word[0].toUpperCase()+word.slice(1).toLowerCase());}
+}
