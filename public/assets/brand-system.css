@@ -766,3 +766,27 @@ body.responsive .mm-industry-process :is(.mm-brand-icon,.mm-section-icon) svg [s
 .mm-industry-link{display:inline-flex;align-items:center;gap:8px}
 /* Legal copy uses the shared site container, including its responsive gutters. */
 body.responsive .mm-legal-page .mm-legal-document{width:100%;max-width:none}
+
+/* Match the Studio pricing cards to the supplied live-site reference. */
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-studio-pricing .mm-price-card{background:#F6F8FC!important;border:1px solid #15BAAB!important;border-radius:16px!important;padding:56px 24px 28px!important;gap:24px!important;text-align:center!important;align-items:center!important;}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-studio-pricing .mm-price-card [data-mm-type]{text-align:center!important;color:#021228!important;}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-studio-pricing .mm-price-card [data-mm-type] :is(p,h4,h6,span){color:#021228!important;}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-studio-pricing .mm-price-card>[data-mm-type="card-title"]:not(.mm-price-included){--mm-type-size:clamp(26px,1.75vw,44px)!important;--mm-type-weight:600!important;}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-studio-pricing .mm-price-card .mm-price-description{--mm-type-size:clamp(16px,1.05vw,26px)!important;--mm-type-line:1.6!important;--mm-type-weight:400!important;}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-studio-pricing .mm-price-amount{justify-content:center!important;gap:5px!important;width:100%!important;}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-studio-pricing .mm-price-amount [data-mm-type]{width:auto!important;}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-studio-pricing .mm-price-amount [data-mm-type="price"]{--mm-type-size:clamp(56px,4.6vw,112px)!important;--mm-type-weight:700!important;--mm-type-line:1.1!important;}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-studio-pricing .mm-price-amount [data-mm-type="price"] p{font-size:clamp(56px,4.6vw,112px)!important;line-height:1.1!important;font-weight:700!important;}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-studio-pricing .mm-price-included{border-top:0!important;border-bottom:1px solid #dce3ed!important;padding:0 0 20px!important;--mm-type-size:clamp(24px,1.75vw,44px)!important;}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-studio-pricing .mm-price-card .mm-price-popular{top:-18px!important;left:50%!important;transform:translateX(-50%)!important;width:max-content!important;max-width:calc(100% - 32px)!important;background:linear-gradient(110deg,#15BAAB,#5589D7 52%,#796CF0)!important;padding:8px 36px!important;border-radius:999px!important;font-size:16px!important;text-align:center!important;line-height:1.4!important;}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-billing-heading [data-mm-type="body"]{max-width:850px!important;color:#021228!important;}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-billing-heading [data-mm-type="body"] p{color:#021228!important;}
+@media(max-width:640px){body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope .mm-studio-pricing .mm-price-card{padding:40px 20px 24px!important;gap:20px!important}}
+/* A compact, centred badge floats above the featured card. */
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope #comp-mp2lx5o1 .mm-studio-pricing .mm-price-popular{width:max-content!important;min-width:0!important;max-width:calc(100% - 32px)!important}
+body.responsive #SITE_CONTAINER #main_MF#main_MF #masterPage#masterPage#masterPage#masterPage.css-editing-scope #comp-mp2lx5o1 .mm-price-popular h2{font-size:16px!important;line-height:1.4!important;font-weight:700!important;letter-spacing:normal!important;color:white!important}
+body.responsive .mm-enterprise-page #comp-mp3wxst0 .mm-designed-heading{max-width:none;width:100%;margin-inline:0;align-items:flex-start;text-align:left;gap:20px}
+body.responsive .mm-enterprise-page #comp-mp3wxst0 [data-mm-type="body"]{max-width:70%;--mm-type-size:clamp(16px,1.15vw,28px);--mm-type-line:1.6}
+body.responsive .mm-enterprise-page #comp-mp3wxst0{padding-bottom:40px}
+body.responsive .mm-enterprise-page #comp-mpl2wmcb{padding-top:0}
+@media(max-width:640px){body.responsive .mm-enterprise-page #comp-mp3wxst0 [data-mm-type="body"]{max-width:100%}}
